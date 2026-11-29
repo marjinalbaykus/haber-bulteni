@@ -1,0 +1,944 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T18:13Z",
+ "markets": [
+  {
+   "symbol": "GC=F",
+   "name": "Altın (ons, USD)",
+   "group": "dunya",
+   "value": 3668.5,
+   "changes": {
+    "day": 3.75,
+    "week": 4.36,
+    "month": -9.46
+   },
+   "alarms": []
+  },
+  {
+   "symbol": "GRAM",
+   "name": "Gram altın (TL)",
+   "group": "tr",
+   "value": 5985.12,
+   "changes": {
+    "day": 3.69,
+    "week": 4.73,
+    "month": -8.0
+   },
+   "alarms": []
+  },
+  {
+   "symbol": "BZ=F",
+   "name": "Brent petrol",
+   "group": "dunya",
+   "value": 90.84,
+   "changes": {
+    "day": -3.98,
+    "week": -1.87,
+    "month": -21.23
+   },
+   "alarms": []
+  },
+  {
+   "symbol": "USDTRY=X",
+   "name": "Dolar/TL",
+   "group": "tr",
+   "value": 50.74,
+   "changes": {
+    "day": -0.06,
+    "week": 0.36,
+    "month": 1.61
+   },
+   "alarms": []
+  },
+  {
+   "symbol": "EURTRY=X",
+   "name": "Euro/TL",
+   "group": "tr",
+   "value": 55.57,
+   "changes": {
+    "day": -0.28,
+    "week": 0.14,
+    "month": -0.52
+   },
+   "alarms": []
+  },
+  {
+   "symbol": "XU100.IS",
+   "name": "BIST 100",
+   "group": "tr",
+   "value": 10977.0,
+   "changes": {
+    "day": 2.18,
+    "week": -1.39,
+    "month": -1.69
+   },
+   "alarms": []
+  },
+  {
+   "symbol": "^GSPC",
+   "name": "S&P 500",
+   "group": "dunya",
+   "value": 7297.49,
+   "changes": {
+    "day": 1.6,
+    "week": 5.6,
+    "month": -5.77
+   },
+   "alarms": []
+  },
+  {
+   "symbol": "^IXIC",
+   "name": "Nasdaq",
+   "group": "dunya",
+   "value": 24129.5,
+   "changes": {
+    "day": 2.31,
+    "week": 6.68,
+    "month": -9.12
+   },
+   "alarms": []
+  },
+  {
+   "symbol": "BTC-USD",
+   "name": "Bitcoin",
+   "group": "dunya",
+   "value": 59991.74,
+   "changes": {
+    "day": 1.13,
+    "week": -1.91,
+    "month": -22.29
+   },
+   "alarms": []
+  }
+ ],
+ "market_alarms": [],
+ "topics": [
+  {
+   "id": "arda_guler",
+   "title": "Arda Güler",
+   "stories": [
+    {
+     "importance": 8,
+     "headline": "Real Madrid, Bernabéu'da Alaves'e 2-1 yenilip 10 maçlık galibiyet serisini bitirdi; Arda Güler ilk 11'de başladı ve 60. dakikada oyundan çıktı.",
+     "title": "Real Madrid Bernabéu'da Alaves'e yenildi, Arda Güler 60 dakika oynadı",
+     "detail": "Real Madrid, La Liga'da evinde Alaves'e 2-1 yenildi ve ligdeki 11 maçlık yenilmezlik serisi sona erdi. Madrid ekibi, zirvede Barcelona'ya yetişme fırsatını kaçırdı. Arda Güler ilk 11'de başladı ve 60. dakikada oyundan çıktı.\n\nAlaves, 22. dakikada Dean Huijsen'in Courtois'ya yaptığı kötü geri pasın ardından Toni Martinez'in golüyle öne geçti. İkinci yarının başındaki Abde Rebbach golü ofsayt nedeniyle iptal edildi. Angel Perez 58. dakikada farkı ikiye çıkardı. Kylian Mbappe, maça 21 dakika kala farkı bire indirdi.\n\nReal Madrid topun yüzde 74'ten fazlasını elinde tuttu ancak beraberliği yakalayamadı. Jude Bellingham, penaltı kazandığını düşünerek yere düştü; hakem Cesar Soto Grado VAR incelemesinin ardından kararı geri aldı ve Bellingham ikinci sarı kartla oyundan atıldı. Teknik direktör Jose Mourinho, hakemin performansını eleştirdi ancak yenilginin nedeninin hakem olmadığını söyledi.",
+     "sources": [
+      {
+       "title": "Real Madrid, sahasında Alaves'e mağlup oldu!",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdF9weDk1S185Qnd5ajV1bXVUNHR4Qkl2ME9uSjJoUGhHUnpnSk4zYnIxWnNxVlBRLVBKS0cwTGEyeXhsd2FZYWhmSFZDZXNMTmR4Wm4zOVAwTnI3X2Z5aGdBQjhsRm9qUUxtR0Z3OHd4MnlyNm1PMHNxMm5FVnpneU9jaE0xV2NOeVNjWUx5S01JUlFUYUHSAZYBQVVfeXFMUHRfcHg5NUtfOUJ3eWo1dW11VDR0eEJJdjBPbkoyaFBoR1J6Z0pOM2JyMVpzcVZQUS1QSktHMExhMnl4bHdhWWFoZkhWQ2VzTE5keFpuMzlQME5yN19meWhnQUI4bEZvalFMbUdGdzh3eDJ5cjZtTzBzcTJuRVZ6Z3lPY2hNMVdjTnlTY1lMeUtNSVJRVGFB?oc=5",
+       "source": "Sabah",
+       "lang": "tr",
+       "published": "2026-11-28T22:03Z"
+      },
+      {
+       "title": "Real Madrid'e Bernabeu'da şok! Alaves 2-1 kazandı, Bellingham kırmızı kart gördü",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSnVwR290Z19BZjN6U2Q1RmRhQ1RIdS1zLXgwNGVwQTJwc1pYY1dySlgtUjNhV2ZXU0ltZDItUFVSQXh1VzhObjB5czZoQWpfRDltUkdXOFdwMGF4ekNFZ3h3WUZrSG5yMlU5YmIxN282OFlVcHhpSS1aamwzSllhUkpadjJPMmw2U2dMOEFOYzFkUDhUX1BsY1lqNERKem9aSF8tNmdkZ01ERVZwRFYtcUk1eEhLUHd6S2VWWlRMMHfSAcABQVVfeXFMTUp1cEdvdGdfQWYzelNkNUZkYUNUSHUtcy14MDRlcEEycHNaWGNXckpYLVIzYVdmV1NJbWQyLVBVUkF4dVc4Tm4weXM2aEFqX0Q5bVJHVzhXcDBheHpDRWd4d1lGa0hucjJVOWJiMTdvNjhZVXB4aUktWmpsM0pZYVJKWnYyTzJsNlNnTDhBTmMxZFA4VF9QbGNZajRESnpvWkhfLTZnZGdNREVWcERWLXFJNXhIS1B3ektlVlpUTDB3?oc=5",
+       "source": "A Spor",
+       "lang": "tr",
+       "published": "2026-11-28T22:23Z"
+      },
+      {
+       "title": "Real Madrid, Bernabeu’da Alaves’e yenildi: Arda Güler 60 dakika sahada kaldı",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ3p4UG4zVVdScEpmVG5VRS1XRjRvZC1iVGdfaVZjVmFFbG8xZUFNbkswSHVyVG9yNUh6d3Q5WDZaR08zUFQ0d2Fud3p5UC1SN2R6Q3p4T2F5SHQxeWNXVHUwUEx0VG5Yd25BYnIySWRvbUdUWm9pN1FqYnJuaTk3ZjBsUEpzMUs1UDN5YlRJSjEwMTNoMWxyODdac3BZc3ZjSGxNVDBuRks3N1k?oc=5",
+       "source": "12punto",
+       "lang": "tr",
+       "published": "2026-11-28T22:02Z"
+      },
+      {
+       "title": "REAL MADRID'İN 10 MAÇLIK GALİBİYET SERİSİ, KENDİ EVİNDE ALAVES'E 2-1 YENİLMESİYLE SON BULDU. ARDA GÜLER MAÇTA 60 DAKİKA FORMA GİYDİ.",
+       "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQSWNEZ3NBVDNfU2d4OGFfUGVqTFpwOTVFMWJBdV9KLUNyRVdiTGZGRkt1LUNnbEkyRTVvMVRsbnQ5WkhadUJTaHRicVVrMjdyYzRSNTJTODdJdkdqdlVnVHc1TGFqYnNhM2ZPaW45NTUzUmtsZ2VrMWJFU3M2Rnk4SWZYWXpUNXBCaERpZ1lHU0pXVzR0blNReER0OUtZNVRsdXRjcWhfcXJBcWd3SkVEUEJTYVJCeVpWaldYc3pZcHFzS25ab214NGpBX0lzNXVlVDZoN3BKT1NFLUttNkhabHVMZjYyMXpXcklMcFd2TDZKb1ZoSUNMLW43cE9KOW1TUEdCaXloWUFmMlE0aXNnSV9TM3pWMUdaeWRn?oc=5",
+       "source": "Turkuvaz Radyolar",
+       "lang": "tr",
+       "published": "2026-11-29T05:18Z"
+      },
+      {
+       "title": "Alavés beat Real Madrid 2-1 despite 24 shots at the Bernabéu",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONExNRWJUTE5MR2RuZzktOEZHcnZGSEtPUm9qT1c5OU42LWlaelQ0QUJhVUpoLU9SUGg3TENWMm9aVmZhX1VqY1B3dmNHY0ZFa1BSeWVqRmZGUGpZOEx0T0R2enQzLThkbEh5ZXR1MUZsTGRuX3hsTHhLUTVQWUZOVXRLM2JJYjBCX2VqSFZiNllOa096TWc?oc=5",
+       "source": "Sofascore",
+       "lang": "en",
+       "published": "2026-11-28T22:02Z"
+      },
+      {
+       "title": "Batacazo imprevisto",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81U0RLQkxfMFBmMVk1blBFeExwTERXNkdTOTlac1FFbXY2QWxXNXFCZlZnaEM2SGpwVko3Z01zXzFpVTlIOF9nYXE5ZHFxblFhNUpoY3NCcVdiaVdLY1lEc3BSMjhuUFNURG91NdIBgAFBVV95cUxQby1rOFRwWjB3VF9qbF8xUUlrdG5DXzhUbzlsajNtb2cwM1FNQmZvOEhhZW1EckhmN2NmWHBhZmNMRDZzN2xzUUxCRUZlQWZlbzF5Z1hiVWpURVBQOXJ1UzkzX29rY1RPeGFLSFVXTzdZMmpxdEdDWlNWOHVyMFd6Yw?oc=5",
+       "source": "Diario AS",
+       "lang": "es",
+       "published": "2026-11-28T21:54Z"
+      },
+      {
+       "title": "Real Madrid collapsed at home! Arda went off, and a minute later a goal came.",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQzNRNVRURDJ4OTdZbkpROGRmbHpMRzJXRzJZdEtWb3BlN1g5NVlZazV1T2tGVHB1MkpJWTJvQURBMkJ2VDd5WGVTSTVNZm9hb0VBaHBLYkFTRTJEcUt2VEVQUTMtcmNEbFZOWkRjN0xIc3RDeGFBM094SVlpZjQyek5QdDNJNzZjalE?oc=5",
+       "source": "Haberler.com",
+       "lang": "en",
+       "published": "2026-11-28T22:23Z"
+      },
+      {
+       "title": "La escena del cambio de Arda Güler en el 60′",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUmJ0R3d4eUVSZTUtRlZ6V1BFWDgyNXBnZXFmc3VGVGdrN1QwVHUzWTVDVU5BYnc2MURwek1KaG45RXRQTjFJaTJxZERLVk9xN1I1ckJBclRwSHFISzZSbmgwMDUxeHQ3Nk4tenBzTmx2aThZMWtKMDYzcm9HOWhjN2pPRFBIejcyM2tV0gGfAUFVX3lxTE5USlJyYnhhZU12bWxIZ3d2MzVSQ25jQnA0b2VKQXdwaTJ0Vi1GTkxLa3BraEFWNmhPVDBGMzk2ZzZfZzlzeEhYQXZkUWZ1TWZVaGx3U3FVelUxeE0xV2tLbGkzYzV0bmpKRXpXNTJLOXpwb3hkbnIwaE5TWEtDSFhWVG5GTjVfVV9fbHhCLTZLVl9nYU93WnRTREhXUXluNA?oc=5",
+       "source": "Diario AS",
+       "lang": "es",
+       "published": "2026-11-28T22:05Z"
+      },
+      {
+       "title": "Polémica en el Bernabéu: Soto Grado se encara con Arda Güler y Mourinho ve la amarilla tras estallar",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc0JtNG5DVUtBM2dlVWhQcjlfeWlsMHBDTW9jSkhmbWU5UDdlejNfOFFzS0RRdU1WNlFpWDY5X1c4MmZxVzVXR1ZLbVRkR2lwaFRzQ3lBUDAwWldqSV9TNzJHZFBUYnd3SU5ONGZrbk5lWkJjQ1VLWUVydTlramhBSzdPbl8tb0ljTTVHaGJobFJtWW1lcldnb21HUjdHQkJZM3JYTzZMVGkyejg0QnozclF5SUZZdmtjRVQwYVpsS29hQQ?oc=5",
+       "source": "Bernabéu Digital",
+       "lang": "es",
+       "published": "2026-11-28T21:00Z"
+      },
+      {
+       "title": "REAL MADRID'İN 10 MAÇLIK GALİBİYET SERİSİ, KENDİ EVİNDE ALAVES'E 2-1 YENİLMESİYLE SON BULDU. ARDA GÜLER MAÇTA 60 DAKİKA FORMA GİYDİ.",
+       "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQSWNEZ3NBVDNfU2d4OGFfUGVqTFpwOTVFMWJBdV9KLUNyRVdiTGZGRkt1LUNnbEkyRTVvMVRsbnQ5WkhadUJTaHRicVVrMjdyYzRSNTJTODdJdkdqdlVnVHc1TGFqYnNhM2ZPaW45NTUzUmtsZ2VrMWJFU3M2Rnk4SWZYWXpUNXBCaERpZ1lHU0pXVzR0blNReER0OUtZNVRsdXRjcWhfcXJBcWd3SkVEUEJTYVJCeVpWaldYc3pZcHFzS25ab214NGpBX0lzNXVlVDZoN3BKT1NFLUttNkhabHVMZjYyMXpXcklMcFd2TDZKb1ZoSUNMLW43cE9KOW1TUEdCaXloWUFmMlE0aXNnSV9TM3pWMUdaeWRn?oc=5",
+       "source": "Turkuvaz Radyolar",
+       "lang": "tr",
+       "published": "2026-11-29T05:18Z"
+      }
+     ],
+     "read_articles": 1,
+     "sid": "arda_guler-1"
+    },
+    {
+     "importance": 8,
+     "headline": "Mourinho, Alaves yenilgisinde Arda Güler'i çıkarma kararını savundu; Güler'in kızgın ayrıldığı ve Vinicius'un yuhalandığı haberlerinin uydurma olduğunu söyledi.",
+     "title": "Mourinho, Arda Güler'i oyundan alma kararını savundu",
+     "detail": "Real Madrid Teknik Direktörü Jose Mourinho, Alaves'e 2-1 yenilen maçın ardından Arda Güler'i oyundan alma kararını açıkladı. Mourinho, rakibin savunma bölgesine yığıldığını, topu kazandığında oyun kurmak yerine direkt ileri oynadığını ve Real Madrid'de ceza sahasında yeterli oyuncu bulunmadığını söyledi.\n\nMourinho, Carlos Espi'yi oyuna almanın çözüm olacağını düşündüğünü belirtti. Yalnızca Arda Güler'i ya da Vinicius'u çıkarma seçeneği olduğunu, Diomande ile Vinicius'un kanatlarda genişlik sağlayacağını, Arda ile Bernardo Silva'nın ise benzer işi yaptığını ifade etti.\n\nMourinho ayrıca, Real Madrid kaybettiğinde bunun büyük haber olduğunu, Güler'in kızgın ayrıldığı ya da Vinicius'un yuhalandığı yönündeki haberlerin uydurma olduğunu söyledi.",
+     "sources": [
+      {
+       "title": "La reflexión de Mourinho para intentar explicar el cambio de Arda: \"Pensé que sólo tenía dos opciones\"",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTkVOMXA5WDc5YktaLVRTVkdGQWpOdDBGdW5RVnJkSGFORWhxXzZfcDJMNlk5WW54cV9ZM0staVY1eFAyUEY3VVJMd0ZTQnQwcEhXSXd0SzI1T3N3SG01eENocGx0c0luQjFVZjVsUDFabFRJdGdtU0VsNmFDbzN5VkI5V2ptcGVIZFJXUGRWLU4wc1NKSTF1NnR3MTdoQzgxOHFndXZkM3FIWjJhdW8wdGtjbG5ZWVBDUk1xWkJzekRwa0tNSXY1Y0xmdXZYdV85anfSAdIBQVVfeXFMTzB2TDJsZUdnRWxQeWdhamFRWFh6Q014NE5maGU0TXVWeVh5TUQxSVppQmZ1T1hQYU5sWDBHdmdtR1h1RnJMNGZvOXRCb04tdm9QWWtUYlBsaTNyVmhCclVTSUJ2WEVUTlpXZExzNmxzV3RUYk02NGlBc3hEbGVleFlXaldlT2phYlhuQ3RzQWZMVVMzZ3Blc0V1Zy1oTGxFNDRUT29vZ0I4VTJRRVBPdUxQeUlraXd0NWZHR3dDUHlyeFgyOG9YdGVKUnlKNnVqU2dR?oc=5",
+       "source": "MARCA",
+       "lang": "es",
+       "published": "2026-11-29T08:29Z"
+      },
+      {
+       "title": "¿Por qué Mou sustituyó a Arda Güler?",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWFZBb0dKSFdQQzZ6dmVEZmR3cjBaRHNkV3pNQVA1cWRjanMzWnVuSmJ6VmFnZkRpLThPeGVHYXlYdXVqSTlES01rc3B5WDlqV0dtdFB6NHJuTkFVRms3SmFoTjY2akcwMk1VUXBocDI5S0xZUFYwV05sZTg3RFJtVUhwTjJPb0loQS1RbVVDTDFKWEp40gGUAUFVX3lxTE5uTE1oTGx6bXk5WTZRczNvQ2lMV1B5S1VtMnlFZkhSODFGOHpDSi1OckxpWjNJaS0temZGUHIyUG5paTROemsxSmM0QnJvVGdvRTRHWnh2WWJwVHNQQnhMOHZFV3NsaEFRa1pfWVZEaEhrTy0xdFRhQ3gtQl9RUDI1aVQ5c2VqdWdFaW5NUXd5RWFJR0Q?oc=5",
+       "source": "MARCA",
+       "lang": "es",
+       "published": "2026-11-28T23:17Z"
+      },
+      {
+       "title": "Mourinho explains his decision to take Arda Güler out of the game",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdHpNT0hPUE1laHh5SDJhem5rUEJjZGI1dVVkSTRIS3IwNnZwcDZfWThxenRfUW9rZ1FkbzNQZFZONUx5Sk1MX1VraEctUnFEQnozV2dnN1BFRFhVc25kQlZ3NzRLRVdXVENWZXhxT1AtUWl4UnYwOGN3MHVVMm5pazFndlJlbm84T0o1TVpkYmVMbWdCTEJTdHluYllsQzQ0MGtjbGJR?oc=5",
+       "source": "Managing Madrid",
+       "lang": "en",
+       "published": "2026-11-29T09:58Z"
+      },
+      {
+       "title": "'Intention wasn't to keep possession': Mourinho explains why he substituted Arda Guler against Alaves",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM3pOcXM4MWQ2OEk3RlduVjN5MURIVmt2d1ZmZGYtQXlGRTVPUTFMMzFwcENYM0hpYVhBZjJ5cE9TVHUtQzREdmludnI0M2dnTDl0cWxYYlV5M1ZsbUZFbFJBaXJHYmR2S185VXpZRDBwcnh6QW1paWMzNTRiOW1KNjNCOXBDV2FaWFZnOU1kei0zb0ZUUHBvQ0RiSHctVU82V1ozSNIBqgFBVV95cUxPOFFQRmN3T1VIdC01UmRWcElOTVNJV3BlUXFvdURCLVNNdldRQ1F1X251WjM0VFRyRlJYazRGdFdISVdfaEk1bWRCMXZvRUphdnhHZlVaUWZSMEllSFhSR1BFUU1iYldpUWhTWUFLdXBMeExUSzF3UlZzMVBDM3I0UFgySktxaXBhaC1jbnF0RElwejBic29TVmxvTnc3aHo1aXI4Q2VWVFJYZw?oc=5",
+       "source": "Tribuna.com",
+       "lang": "en",
+       "published": "2026-11-28T22:31Z"
+      },
+      {
+       "title": "Mourinho explica el cambio de Güler por Espí y niega polémicas con Arda o Vinicius: \"No tenéis necesidad de historias\"",
+       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOR0lMeVRWM0ZmQUxoLUZjcUNiZ0VYMkstaFJmYkVwUFNGbWVfNGt3dVJrRTZGa2hPQzVEVGFnU1pGUE0tQ1BodDVrVkR5OGJmTUZrTzRfeHRNcEstT0o3dXVXMWxMdlBvcDlyY2NwNG0zMEJCcDNKcWxwd19GS2NqUTVUc0xxLU1wNHZWMmxvMzJkQmtxeXdzazhOcWVzR2FGM2JjQkh2R1N1bEVLYTNfOWU3SlZVM2wxOUY2Sk5RU3R6MnBkclQtYTA0bTNzT0NGMFlrTUpCRWlNNE0?oc=5",
+       "source": "El Desmarque",
+       "lang": "es",
+       "published": "2026-11-28T23:06Z"
+      },
+      {
+       "title": "Mourinho: \"Mi sensación es que cuando el Real Madrid pierde, esta es la gran historia, no necesitáis inventar que Güler se ha marchado cabreado o que Vinicius ha sido pitado\"",
+       "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOU2NheDd6Vll1QlYzcFBZcmJJOTU0dnBELThKSTA4TndfaU5ObFN6NzhfU2RVUVRpcmN4YlgzeURGSzNGeTdqdGlOMWM3TWlxRUpDRE5IZTNwLUpuZUswU3dMSGQtNGNUZVNob3QtUnpHY2d5QV9BY3MxbklfUG45TG9VMW4xeDVSTUtrYi1KTkhXUHlQQk5odnljdUdqV2lOblVIblhxWDd4U0NoZWpfRGdUNC0zSU8wZVlBNnhnN3R4QzIwOWFtYS0xclJDeEMxZ3VnbXNsWjMyTEFQMUFQaUlfbmM4RDdTVVlVQUtrTVRXd2tzOU9aWmMzSTdlU3NnTU01dUxpRDBKOTZJNlZPZ1B5dk5qNVdFYk9fZEFQN2ZUem5x0gGqAkFVX3lxTFBneGNhc3I2aWRjMTYzTjFuMkNxQmNNSmhwYmYzRVhHLWs2TE53V2V3ODBfWThPNGk3VnEyRHB2dkh2bVRGZVBYekk2Sk8xOGNxaWIyVmJhMXVJME1RLW1KQ2MxUEI3WHR5Tm5JT0Q5b2hLcGNPSXBXbExzYzFTS2QyaTZheTVlVUwxdWV1WF9ZOHFVRExMOGZwdWstUW5kbFFpV2FEbGEzZkQxT0JIRjM2OGg3anVYbS1MZmthVWU3M2w1WE9Gc05OQV9DRk1XdlJULTIwT3VkWUY5anVmWTd1bmNJQ0w4ZWl5ZWNHcDRwVWVxZnpkQUpqSUxhbVk3UndweXdHSzRoZm1PZnlPS0pSVWJBemc1Mm53TzFnVXBieG13cHd1RDBiRlE?oc=5",
+       "source": "COPE",
+       "lang": "es",
+       "published": "2026-11-28T22:49Z"
+      },
+      {
+       "title": "Jose Mourinho: “When Real Madrid loses, that’s the big story”",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS0NuNjJzREZnS3BxWEx1RllHUTM1S28xMnI0SXZWQU05U3huSC1YbjRTVFdNdFZRZGU2UFc3V0NqcjF5VHpnSnpNQ3dRTlFqZXJHbjZiMVU3Zy1sZkY3dEpPMC1Bd25oa2xNd2N2UE02UlJhS0tqQVhiV2hrOG1KZ1dFUEFlZkRfaUk1Y3ZBRUQ3WG9qVTR2Z2NHQkp4YXJkYlBlQ2FObThkam5OLUFqMTlVM21QQ3F3?oc=5",
+       "source": "Managing Madrid",
+       "lang": "en",
+       "published": "2026-11-28T23:59Z"
+      },
+      {
+       "title": "Mourinho, Arda Güler kararını açıkladı",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CNFFiX1kycGZZWExwUU9XUDNvZnk1Sm9pbTRGYnNuRkJKZ1l5dDJFTk5jVG9kM2k5XzFSMVk5TzVUNHhwZ2U2ZXZVX1BVbm85Mll6M2tWaVVpbE9ZQmF4eUJwaEhBcUhvWnotQ21EYWxoTXZoeFNlNXNiSXZqNms?oc=5",
+       "source": "Odatv",
+       "lang": "tr",
+       "published": "2026-11-29T08:41Z"
+      },
+      {
+       "title": "Mourinho Arda Güler'i neden oyundan aldığını açıkladı",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdXJaTmdRdnZ5S1F2M25rdmhHZzRKcTBDQzBCZGtvYWRXTjV2aTRScFBRRm9yMFM4aERKeWRZcExIenhkdm9PbW4xd1pQSU1LQjlRaG5Ea2pYYUNnZkoxdURiMWxmam9MN3lKMmc1dlpXdlhhcjNqRWh2VkVVNnQ1dGk1Ulo3MkV1YWNKdEQzSVU?oc=5",
+       "source": "12punto",
+       "lang": "tr",
+       "published": "2026-11-29T08:30Z"
+      },
+      {
+       "title": "Jose Mourinho, Real Madrid taraftarlarını isyan ettiren Arda Güler kararının nedenini açıkladı",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMEZPZFhPa0FIMHphMzdORGh5RVNJNTdDNWozZG9GRFNLQ3piTFNId0xvMVV6QVNRMjJRZDFHQzQ4Zmk2dXJ4blRFT0lkZDQwZnpWbFNoXzZWTlhPSDg3ZnQtWU9GWWJuczhjYWtpTG9IWnE5YTIwTzRmQ0Rna0tWdVBsYm1ManA5WUF2SDNLWXk5NEVDby04NEdaLVd5Q3BZUVMwUWd1OE1TcXduZ3J1NkszWUlhS09wLUVWRmR1LTRtVUVHbDBr?oc=5",
+       "source": "Ajansspor",
+       "lang": "tr",
+       "published": "2026-11-29T11:10Z"
+      }
+     ],
+     "read_articles": 1,
+     "sid": "arda_guler-2"
+    }
+   ],
+   "note": "",
+   "candidates": 131
+  },
+  {
+   "id": "real_madrid",
+   "title": "Real Madrid",
+   "stories": [],
+   "note": "Kayda değer bir gelişme yok.",
+   "candidates": 180
+  },
+  {
+   "id": "sampiyonlar_ligi",
+   "title": "Şampiyonlar Ligi",
+   "stories": [],
+   "note": "Kayda değer bir gelişme yok.",
+   "candidates": 120
+  },
+  {
+   "id": "premier_lig",
+   "title": "Premier Lig",
+   "stories": [],
+   "note": "Kayda değer bir gelişme yok.",
+   "candidates": 60
+  },
+  {
+   "id": "pc_donanim",
+   "title": "Donanım ve Çipler",
+   "stories": [
+    {
+     "importance": 8,
+     "headline": "Beyaz Saray, Nvidia çiplerinin Çin'e ulaştığı doğrulanırsa ihracat kontrollerini sıkılaştıracağını söyledi; Jensen Huang Kongre'de ifade verecek, TSMC ve Samsung bazı Çin sevkiyatlarını durdurdu.",
+     "title": "Beyaz Saray: Nvidia çipleri Çin'e ulaştıysa ihracat kontrolleri sıkılaşacak",
+     "detail": "Ulusal Ekonomi Konseyi Direktörü Kevin Hassett, CNN'e verdiği demeçte, en gelişmiş çiplerin Çin'in eline geçtiği doğrulanırsa ABD'nin ihracat kontrollerini sıkılaştıracağını söyledi. Hassett, yeni nesil gelişmiş çiplerin satışına ilişkin prosedürlerin de daha sıkı olacağını belirtti. Ona göre bu çipler yakında eskiyecek ve daha sıkı denetlenecek yenileriyle değiştirilecek.\n\nBloomberg, iki Çinli şirketin Nvidia'nın Blackwell çiplerini, Alice Huang ile bağlantılı bir Şanghay veri merkezine kurduğunu bildirmişti. Cumhuriyetçi Temsilci Michael McCaul, Trump'ın Jensen Huang'ı yeniden göreve getirmek için yaptığı baskının ulusal güvenlik riski yarattığını söyledi. Huang'ın bu hafta Kongre'de ifade vermesi bekleniyor. Çin basınındaki haberlere göre TSMC ve Samsung bazı Çin sevkiyatlarını durdurdu.",
+     "sources": [
+      {
+       "title": "特朗普顾问：若确认芯片流入中国，美国将收紧出口管制 提供者 Investing.com",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BYXBDUlZsejZ1cUpmRF9Tbm1zbzFha0c4R25TWXVzLW5heWJzcGJrTTFScUg2Y2Q0bjJtRUpzZlZnV0VONGdzLVY2V2pvTDQzREYybGVXTlpJdUVXMktKYi15WkpHZVRncUE?oc=5",
+       "source": "英为财情 Investing.com",
+       "lang": "zh",
+       "published": "2026-11-29T16:48Z"
+      },
+      {
+       "title": "Hassett says US will tighten chip controls if Nvidia chips reached China",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeHUxZE82SUNENDU3NzhHa094R3lCd25EQ1lVRTJVc3NfQ19KMTRKUS1rN1ZJM2ZSUG5USEpDV3luSzJsZkdMU3BsSFRHSGZ6OFZkckIyTzFudGlhai04ZGZmUHFHWmNURVNxNjF2OVFidVpIaUM5S2hMT1dWd21NMjhIbDNPSUFmTWVtS1JpWXBfREttdnhaUw?oc=5",
+       "source": "MLQ.ai",
+       "lang": "en",
+       "published": "2026-11-29T17:26Z"
+      },
+      {
+       "title": "White House signals tighter chip controls as Nvidia faces congressional scrutiny (NVDA:NASDAQ)",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSU5HemNYUTZMa1ZjTHpERlB5R0c0RkxWbWxkZzF4Sm9GRlBmTmxlelVvTy1wRERlX1FCQVNYQ3A0M0hsYWZRaW95Zm11ZHB0VHQybmtaSlBJZGFHR3BmaHY3azJ1VWRLODd4UHpjbEJBM3ltVFdyYlo3RkNjcEtHU1dqSTdmbzlvQm55d01jcUN5ZHBMRy1fQmNvb2thR1ZfZGxRY3owV2RWc3AyWTFnZzF6MEgyaW5jSnc?oc=5",
+       "source": "Seeking Alpha",
+       "lang": "en",
+       "published": "2026-11-29T17:10Z"
+      },
+      {
+       "title": "GOP, Trump on course to clash over chip export controls",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41Q18xTkRldklLNG02RnlEMElsMU5jeElici1hX1d2enc2cjJZVDdXUjEwWUV2N3Bwb3hhcDdqcHJIN01NbldINEh2eW5yczdRakRUeFJFaUNCbmJ2ZGhsNDU0Vm1DNVRXRUllLXFsREdJX2h0OUZGQWk5WW_SAYIBQVVfeXFMT1ZEZXkwMjR2QTF5RzIzTkUxWl9HdU9fWjhlUzBaSHdRdC1yR2tSQ0Z0TjR6MnZjejlzblZvUlJYclFKWVg4WDJ3WjEzR3FLdWNrcVBfcDI0YzZEQXgtWWRHWlFiOFkwanlybG5FdUdORklCNWRMT3UxWWlXaW94NW5LQQ?oc=5",
+       "source": "The Hill",
+       "lang": "en",
+       "published": "2026-11-29T11:00Z"
+      },
+      {
+       "title": "U.S. shuts China's back door to Nvidia chips — but could open one for Huawei",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVWVpWHE1M3ZLS1NkS21vaUJjZTYyUm9NcTdLYW9ZOGQ1Qm9HZTc0LUFzeHBncUdlSDdqeHh4aGVhbU4zMUtZeC1QNXJsWk43eF9jN2pJMHdOVmdrRlVFZTZDZzg1ZUkzOGo3eVlCYVFpYTJvRFBsRmJUNHBhTEdYTW0zUkRHdXNrSlI5VjJuMV9ZVm5wVGI2SGU2cHBXVzV2UnFNeWp3a3FGcnFGSGE1VURPQW9jR0pEYk56U2h1dEN1UQ?oc=5",
+       "source": "Korea JoongAng Daily",
+       "lang": "en",
+       "published": "2026-11-29T10:55Z"
+      },
+      {
+       "title": "The US is tightening access to Chinese AI chips through Nvidia's distribution network.",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSnNoaTFoN3EtOXFnQk1kUFVMZ1RyZUFnOWw3YnRpVnB5Skh4N2VCMmlRN00wQVpqQjFkUDJJQmNnRmRqMzdFVERvSWJlTmdEQzVPdWFWVTgwd0ZQZVppQktlRm1WUnVwM2ViQXJKVXZLdEN3NFB5a3VHbjBsVlZhcXpYUG0yVGJHdGpYV2Y2ci1XLVhyWF9iaVE1YjVRTlZwQ1RIVw?oc=5",
+       "source": "Vietnam.vn",
+       "lang": "en",
+       "published": "2026-11-29T11:42Z"
+      },
+      {
+       "title": "美国加强出口管制外媒：台积电、三星暂停部分对华芯片出货- 产业链",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1dUVVaWFxYlBQdW9yVkU1Vkc0cmlmdnA5RGZzWWdXX2RfRVJ6bEFvS0dvMnVCcUtBelJ6dHF1VE5uLWxtdE4xWHFVbVZ5cm9jVXloUGpwUQ?oc=5",
+       "source": "光通信Pro",
+       "lang": "zh",
+       "published": "2026-11-29T10:13Z"
+      },
+      {
+       "title": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips during Congressional hearings",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOclE5WEE1WmQyd09ld054RHJoTFg5T0dOejRuN3BfV0xlRVhpTjJHc2NfRWJ4WG9zSGdxc2d5bUg1SUpUOHRja0lSU1BKcHQ1NkZyS1QzYnY0Zjc1VS1RRlFBYkV2Y3hhR19relhESUVRVFg0d0VySEtPclFxNkp3VzZidDV1QTB6Qy1HTkNBVTREOHhRYmgwM3pGNWh1TThXZk9sNUFMY2FuWkxRR0NhNERKZVFTX3RpMEIw?oc=5",
+       "source": "NBC News",
+       "lang": "en",
+       "published": "2026-11-29T17:11Z"
+      },
+      {
+       "title": "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRHBsWEhjS3B1cmU2cG1wN0lpd2ZvcXY2czVrQTJfaTlYdmxiTzdnc0YwalRQNlk2bTZXMm9NdmphRFBwTTNuT1h4OFA3SElidDNKYzU2TnNxWWJRVTdFeGJiUDdTa3ZTTGNtODZYSDhiaVAzRkkxaXVxcHpXWnlWUTJITGszU2I0RTQ2TGEzcm02SThJRUxwLTR1VVpTLWdwN2dIQkdWMGhPMXNZYmg0d1ViWFU5VnpEQkHSAccBQVVfeXFMTXh3R2hncGVhc0VJQjRCUU9kczZKM1hnOWNOWmlGTlFNWjhoVnBsTklfNW5sNG5sTlpVenVBdUNCZFpzaG9NcjFFWDVmd2FDMTdDWmdvWEpKN1kycDVBVlRKWDMwNDhRRGh5WG5lMzE2XzJrckRJZ3pqV1hET2hxNXpIYnZVYzVaUnNjSnBjckpjZ3lMS2ZmajJ3VVExYnFKX0Q0d1VJTlJIaUpBVWxwWmdOd1JfUDMyVndSNnpsRDF0Q3FzNzN0SQ?oc=5",
+       "source": "The New Indian Express",
+       "lang": "en",
+       "published": "2026-11-29T17:15Z"
+      },
+      {
+       "title": "US to tighten controls if chips reached China, says Kevin Hassett",
+       "url": "https://www.moneycontrol.com/world/us-to-tighten-controls-if-chips-reached-china-says-kevin-hassett-article-14091272.html",
+       "source": "Moneycontrol",
+       "lang": "en",
+       "published": "2026-11-29T07:44Z"
+      }
+     ],
+     "read_articles": 1,
+     "sid": "pc_donanim-1"
+    }
+   ],
+   "note": "",
+   "candidates": 220
+  },
+  {
+   "id": "yerel_llm",
+   "title": "Local LLM",
+   "stories": [],
+   "note": "Kayda değer bir gelişme yok.",
+   "candidates": 144
+  },
+  {
+   "id": "yapay_zeka",
+   "title": "AI Gündemi",
+   "stories": [
+    {
+     "importance": 8,
+     "headline": "Google DeepMind'ın başına getirilen Koray Kavukcuoglu, Gemini'deki son sıçramanın ve dört yeni sürümün kendini geliştiren yapay zekadan (RSI) kaynaklandığını söyledi.",
+     "title": "DeepMind'ın yeni başkanı: Gemini'deki sıçrama kendini geliştiren yapay zekadan",
+     "detail": "Koray Kavukcuoglu, Google DeepMind'ın başına getirildi. Financial Times'a göre Kavukcuoglu, yapay zeka yeteneklerindeki son sıçramanın kendini geliştiren yapay zekadan kaynaklandığını söyledi.\n\nGoogle, aynı dönemde Gemini dil modelinin dört yeni sürümünü kullanıma sundu. Kavukcuoglu, şirketin son dönemdeki yapay zeka ilerlemesini ve bu sürümleri özyinelemeli kendini geliştirme (RSI) yöntemine bağladı.",
+     "sources": [
+      {
+       "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb19GLUViamFBNkd0MDliWUJqWmpsUUVWQzdVVTc0T2gyYS0zck53dGQycE1lZEFoVXF4TEdTZzNBOHJoNnZma2owWTFUeXhCQjR4N1ZxZnJiZXNrZmRnck1sUmpZNUdHRWFpNDhWNUV5U24xWDcyWVdQZ1dHeVg0dVIwMDI?oc=5",
+       "source": "Financial Times",
+       "lang": "en",
+       "published": "2026-11-29T05:02Z"
+      },
+      {
+       "title": "Google’s Koray Kavukcuoglu Attributes Company’s Recent AI Progress To RSI",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObU1TUTE0V29NbnBIRnNPa25sS3c4NFlJbk9ySHo0d21xUzJjTG1ienpqTzFvT1JINGV4NEQ0ZnE2Y3NsLUtfS240ZVBMbzBvS29ROXZhT0ltdVJaVGYyeGNNQVRVUzJnTU9sempMR1Rxa1BjYVdNTlRndFNIQWJjQnUzQU91bHRnbkJBVmp3dW5iZDA1eDMxdXkxN2FlX1k?oc=5",
+       "source": "OfficeChai",
+       "lang": "en",
+       "published": "2026-11-29T16:17Z"
+      },
+      {
+       "title": "Koray Kavukcuoglu Appointed Head of Google DeepMind as Google Launches Four New Gemini Language Model Versions",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQjUya1RBNXhxU1Z5X2RRY2xPN3hfNHhQTlhwQ3h0LVI1NDJfM2dhS2RrR2V1dTFRYWhJZ2pUdTliX3lkNjltbTlRSEl6X0l3Vm1xcVZkUG54aXlGYzRKd3pCY0VNTTdraklfLW5NczE4T0hyOWtja2x4ay1sYUswdU5hZWJ1LVB3ekhfbTgxcWdzWE03d05fRmdyblBQTVAtakJCZWtjV2xYY3FUTDF3aUFRcG1hYmJrcVFDa18ySFBKa0N3RWJ4Q9IByAFBVV95cUxNQjUya1RBNXhxU1Z5X2RRY2xPN3hfNHhQTlhwQ3h0LVI1NDJfM2dhS2RrR2V1dTFRYWhJZ2pUdTliX3lkNjltbTlRSEl6X0l3Vm1xcVZkUG54aXlGYzRKd3pCY0VNTTdraklfLW5NczE4T0hyOWtja2x4ay1sYUswdU5hZWJ1LVB3ekhfbTgxcWdzWE03d05fRmdyblBQTVAtakJCZWtjV2xYY3FUTDF3aUFRcG1hYmJrcVFDa18ySFBKa0N3RWJ4Qw?oc=5",
+       "source": "Inkorr",
+       "lang": "en",
+       "published": "2026-11-29T13:25Z"
+      },
+      {
+       "title": "Kavukcuoglu: RSI Fueled Gemini 4 Run (Nov 2026)",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR0pQa2E1R0Fydnh1blNVaEF5SHdXZkYtZFRPUFVuQUtERWYxWXlTOWloUnVXZ3gtZnVXaU5KQWVuQi1rb1d0TTNna1ZDdWZGQmYyTS1sdHVDWnBnYy1LajBVb0FIUDkwVjRDbUxDYm5ZWjRrbllUUFZwTEZXb29mVUd2dVY3NUJORDYxUVlzeldHODlG?oc=5",
+       "source": "explainx.ai",
+       "lang": "en",
+       "published": "2026-11-29T00:00Z"
+      },
+      {
+       "title": "DeepMind's Kavukcuoglu links recursive self-improvement to Gemini gains",
+       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0yWG5WTDF4U2xrZ2RqZlEzRWNZM01ia09DbWhPa3ptT0U1TTY5dUFxemJTMFFTLVdXbFJNTlFWWG52UQ?oc=5",
+       "source": "Digg",
+       "lang": "en",
+       "published": "2026-11-29T12:52Z"
+      },
+      {
+       "title": "DeepMind Credits Self-Improving AI for 4 Gemini Releases",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd1VnMGNKdU1kZDBlWUtOOEZRNWZxc2tlM2ZKSFF2SnNwUFl4SU5oNUREbmY0TUpPclg1T0ZjVzRwaDlKY3RVck1pTXNyVHA3TDlIOGwtY3BNTEdxSFZRXzd1bURvV2xaaXljdEF2clJVZkpOaWNUa3VoMDhfeFY2Z25mOFFGaEl3NzBuM082WWZOQQ?oc=5",
+       "source": "shattered.io",
+       "lang": "en",
+       "published": "2026-11-29T16:39Z"
+      },
+      {
+       "title": "Tech Insight: Gemini's recent performance leap driven by AI self-improvement",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ3cxRW85VDlxdi1DZnJYNHFHa1Mtd2xwSjZFUy12M0ZqelhncEQzOEpqT3k2NmlZcjBURDBsbl9wQ1lqVzNuaUJicFJqOGpQaHlBcTljbGF1b2llRU9UUDcwSjJ4dmJ2QlpvS1YtQ0JFTUNqOXR0RUVEQVpfeTRsSTN3ZHJfVnd1QnQ2LVBmLXNETnUxeHlHdDRFbC15a01Zd1dqRHRPTUhQLU5tcHdKbDJLNThqLUIzVHg2Ng?oc=5",
+       "source": "디지털투데이",
+       "lang": "en",
+       "published": "2026-11-29T12:04Z"
+      },
+      {
+       "title": "DeepMind's Kavukcuoglu credits self-improving AI for Google's Gemini run",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZE04X0hsNUYzQkVFdTNTWHo3dmJJZy0tV0hSZFpiV1hjdTU4WTRZYnMwbzg2cjJPTlN4QVF6MEdXal8yd1JrUnhjSG1VZlhjd29vYnlhUThhdlFXRVpLSWNOYjVMVDhEQzdLQzhLZVlwbEh2ZW9yUDBvdUtOU2YwR3FCYzZPWWc3bmhlQmt3X3NENkdmZVE?oc=5",
+       "source": "MLQ.ai",
+       "lang": "en",
+       "published": "2026-11-29T05:26Z"
+      },
+      {
+       "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+       "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
+       "source": "Financial Times",
+       "lang": "en",
+       "published": "2026-11-28T21:00Z"
+      }
+     ],
+     "read_articles": 0,
+     "sid": "yapay_zeka-1"
+    },
+    {
+     "importance": 8,
+     "headline": "Yapay zeka hisselerindeki satış dalgası Nasdaq'ı bir haftada yüzde 10, Nvidia'yı yüzde 23 düşürdü; Güney Kore borsasının yüzde 116'lık yükselişi de sona erdi.",
+     "title": "Yapay zeka hisselerinde sert satış: Nasdaq haftada yüzde 10 düştü",
+     "detail": "Yapay zeka hisselerindeki satış dalgası Nasdaq'ı bir haftada yüzde 10 geriletti. Nvidia hisseleri aynı sürede yüzde 23 değer kaybetti.\n\nBusiness Times'a göre yapay zeka rallisinin çözülmesiyle Güney Kore hisselerindeki yüzde 116'lık yükseliş de sona erdi. Investing.com Türkiye, rallinin bitmesiyle Güney Kore hisselerinin 2027'ye belirsiz girdiğini yazdı. Taipei Times ise Güney Kore'deki hisse senedi kurtarma fonunun iki katına çıkabileceğini bildirdi.",
+     "sources": [
+      {
+       "title": "AI stock rout sends Nasdaq tumbling 10% in a week, Nvidia plunges 23%",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWEVOMzZyNGRDMWR0TWYzSjhyUW1Hckx0MmphdzFDMmNNbTdjWDhUZ3diZDZxUl9TcTBjdVdoQVFRNGNaOGhiajdPS1BPZHFvbzBYbkhsVzVFejE1N05lNHF2MkRHN0hxOHI4clNmMmk5cTFHVjV6VzVaOFBRVXJuZFYxYWFWamgyTDBWLXJTWl9mZWpjMVdCWllSc2dzWmpEdERxSXVZRGc?oc=5",
+       "source": "Gulf Business",
+       "lang": "en",
+       "published": "2026-11-29T05:05Z"
+      },
+      {
+       "title": "South Korean stocks’ 116% run gives way to a bust with few parallels as AI trade unravels",
+       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNc2ZWOGxqbHZQVk1pWE5XME1LcWFXa0dXOUk1LWdDLWVRVjRMb2RwS2w4ZGNUbDhNUFB5bklnZlpqbFJWWElPbWFJSmVpQUFYcDI4dWJGX3hwMFVMa2VLSERPR2tvX1hKejJEakYyRjNqRnVudWY1NE5FVC1mV0MzSHZWT3NWMkpnSVdOVW1BYnBXTjQzR0dZYUFQcG1KN2JpN1M3a2xMVjE3aHBLaWZRaFFsTWd5Tk1fbjFlWmQ4RU14akR2anNDMmlYZW82Q2pkaV9NNDB5VFFlZmp6RGpBTGdZcmNQX0k?oc=5",
+       "source": "The Business Times",
+       "lang": "en",
+       "published": "2026-11-29T01:55Z"
+      },
+      {
+       "title": "Yapay zeka rallisinin sona ermesiyle Güney Kore hisseleri 2027’ye belirsiz giriyor",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaW55VjcwaGphQ3JfRTh3cnhpLWIyOGVSRXNaUVRRVEk5Qm1VOEU3VnFlemlISUhua2wwN0NkZUFKdkNPczlOT09PNEc3NHo2UjlTUTF4Zm5uY1pZR0tIS0xWQ3ZKQTBGZkU5UXVrV1JQMGQ5U0RubEdjWUxiWUhKQk1iTXFDV0ZLRkwxcFV3ZFB2YWctYV9BdUdCQnZVWFJocUwtTFdVNU42V0pNd2tzVWs1czVqdjZWbmFTaDZoQVE1OGxGdTB5LTdtdDFWOEx0STc0?oc=5",
+       "source": "Investing.com Türkiye",
+       "lang": "tr",
+       "published": "2026-11-29T03:51Z"
+      },
+      {
+       "title": "S Korea stock rescue fund might double",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10d0dkSy1zNjd4b0JGUFdHMXFyYmFCV2RrM1BKYVJjSTVoQ0hzQW1PWHE0NDBVY1YzbU56R3pvNWhrZ054NXlWbHkzVDZFSE5ZNmpKbDMxTGloLWh6MEJpY0dSVjUtRjJFWFdlMDFHZDVkLW5kSXc?oc=5",
+       "source": "Taipei Times",
+       "lang": "en",
+       "published": "2026-11-29T16:00Z"
+      }
+     ],
+     "read_articles": 0,
+     "sid": "yapay_zeka-2"
+    }
+   ],
+   "note": "",
+   "candidates": 195
+  },
+  {
+   "id": "ai_kodlama",
+   "title": "AI Kodlama Araçları",
+   "stories": [
+    {
+     "importance": 7,
+     "headline": "DeepSeek Harness oturum günlüklerini varsayılan olarak yüklüyor; kullanıcılar bunu hırsızlıklarla ilişkilendiriyor, özelliği kapatma yöntemi paylaşıldı.",
+     "title": "DeepSeek Harness oturum günlüklerini varsayılan olarak yüklüyor",
+     "detail": "DeepSeek Harness, oturum günlüklerini varsayılan ayarlarda yüklüyor. MLQ.ai'ye göre bazı kullanıcılar bu durumu yaşanan hırsızlıklarla ilişkilendiriyor.\n\nPasquale Pillitteri, günlük yüklemesini kapatmanın yolunu paylaştı.",
+     "sources": [
+      {
+       "title": "DeepSeek Harness uploads session logs by default, how to turn it off",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWnBwZm5WOEQtT2FQQzA0T1hwN3Z0Y1pLNklxc2RhajdXRGYtS1lDR3BrWjZnU052WXRUS2Y1OVdGX2U1TUwtclhDdzd1YmxES0s0XzBkbjE2Vmc4M2gweVdfS080WlpKajUtN0Foai15aDZyQ2ZnNkRYb05URFlPQ200WUQzeXJTRnNHekRSdjc3Zw?oc=5",
+       "source": "Pasquale Pillitteri",
+       "lang": "en",
+       "published": "2026-11-29T17:26Z"
+      },
+      {
+       "title": "DeepSeek Harness log upload is on by default as users tie it to thefts",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWmRkenN3aFA1SjBhUWN1bDNTOU1McVQ0Vmg1VldQbjB4MXFNbUZkMjk2NmM2Mzk5TWJNSkVOdUozb09ockI4Y0NjVmZDREoxSWxjU1BsVjhZeGM4TjNSN3ZLbUFnSDhFU3gwSWgzTTd3ejRuR083LTd1VHlEamlBTDdwaFM2aVAxQmhfSjZ6V2xhektITEE?oc=5",
+       "source": "MLQ.ai",
+       "lang": "en",
+       "published": "2026-11-29T12:41Z"
+      }
+     ],
+     "read_articles": 0,
+     "sid": "ai_kodlama-1"
+    }
+   ],
+   "note": "",
+   "candidates": 121
+  },
+  {
+   "id": "teknoloji",
+   "title": "Teknoloji Gündemi",
+   "stories": [
+    {
+     "importance": 7,
+     "headline": "Shenzhou-23 mürettebat aracı Çin uzay istasyonundan ayrıldı; ilk yabancı astronot Muhammed Çişang Ali'nin de aralarında olduğu üç astronotun yakında Dünya'ya dönmesi bekleniyor.",
+     "title": "Shenzhou-23 uzay istasyonundan ayrıldı, ilk yabancı astronot dönüyor",
+     "detail": "Çin İnsanlı Uzay Mühendisliği Ofisi'ne göre Shenzhou-23 insanlı uzay aracı, Pekin saatiyle 29 Kasım 2026'da 23.42'de uzay istasyonu kompleksinden başarıyla ayrıldı. Astronotlar Zhang Zhiyuan, Li Jiaying ve Muhammed Çişang Ali, ayrılıktan önce istasyonun durum ayarlarını yaptı, deney verilerini yere aktardı ve görev devri yaptı. Dönüş kapsülünün yer komutuyla uygun bir zamanda atmosfere girmesi planlanıyor.\n\nÇişang Ali, Çin uzay istasyonuna giden ilk yabancı astronot ve ülkenin Hong Kong'dan ilk astronotu olarak anılıyor. Dönüş, Dongfeng iniş sahasının ilk kez bir yabancı astronotu karşılaması anlamına gelecek. Araç 3 turluk hızlı dönüş programı uyguluyor: yaklaşık 4,5 saatlik bağımsız uçuşun ardından başlayacak iniş yaklaşık 50 dakika sürecek.\n\nShenzhou-24 ekibi 25 Kasım'da fırlatıldı. Zhu Yangzhu, bir yıllık yörünge deneyi için istasyonda kalacak.",
+     "sources": [
+      {
+       "title": "神舟二十三号载人飞船顺利撤离空间站组合体",
+       "url": "https://www.ithome.com/1/034/245.htm",
+       "source": "IT之家",
+       "lang": "zh",
+       "published": "2026-11-29T16:02Z"
+      },
+      {
+       "title": "神舟二十三号载人飞船返回舱即将返回，空中分队准备就绪",
+       "url": "https://www.ithome.com/1/034/223.htm",
+       "source": "IT之家",
+       "lang": "zh",
+       "published": "2026-11-29T13:37Z"
+      },
+      {
+       "title": "东风着陆场将首次迎回外籍航天员，目前各项准备工作已就绪",
+       "url": "https://www.ithome.com/1/034/207.htm",
+       "source": "IT之家",
+       "lang": "zh",
+       "published": "2026-11-29T11:44Z"
+      }
+     ],
+     "read_articles": 3,
+     "sid": "teknoloji-1"
+    },
+    {
+     "importance": 7,
+     "headline": "Waymo, otoyolda kapalı şeritlere giren araçlar nedeniyle 4.400'den fazla robotaksisini yazılım güncellemesiyle geri çağırdı; Kaliforniya otoyol operasyonlarını yasakladı.",
+     "title": "Waymo 4.400'den fazla robotaksiyi geri çağırdı",
+     "detail": "Futurism'e dayandırılan habere göre Waymo, otoyolda kapalı şeritlere giren araçlar nedeniyle 4.400'den fazla otonom taksisi için yazılım geri çağırması başlattı. Kaliforniya'daki düzenleyici kurum, Waymo araçlarının eyaletteki otoyollarda hizmet vermesini yasakladı.\n\nABD Ulusal Karayolu Trafik Güvenliği Dairesi'ne sunulan geri çağırma belgelerine göre 1 Ekim ile 6 Kasım arasında 8 olay yaşandı. Beşinci ve altıncı nesil sürüş sistemini kullanan araçlar, konilerle kapatılmış otoyol şantiye şeritlerine girdi. Waymo, 6 Kasım'da sorunu gidermeye yönelik bir yazılım güncellemesi yayımladı, ancak birkaç gün sonra benzer bir olay daha yaşandı.\n\nWaymo, iki gönüllü yazılım geri çağırmasının araçların kapalı şeritleri ve elle yönetilen kavşakları tanıma becerisini iyileştirmeyi amaçladığını belirtti. Yasak, Waymo kusurun giderildiğini yeterince kanıtlayana kadar sürecek.",
+     "sources": [
+      {
+       "title": "Waymo召回4400台Robotaxi 高速运营遭官方叫停",
+       "url": "https://www.cnbeta.com.tw/articles/tech/1588404.htm",
+       "source": "cnBeta",
+       "lang": "zh",
+       "published": "2026-11-29T07:06Z"
+      }
+     ],
+     "read_articles": 1,
+     "sid": "teknoloji-2"
+    },
+    {
+     "importance": 7,
+     "headline": "Washington Post'a göre İran, ABD ile savaşın ilk günlerinde ABD üslerine yönelik saldırılarda Starlink uydularını kullandı; SpaceX haberi yalanladı, ancak kimlik doğrulamasını sıkılaştırdığı bildirildi.",
+     "title": "Washington Post: İran savaşta Starlink kullandı, SpaceX yalanladı",
+     "detail": "Washington Post'a göre İran, ABD ile savaşın ilk günlerinde Orta Doğu'daki ABD askeri üslerine yönelik saldırılarda Starlink uydularından yararlandı. Savunma Bakanı Pete Hegseth ile paylaşılan gizli bir rapor, İran'ın ABD geleneksel iletişim sistemlerini hedef almasının ardından Starlink'i alternatif iletişim yolu olarak kullandığını ve saldırı insansız hava aracı operasyonlarını bu yolla yönettiğini aktarıyor. İran'ın 1 Mart'ta Kuveyt'teki bir ABD askeri tesisine düzenlediği saldırıda altı ABD askeri öldü.\n\nHaberde, Elon Musk'ın durumu öğrenince öfkelendiği belirtiliyor. SpaceX, yeniden satıcılara her müşterinin kimliğini doğrulama zorunluluğu getirdi ve Dolaylı Yeniden Satış Programı'nı durdurdu.\n\nSpaceX haberi \"kesinlikle yanlış\" diye nitelendirdi ve Starlink'in İran güçlerince kullanıldığına dair kanıt bulunmadığını açıkladı. Pentagon sözcüsü Sean Parnell da konuyla ilgili bir rapor kaydı bulunmadığını söyledi.",
+     "sources": [
+      {
+       "title": "Iran reportedly used Starlink in war with US",
+       "url": "https://www.theverge.com/science/1045688/iran-starlink-war",
+       "source": "The Verge",
+       "lang": "en",
+       "published": "2026-11-29T16:07Z"
+      },
+      {
+       "title": "Iran reportedly used Starlink in military operations against U.S.",
+       "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+       "source": "TechCrunch",
+       "lang": "en",
+       "published": "2026-11-28T22:28Z"
+      }
+     ],
+     "read_articles": 2,
+     "sid": "teknoloji-3"
+    },
+    {
+     "importance": 7,
+     "headline": "Uber, Delivery Hero için yaptığı alım teklifinde sermayenin yaklaşık yüzde 87,13'ünü topladı; işlemin 2027'nin ikinci yarısında tamamlanması bekleniyor.",
+     "title": "Uber, Delivery Hero'nun yaklaşık yüzde 87'sini topladı",
+     "detail": "Uber, Delivery Hero için yaptığı gönüllü kamu alım teklifinin nihai sonuçlarını açıkladı. 24 Kasım'da sona eren ek kabul süresinin ardından Uber, Almanya merkezli yemek siparişi şirketinin sermayesinin yaklaşık yüzde 87,13'ünü elde etti.\n\nİşlemin tamamlanması için kalan teklif koşullarının, yani birleşme incelemesi ve diğer düzenleyici onayların alınması gerekiyor. Uber, işlemin 2027'nin ikinci yarısında tamamlanmasını bekliyor.\n\nBerlin merkezli Delivery Hero 60'tan fazla pazarda faaliyet gösteriyor. Şirketin hisseleri bu yıl yaklaşık yüzde 62 yükseldi ve piyasa değeri yaklaşık 11,2 milyar avro.",
+     "sources": [
+      {
+       "title": "优步收购德国外卖巨头 Delivery Hero 要约获 87.13% 股本支持，交易预计 2027 年下半年完成",
+       "url": "https://www.ithome.com/1/034/217.htm",
+       "source": "IT之家",
+       "lang": "zh",
+       "published": "2026-11-29T12:56Z"
+      }
+     ],
+     "read_articles": 0,
+     "sid": "teknoloji-4"
+    },
+    {
+     "importance": 7,
+     "headline": "Changan, Guangzhou Fuarı'nda 350 Wh/kg ve üzeri enerji yoğunluğuna sahip kendi katı hal bataryası 'Jinzhongzhao'yu sergiledi; araç tarafında geliştirme sürüyor.",
+     "title": "Changan, katı hal bataryası Jinzhongzhao'yu Guangzhou Fuarı'nda tanıttı",
+     "detail": "Changan Automobile, 27 Kasım'da açılan 2026 Guangzhou Uluslararası Otomobil Fuarı'nda kendi geliştirdiği Jinzhongzhao katı hal bataryasını ve bu bataryayla çalışan bir akıllı robotu sergiledi. Bataryada ötektik epitaksiyel üçlü katot, nar tanesi biçimli silikon anot ve yanmayan katı elektrolit kullanılıyor.\n\nŞirkete göre enerji yoğunluğu 350 Wh/kg ve üzerinde; bu, mevcut ana akım sıvı bataryalardan yüzde 100'den fazla yüksek. Araca takıldığında toplam menzilin 1.500 km'yi aşması hedefleniyor. Batarya 200 derece sıcak kutu, 10 iğne delme ve 3 ağır darbe testlerini geçti.\n\nChangan, bataryanın robotlar gibi yeni alanlardaki uyum doğrulamalarını hızlandırıyor. Araç tarafındaki geliştirme çalışmaları sürüyor; sırada gösterim amaçlı araç testleri ve küçük ölçekli uygulamalar var.",
+     "sources": [
+      {
+       "title": "长安汽车：金钟罩固态电池整车端开发工作稳步推进，能量密度≥350Wh/kg",
+       "url": "https://www.ithome.com/1/034/177.htm",
+       "source": "IT之家",
+       "lang": "zh",
+       "published": "2026-11-29T09:54Z"
+      },
+      {
+       "title": "长安汽车发布金钟罩固态电池，能量密度超350Wh/kg",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02OVhzRGk3cHZ5aHI3ZnBvSUN4eTRBRXltRmhlVEl4VWJVSV9FOTQzZ0dMRk1GVHdQODNPd1BndjZoZUpFU01ZcVRKUTZFbGwyRlI4djNjanlnS0VyN2c?oc=5",
+       "source": "DoNews",
+       "lang": "zh",
+       "published": "2026-11-29T10:09Z"
+      },
+      {
+       "title": "长安汽车在2026广州车展展出自研金钟罩固态电池",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1ajVscThVNjlYSURlcFBrMDZtUGlUcGhoRUs2NkJrdjBDeHhQVGxZMFV1cWR4LXBFWUk2WV9jTkVZaVh5LXMxY3E5eUpIN2djT2xwZHo0NVhzVDhT?oc=5",
+       "source": "网通社",
+       "lang": "zh",
+       "published": "2026-11-29T10:06Z"
+      },
+      {
+       "title": "长安金钟罩固态电池赋能具身智能，为机器人装上“固态心脏”",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa0FxZzlNZGt5ODRncGx0VkYybXRqWVlXRHJBZDVzeXY5OGVXYV9UQWZCdEhfdDlMd3RhQ0l6Q2s3NVlqTDdraTVHYURDcDk1Z0hicEFCNzJYOVhHUDQzRm5mY1kwLWlxcjR0Vk5HWnJYcW1OT0FUTWFmQkl0ZHpKeldtTQ?oc=5",
+       "source": "微博",
+       "lang": "zh",
+       "published": "2026-11-29T09:32Z"
+      }
+     ],
+     "read_articles": 1,
+     "sid": "teknoloji-5"
+    }
+   ],
+   "note": "",
+   "candidates": 220
+  },
+  {
+   "id": "akilli_telefon",
+   "title": "Akıllı Telefonlar",
+   "stories": [
+    {
+     "importance": 7,
+     "headline": "OPPO Find X10 Türkiye'de satışa çıktı: 8000 mAh pil ve çift 200 MP kamera sunan telefonun fiyatı 114.999 TL'den başlıyor.",
+     "title": "OPPO Find X10 Türkiye'de satışta: 8000 mAh pil, çift 200 MP kamera",
+     "detail": "OPPO, Find X10'u Türkiye'de satışa sundu. Telefon, MediaTek Dimensity 9600M işlemci, 12 GB RAM, 8000 mAh silikon-karbon pil ve Hasselblad iş birliğiyle geliştirilen kamera sistemiyle geliyor. Arkada 200 MP ana, 200 MP telefoto ve 50 MP ultra geniş kamera; önde 50 MP kamera var. Cihaz 4K 120 FPS ve 8K 30 FPS video kaydedebiliyor.\n\nTelefonda 6,59 inç LTPO AMOLED ekran bulunuyor; yenileme hızı desteklenen oyunlarda 144 Hz'e çıkıyor. Cihaz Android 17 tabanlı ColorOS 17 ile geliyor, 80 W kablolu ve 50 W kablosuz şarjı destekliyor ve IP66, IP68 ile IP69 sertifikalarına sahip.\n\nBuzul Mavisi ve Sis Grisi renklerindeki telefonun 256 GB sürümü 114.999 TL, 512 GB sürümü 124.999 TL.",
+     "sources": [
+      {
+       "title": "OPPO Find X10 Türkiye’de satışa çıktı: 8000 mAh pil ve çift 200 MP kamera",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbG1zTktWWU9NUkxGWVBoYUlPVXdvR3VqSURORjNyeGVFRTFxQzV5N1c1WHJVbkMxLVFCbk1VOUFsMmhiTFhxb25WSWg0ZnViYTNoQm91ZVFpQVA3cFEzdkwzUlppbGl2bmlpa3Y0cGNfMHpzeDdKdUluc3VtTWM5U0xOMnIzNVFMUldZbTRiR2dHRHhoUUdSZk5RZXNNZTNGZW5scVY5WEYwbXdJZ1HSAbMBQVVfeXFMUC0ya3YxcGtzeTZFMER0Ulcxd1Q1eE1vT1BGUElZSWtkc2FzQlJhX1d1azZucXlMRU5DNkhVYzA4M1g1R29yaXRzbGExeU1KUmJrRjBJM0pFbTN1aTV3Y0ozUGplb0cwMEhLYk9FcFZVZzB4eXZPT1ZJMzYtS3ZfYTdIWjBiWjhTTndqUTJFLUZpaTJrMGtTTWdKU1V2Rk41TjhCWFdFamNxb190SGFmWDcxMmc?oc=5",
+       "source": "Technopat",
+       "lang": "tr",
+       "published": "2026-11-28T20:17Z"
+      },
+      {
+       "title": "OPPO Find X10 Türkiye’de satışa çıktı: 8000 mAh pil ve çift 200 MP kamera",
+       "url": "https://www.technopat.net/2026/11/28/oppo-find-x10-turkiyede-satisa-cikti-8000-mah-pil-ve-cift-200-mp-kamera/",
+       "source": "Technopat",
+       "lang": "tr",
+       "published": "2026-11-28T14:47Z"
+      }
+     ],
+     "read_articles": 1,
+     "sid": "akilli_telefon-1"
+    }
+   ],
+   "note": "",
+   "candidates": 220
+  },
+  {
+   "id": "oyunlar",
+   "title": "Soulslike ve Aksiyon RPG",
+   "stories": [],
+   "note": "Kayda değer bir gelişme yok.",
+   "candidates": 35
+  },
+  {
+   "id": "oyun_genel",
+   "title": "Oyun Dünyası",
+   "stories": [],
+   "note": "Kayda değer bir gelişme yok.",
+   "candidates": 54
+  },
+  {
+   "id": "cs2",
+   "title": "CS2",
+   "stories": [
+    {
+     "importance": 8,
+     "headline": "PGL Major Singapur Stage 2'de G2 ve FUT Stage 3'e yükseldi, Imperial elendi; NAVI ve NiP 2-1 havuzunda, MongolZ FlyQuest'i 13-8 yendi.",
+     "title": "PGL Major Singapur Stage 2: G2 ve FUT Stage 3'te, Imperial elendi",
+     "detail": "PGL Major Singapur 2026 Stage 2'nin ikinci gününde G2 Esports, 1win'i geçerek Stage 3'e yenilgisiz yükseldi. Pley.gg'ye göre r1nkle, Inferno haritasında 18-9'luk skorla öne çıktı. FUT, Astralis'i 2-0 yenerek Stage 3 biletini aldı. Imperial turnuvada elendi.\n\nBO1 maçlarının sona ermesiyle NAVI 2-1'lik havuza girdi; takım Liquid'i 13-2 yendi. NiP de 13-10'luk galibiyetle 2-1 havuzunda yer aldı. MongolZ, Techno'nun 23 öldürmesiyle FlyQuest'i 13-8 geçti. Stage 2'nin dördüncü tur eşleşmeleri belirlendi.",
+     "sources": [
+      {
+       "title": "G2 Esports Reach Stage 3 First At PGL Major Singapore 2026",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZURrajJWLUV2c0ZNbjNEdERZSzlmWThiNGVHUW10X1hsOWY2aXRRX3V6bFdsYWhQa0xIRTRNajhGb3hxMGQxMTVFMnRQTlByRFJlUXpYUGVLN1pfdk8xWmwySG1QTFplU1I1VGJmYWJwdnlSWE84UzBGelM5bkw3dWFjWjNXYmJtVmQzRDVRcVRrQXk1dnRMaw?oc=5",
+       "source": "The Daily Scrum News",
+       "lang": "en",
+       "published": "2026-11-29T12:29Z"
+      },
+      {
+       "title": "r1nkle’s 18-9 on Inferno sends G2 to Stage 3 unbeaten",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02X3NxN0dodmhqZlF4eVdmYTNrVjZaVzVtYzA0VElZOGZlVTBxN3drY0lxcDRtbU85MEhWNkhzYmdMb3N6cElhVVlqblo5ZURlUTU3MWJaUC1KVHEtRnBZc1BTaGRDQ0FLSkZsVg?oc=5",
+       "source": "Pley.gg",
+       "lang": "en",
+       "published": "2026-11-29T10:07Z"
+      },
+      {
+       "title": "Revitalized G2 march past 1win into Stage 3",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRkpGZTRBdi1YZlBmMmlNM29SZHB2QnFVWnp2dFo1SWVCai03c3BJUmVnOEtwQzJSMlZuUHZOcVl6QXZjRDNVUzNHdW9pNVNxWXR1U2RFa1V3OFBLMDRVSHlfTU1VQkVkdDZqdHpVLTU3VjViUjFmcGFWTWI2cFlYNQ?oc=5",
+       "source": "HLTV.org",
+       "lang": "en",
+       "published": "2026-11-29T10:12Z"
+      },
+      {
+       "title": "FUT defeat Astralis 2-0 to reach Stage 3",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JS3B1dFQwYVpuUXJpM0NLM1pkbS1MRGpfcW41WENySWx4V3d2Z1NtMVRJM3JYMjBBYUd4VzB3OXJ0ZVd1a25sdTIyVUNSNkFyU1VUVl9VTVNDMzlJU2o2Uy1RVWxvY2FHYlZlYlZCVW80MVlTVkp5UzBmbEs?oc=5",
+       "source": "HLTV.org",
+       "lang": "en",
+       "published": "2026-11-29T12:42Z"
+      },
+      {
+       "title": "How Singapore Major Stage 2 day two went: G2 and FUT through, Imperial out",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1SnFPNUNSeHJKSVNMYXJnUUZtQXRJbUlCTS0zd2FnYWpFWUpQUlFSTjdJQ25iVlA4TXpZR21vd243LWJNck1CNWhlTEV6YTgxeXZWaVVVM0ZSU0otcFMwY01XdWpPcUdqTThSMkV0b3dyQQ?oc=5",
+       "source": "Pley.gg",
+       "lang": "en",
+       "published": "2026-11-29T05:15Z"
+      },
+      {
+       "title": "NAVI go 2-1 as BO1s conclude in Singapore",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JY21SQjEyeU1VcEg3Vl9Idi1hVUQ0MGF1UVZTWllXWHlwWjMyS2ppVjFDWEZQeEZqdlUwWVBxRTRwUDhIbTNYc1JmSi1XWENjcWh0SnVUQWZFX2tNNm5ZbU1pMmZySS1yX3RkazF1ZHNvdWQyeThrYnJKcjRjUQ?oc=5",
+       "source": "HLTV.org",
+       "lang": "en",
+       "published": "2026-11-29T08:03Z"
+      },
+      {
+       "title": "Techno posts 23 kills as MongolZ beat FlyQuest 13-8",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KUVRkU2o4M0JfWUpVLXNPa1owUkk2Zl9YYXFWWDRibHVULUxPa2ItaU54dF9TdXJBY2FXakk0a3FGeS1tWXdnbEF5SmVyMDVpOEFNQnVTLXU0REw5MzhySFBnWWtPNkRnZTNmbVU1bGpHV1la?oc=5",
+       "source": "Pley.gg",
+       "lang": "en",
+       "published": "2026-11-29T08:10Z"
+      },
+      {
+       "title": "b1t dies five times as NAVI rout Liquid 13-2",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mTjZwaHBaNHRycUZQZHBjZDZ0eUJQYTNaelRxcm55M3RLQkVjVDA4OHF0aFdJV3hIX2Z3QmVSM25HSDhkZW16ZDNSbWtzNDdYaGRoZFhlYndTbEVDLWF1MkhfSQ?oc=5",
+       "source": "Pley.gg",
+       "lang": "en",
+       "published": "2026-11-29T07:52Z"
+      },
+      {
+       "title": "Knifed adamb answers with ace as NIP win 13-10",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CTVAtWDVFc2xhVVBucThhU2ZwaFN6QmRLRFRMd21iZmdJMTJWWlhocHQ4QTllb1QzdXl0Qk9KaExJOG5FcVZ6U0R2WTVsdTBtZHJRcW9KUm55YUhNb2xJ?oc=5",
+       "source": "Pley.gg",
+       "lang": "en",
+       "published": "2026-11-29T07:11Z"
+      },
+      {
+       "title": "PGL Singapore Major 2026 Stage 2 Day 2 Recap, Standings, and More",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzYmtINm43RDRyeEppNGNtd1F5R2l6NU1BWFo4Y0pyc0d4cThRZWRxajFubm4xUC1IWU1RWHl3R2JTLUVVeG82RHA1S0RTN2VrRUNvRmNxS21rdDB4QzJtamNNTlQ2aEJSRnI4SktrQmt1LXplYTBWVWpGb0NBbW8?oc=5",
+       "source": "TalkEsport",
+       "lang": "en",
+       "published": "2026-11-29T14:28Z"
+      }
+     ],
+     "read_articles": 0,
+     "sid": "cs2-1"
+    }
+   ],
+   "note": "",
+   "candidates": 53
+  },
+  {
+   "id": "ekonomi_tr",
+   "title": "Türkiye Ekonomisi",
+   "stories": [],
+   "note": "Kayda değer bir gelişme yok.",
+   "candidates": 124
+  },
+  {
+   "id": "ekonomi_dunya",
+   "title": "Dünya Ekonomisi",
+   "stories": [],
+   "note": "Kayda değer bir gelişme yok.",
+   "candidates": 107
+  },
+  {
+   "id": "turkiye_siyaseti_ve_gundem",
+   "title": "Türkiye Siyaseti",
+   "stories": [],
+   "note": "Kayda değer bir gelişme yok.",
+   "candidates": 167
+  },
+  {
+   "id": "barcelona_gunluk_haberleri",
+   "title": "Barcelona",
+   "stories": [
+    {
+     "importance": 8,
+     "headline": "Barcelona, La Liga'da deplasmanda Deportivo La Coruña'yı 5-1 yendi; Raphinha hat-trick yaptı, Barcelona liderliğini beş puana, Real Madrid'e karşı altı puana çıkardı.",
+     "title": "Barcelona, Deportivo'yu 5-1 yendi; Raphinha hat-trick yaptı",
+     "detail": "La Liga'nın 14. haftasında Barcelona, Riazor'da Deportivo La Coruña'yı 5-1 yendi. Raphinha, ikinci yarıda hat-trick yaptı. Sonuçla birlikte Hansi Flick'in takımı 14 maçta 39 puana ulaştı; ligde ikinci sıradaki rakibine beş, bir gün önce evinde yenilen Real Madrid'e altı puan fark attı.\n\nLamine Yamal, 2. dakikada Pedri'nin pasıyla Barcelona'yı öne geçirdi. Pierre-Emerick Aubameyang 9. dakikada beraberliği sağladı. Dani Olmo, 20. dakikada Anthony Gordon'ın ortasında kafayla skoru 2-1 yaptı. Raphinha, ikinci yarının 5. dakikasında Yamal'ın ortasında kafayla, 83. dakikada ise sağ ayağıyla gol attı. Hat-tricki, uzatmanın ilk dakikasında yine Yamal'ın asistiyle tamamladı.\n\nYamal bir gol ve iki asistle oynadı. Frenkie de Jong 65. dakikada sakatlanarak oyundan çıktı. Sekiz yıl sonra üst lige dönen Deportivo, Riazor'daki ilk üst lig maçında teknik direktör Antonio Hidalgo yönetiminde sahaya çıktı.",
+     "sources": [
+      {
+       "title": "La Liga'da Barcelona, Deportivo La Coruña'yı 5 golle mağlup etti - Futbol - Spor Haberleri",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQektSNm9aNDA0c3diTHZuRWNPeDkzS0ZSXzl1U09HSHJqeXFkbDVDTkpaOWM4V1dVTzZ0U0tBMWR2TU9SZ0hkT0gxbGFwNTBMOVpCMElRVm4wOHQ2Y2FRVno1dU56OHJiQXR6UHVZRDVlLURrQXZqUzJsb0RKVWhzdlRJWm45blF4Wk54ZVEwOGx3d2xKY1l6Ujh3RFE1cjQ0VHZDUm80MA?oc=5",
+       "source": "Milliyet",
+       "lang": "tr",
+       "published": "2026-11-29T18:04Z"
+      },
+      {
+       "title": "Barcelona deplasmanda farka koştu: Deportivo La Coruna 1-5 Barcelona",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSWNiR2lJQ3dERjdnblJUTVk0b1AxRWwzQ29aNHkyYW9ZSTZKSFdoVHNJVnp0cXVRTzJLVy16UTA2WUVkSFF1ajBwdzRPTnc3X3Zka19XMVBySHh4eXpqdDVtdG05QkJpYjRfZ0FhNVJiT0ZLT3Fwd2p5bkF4X3ZFNm4za3BQblRlbUZEYjFQQVozVVdYQ2d0WE5CU25TOURHRUtiSkloa0Q1UDludVpCazVSeU9PNElSNjkwU0RSU2dNRFFEQkkw?oc=5",
+       "source": "GZT",
+       "lang": "tr",
+       "published": "2026-11-29T17:52Z"
+      },
+      {
+       "title": "Raphinha’s hat-trick fires Barcelona to 5-1 La Liga win over Deportivo at Riazor",
+       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSGdMNDdzVUt6X3lodHZnRWR6TVQwWTI5ZlF0RWZRdWZ2RXlieElWZjdIMDREZlYxazFrTXZtQ1ZBdGphTk1vQVBvakN4bkF5ell3SHdVYnByOF9PSXZDTnFNX2R6RVY5Xy1zZXVhV25NSFdCQzVyMXZONDQ1M2Uxejk3M2JESHB6T3BlLW43Qkc1Y3JxRWR3Q0xuYXNQQ2NEMmRtQXowQTRJU2lzektUUFFjaVZsekNuanJxNDB1ako4b3VDMXNuZV9lY3VSZC1aSU51a284Q3pMazZ5Ui1SdkZsNTBCdXJRdnUyQUtR0gHzAUFVX3lxTE1tZlVheWNUSE5ORkdRVUVTazR2MDJReEgtV1lXbDBlUVotaHo5TEZyUEF5QXRvb2FCbWNFc0liaGV1Uzl3aUFnTERCMnQ1MXBNNEpEaHZjZ05LWDExd1AybVBrWFdKN0dVc0dMQWcyX1V5dV8zOEFENEx6WXhzS3JpMGEwblBHWXppb3psTWxPVDdkdGI5dDJLanVuRlFMYU50c2xwbE1IS1Rza212eC1uM0YwbmRmcW9DX29DU2NfTlNMRTRtMUdYY3VZYUdIS2xJY2VSWm9DajROLTg3QzVBalZYT1UzQ1NpR2RmYTV4cERuVQ?oc=5",
+       "source": "Livemint",
+       "lang": "en",
+       "published": "2026-11-29T18:02Z"
+      },
+      {
+       "title": "El Barcelona pasa el rodillo en Riazor y afianza el liderato tras una nueva exhibición de Raphinha",
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOTd2UW8xUFRUcU9wbE02NFpRRm1rS3FMQ2xDS2hyUy1Yb2REYUhBbi1WZ1REUFBjZElHMWN3THhaTjNFWDkxOWxma3UtaHlDWUFYOWlCR3RIQjNLTnZ4NHV4WTFjdjlabDU5LU5zeDhLaDVId3Y3T2QxTFlpODhNUGlzVkFpUGpVQjVvdmRrd0tsdlZZTFZ3Q2gwRVFmUFU2T1o0UE5BeHVzVnNHd3ZyT2VJTDJrMHNRYkJpVjQ5MlNDTGRpeEFLLV9zQ2g4dTdOdmhKVllGRUhQZ9IB3wFBVV95cUxOSVg3V3AtREFVQjdvbUJ4YUVfMUxOa2FMRXdyUm1pUzMwaVJsVWhnQnA3WDhJd0RnUUk5TEpCOEVSZ3ZRYXpHXzJSdklydWozbng1SWhCcEVnV0pBUHV1dG16djFBWmw2a2NoVG5USTdZNVM2d1lKWnE5eV83Q3pOSnlNa1RtMFNiUmFNQVAtRm1mV1VlbFRib1dLUjdKdGxRdUNJNjFfaWZ4S0Q3WkhhRlNHeWtRNnJ4YWVLMnJRb2hZVENQOWVkemNIMHF1UTdSamtIMy1XTlB2dWV3ZnVr?oc=5",
+       "source": "El Debate",
+       "lang": "es",
+       "published": "2026-11-29T17:59Z"
+      },
+      {
+       "title": "Barcelona deplasmanda Deportivo La Coruno'yu 5-1 mağlup etti",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQajBKa2l3M1hQbTA5UGFJN1FhdzZuVkpEOUdtT0VTS0RFampnQmUxYjRpcHpWUlZ6cU0xR1ZOU0I2UjRlYkxSemN5MFB4bW50dzJWWGg3SFRrT3VUZnNKZzFqVlJLQnk5Ulh4RkJMVktNZ0RwT0ZqemlZXzBBS20wUHRlUHFUWGRreXBBY3NWSVpKMW1BWm1pdVRVTW9FVVBnOWhDanRR?oc=5",
+       "source": "Yorumla",
+       "lang": "tr",
+       "published": "2026-11-29T17:58Z"
+      },
+      {
+       "title": "Deportivo La Coruno: 1 - Barcelona: 5 | MAÇ SONUCU, ÖZETİ VE GOLLERİ",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWWdFNmdQUmYtMktBOGxtejliYWYtREROejItR1VLQl9tU2JxdFY2UUFkODdFUElzVlRtYXRUSW1QTzNZNno0aWRHdnBhMVhqQzRyUm03dWVJQk14QTNiWWw1SGQySEZjRk1mUWM0RVlubTRVU19DM0U2N1M3T2w0LVF6WXgzVTU2TWM1bFZfV0Z2dlR2dGczamVrWi15UkxZdTZISnpCTWhWU21NNHFyRUFhNzB4Z21NMmlSUmE0ZjhfZDBnQmFCSGJ1Z3RINVBpbGQ4bV9oR3RBRDR2VVdENkhUU2NpQQ?oc=5",
+       "source": "Habertürk",
+       "lang": "tr",
+       "published": "2026-11-29T17:44Z"
+      },
+      {
+       "title": "Barcelona, Raphinha’nın hat-trick’iyle farklı kazandı",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaF9XYWJtWTM4SV9pN3Z4XzZiWWkzbDljeEJXMXhxWU52bGVEQ3p1cHFpYlB3WkRkTlJ5NUpmYnFvZzdBU0NPR3RPWEo0ZDBsN1V4NXI3TDA1dXk3LVd5eFRscm50aTRTS082MkZvRFZJaTVUMFpheG1KcVJJbG9KTDI4dVpGY01NelY1SUR3?oc=5",
+       "source": "12punto",
+       "lang": "tr",
+       "published": "2026-11-29T17:43Z"
+      },
+      {
+       "title": "Barcelona'dan 5 gollü galibiyet! Raphinha hat-trick yaptı",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVlY3V1lpRUVqTGRyZGdZRlk4QWlXQ0drejZnZ1ZsX2ppRjVTM3hBdUpWN3pESXVsaGNGTDdqb3B5ZjZ1VnhPb1BJRUFwbWFCTWlnRjZiQnhXTC15NERJdkstTG43V0cybXZpMnRGaU1OR2NCeWZGUzdHbERFZlJtT2w4RTFhV1dOVEFwTUIyS0VkVmx3NFdiNg?oc=5",
+       "source": "İşçi Haber",
+       "lang": "tr",
+       "published": "2026-11-29T17:42Z"
+      },
+      {
+       "title": "Raphinha hat-trick yaptı: Barcelona deplasmanda farklı kazandı!",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObW1sdzRhVFY2clV6Sm54RlU4d1hFZnBLaEo2WVZuczhyNzlXcGF2UEx5Ull5c0FxZnRMMmRvQ1JMTnRzYnNNb3VzZEoxWEQ0aTZLRHJmUm5wNHkwZFFTMGcwYWZydFl4Q0FlZDV0dnFzSWF1SFpqU2QwWERzZmJvSnl6U2FTTTF4MFV3NFVQYXd4a1BDZHc1RlpSR0FDZ3JSTU12MGRXYw?oc=5",
+       "source": "Cumhuriyet",
+       "lang": "tr",
+       "published": "2026-11-29T17:40Z"
+      },
+      {
+       "title": "Deportivo La Coruña - Barcelona maç sonucu: 1-5",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOWpFa01QOWhKSEdRaHRKSUZuM2FnU01HNFBPQ0dtLTJmMjdsTHZQaUdSVGx1SEU0aHBuV1dINXZMUkU2b2RmQ2NJMkkxdFg0XzNBNTduN2RMQVhJVVV3T2tvLVpWd2FHc3BFajB6R2dKQjJVOHJ6OTQydVdrSmw5S3FLM0NnZw?oc=5",
+       "source": "Ajansspor",
+       "lang": "tr",
+       "published": "2026-11-29T17:28Z"
+      }
+     ],
+     "read_articles": 1,
+     "sid": "barcelona_gunluk_haberleri-1"
+    }
+   ],
+   "note": "",
+   "candidates": 220
+  },
+  {
+   "id": "turkiye_milli_futbol_takimi",
+   "title": "Türkiye Milli Futbol Takımı",
+   "stories": [],
+   "note": "Kayda değer bir gelişme yok.",
+   "candidates": 67
+  }
+ ],
+ "stats": {
+  "items": 2296,
+  "model": "sonnet",
+  "seconds": 169,
+  "tasks": 33,
+  "task_chars": 598727
+ }
+}
