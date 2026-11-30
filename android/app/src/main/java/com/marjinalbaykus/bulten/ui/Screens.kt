@@ -85,6 +85,7 @@ import com.marjinalbaykus.bulten.BuildConfig
 import kotlinx.coroutines.launch
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
 import com.marjinalbaykus.bulten.data.Bulletin
 import com.marjinalbaykus.bulten.data.Index
 import com.marjinalbaykus.bulten.data.Story
@@ -99,9 +100,14 @@ data class Item(val topic: Topic, val story: Story, val date: String = "") {
 
 fun trCount(n: Int): String = java.text.NumberFormat.getIntegerInstance(java.util.Locale.forLanguageTag("tr-TR")).format(n)
 
-/** Başlık adlarını Konularım'daki güncel adlarla değiştirir (eski bültenlerde de yeni ad görünsün). */
-fun Bulletin.withTitles(t: Topics?): Bulletin =
-    if (t == null) this else copy(topics = topics.map { tp -> t.title(tp.id)?.let { tp.copy(title = it) } ?: tp })
+/**
+ * Başlık adlarını Konular'daki güncel adlarla değiştirir (eski bültenlerde de yeni ad görünsün) ve konusu artık
+ * aktif listede olmayan (silinmiş) başlıkların haberlerini çıkarır. Konu listesi alınamadıysa (null ya da boş)
+ * süzme yapılmaz. Haber ve elenen haber sayaçları bu sonuca göre hesaplanır.
+ */
+fun Bulletin.withTopics(t: Topics?): Bulletin =
+    if (t == null || t.active.isEmpty()) this
+    else copy(topics = topics.mapNotNull { tp -> t.title(tp.id)?.let { tp.copy(title = it) } })
 
 /** Ana sayfadaki bir bölüm: tek başlık ya da bir grup (ör. Futbol). */
 private class Section(
@@ -398,7 +404,51 @@ fun BulletinScreen(
                 }
             }
         }
+        item { DroppedSection(bulletin) }
         item { StatsFooter(bulletin) }
+    }
+}
+
+private fun dropReason(why: String): String = when (why) {
+    "esik" -> "eşik altı"
+    "sinir" -> "sınır doldu"
+    "tekrar" -> "önceden verildi"
+    "kopya" -> "başka başlıkta"
+    else -> why
+}
+
+/** Akış'ın altında katlanmış "Elenen haberler (N)": puanı 5 ve üstü olup bültene girmeyenler. Tıklanmaz. */
+@Composable
+private fun DroppedSection(b: Bulletin) {
+    val rows = b.topics.flatMap { t -> t.dropped.map { t.title to it } }
+    if (rows.isEmpty()) return
+    var open by rememberSaveable(b.date) { mutableStateOf(false) }
+    val muted = MaterialTheme.colorScheme.onSurfaceVariant
+    Column(Modifier.fillMaxWidth().padding(top = 16.dp)) {
+        HorizontalDivider()
+        Row(
+            Modifier.fillMaxWidth().clickable { open = !open }.padding(vertical = 10.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Icon(AppIcons.ChevronRight, contentDescription = if (open) "Kapat" else "Aç",
+                modifier = Modifier.size(22.dp).rotate(if (open) 90f else 0f))
+            Text("Elenen haberler (${rows.size})", style = MaterialTheme.typography.titleSmall,
+                fontWeight = FontWeight.SemiBold, modifier = Modifier.padding(start = 2.dp))
+        }
+        if (open) {
+            Text("Puanı 5 ve üstü olup bültene girmeyen haberler.", style = MaterialTheme.typography.labelSmall,
+                color = muted, modifier = Modifier.padding(bottom = 4.dp))
+            rows.forEach { (title, d) ->
+                Row(Modifier.fillMaxWidth().padding(vertical = 6.dp), verticalAlignment = Alignment.Top) {
+                    Column(Modifier.weight(1f)) {
+                        Text("$title · ${dropReason(d.why)}", style = MaterialTheme.typography.labelSmall, color = muted)
+                        Text(d.headline, style = MaterialTheme.typography.bodySmall)
+                    }
+                    Text("${d.importance}/10", style = MaterialTheme.typography.labelMedium, color = muted,
+                        modifier = Modifier.padding(start = 12.dp))
+                }
+            }
+        }
     }
 }
 
@@ -623,77 +673,6 @@ private fun shareStory(context: Context, s: Story) {
 
 @OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class)
 @Composable
-fun HistoryScreen(index: Index?, onPick: (String) -> Unit, padding: PaddingValues) {
-    if (index == null) {
-        Centered { CircularProgressIndicator() }
-        return
-    }
-    var picking by remember { mutableStateOf(false) }
-    LazyColumn(
-        contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = padding.calculateTopPadding(),
-            bottom = padding.calculateBottomPadding() + 32.dp),
-    ) {
-        item {
-            FilledTonalButton(
-                onClick = { picking = true },
-                enabled = index.bulletins.isNotEmpty(),
-                modifier = Modifier.fillMaxWidth().padding(vertical = 8.dp),
-            ) { Text("Tarih seç") }
-        }
-        items(index.bulletins, key = { it.date }) { b ->
-            Row(
-                Modifier.fillMaxWidth().clickable { onPick(b.date) }.padding(vertical = 14.dp),
-                horizontalArrangement = Arrangement.SpaceBetween,
-            ) {
-                Text(trDate(b.date, short = true), style = MaterialTheme.typography.bodyLarge)
-                Text("${b.count} haber", color = MaterialTheme.colorScheme.onSurfaceVariant)
-            }
-            HorizontalDivider()
-        }
-    }
-
-    if (picking) {
-        val utc = java.time.ZoneOffset.UTC
-        val days = remember(index) {
-            index.bulletins.mapNotNull { runCatching { java.time.LocalDate.parse(it.date) }.getOrNull() }.toSet()
-        }
-        val newest = days.maxOrNull() ?: java.time.LocalDate.now()
-        val oldest = days.minOrNull() ?: newest
-        val state = androidx.compose.material3.rememberDatePickerState(
-            initialDisplayedMonthMillis = newest.atStartOfDay(utc).toInstant().toEpochMilli(),
-            yearRange = oldest.year..newest.year,
-            selectableDates = object : androidx.compose.material3.SelectableDates {
-                override fun isSelectableDate(utcTimeMillis: Long): Boolean =
-                    java.time.Instant.ofEpochMilli(utcTimeMillis).atZone(utc).toLocalDate() in days
-            },
-        )
-        // Bir güne dokununca diyalog kapanır ve o günün bülteni açılır
-        LaunchedEffect(state.selectedDateMillis) {
-            state.selectedDateMillis?.let {
-                picking = false
-                onPick(java.time.Instant.ofEpochMilli(it).atZone(utc).toLocalDate().toString())
-            }
-        }
-        androidx.compose.material3.DatePickerDialog(
-            onDismissRequest = { picking = false },
-            confirmButton = {},
-            dismissButton = { TextButton(onClick = { picking = false }) { Text("Kapat") } },
-        ) {
-            androidx.compose.material3.DatePicker(
-                state = state,
-                title = { Text("Hangi günün bülteni?", modifier = Modifier.padding(start = 24.dp, top = 16.dp)) },
-                headline = {
-                    Text("Bülteni olan bir güne dokun", style = MaterialTheme.typography.titleMedium,
-                        modifier = Modifier.padding(start = 24.dp, end = 12.dp, bottom = 12.dp))
-                },
-                showModeToggle = false,
-            )
-        }
-    }
-}
-
-@OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class)
-@Composable
 fun SettingsScreen(
     themeMode: ThemeMode,
     onThemeMode: (ThemeMode) -> Unit,
@@ -759,9 +738,9 @@ fun SettingsScreen(
         }
         SectionTitle("GitHub erişim anahtarı (Araştır ve Konular için)")
         Text(
-            "Ara ekranından araştırma başlatmak için gerekir. GitHub > Settings > Developer settings > " +
+            "Araştır sekmesinden araştırma başlatmak için gerekir. GitHub > Settings > Developer settings > " +
                 "Fine-grained tokens: sadece haber-bulteni deposu, izin olarak Actions: Read and write. " +
-                "Ara ekranındaki Araştır ve Konular değişiklikleri bu anahtarla çalışır.",
+                "Araştır ve Konular değişiklikleri bu anahtarla çalışır.",
             style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
         OutlinedTextField(

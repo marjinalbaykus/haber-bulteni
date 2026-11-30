@@ -20,13 +20,14 @@ import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.FilledTonalButton
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Card
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -44,7 +45,6 @@ import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.unit.dp
-import com.marjinalbaykus.bulten.data.Bulletin
 import com.marjinalbaykus.bulten.data.Repo
 import com.marjinalbaykus.bulten.data.Research
 import com.marjinalbaykus.bulten.data.ResearchRef
@@ -54,70 +54,29 @@ import kotlinx.coroutines.launch
 /** Bir araştırmanın sonucu siteye düşmezse bu süreden sonra bekleyenlerden çıkarılır. */
 private const val PENDING_TIMEOUT_MS = 30 * 60_000L
 
-/** Türkçe harf ve büyük/küçük farkını yok sayan arama için: "Güler" ile "guler" eşleşir. */
-private fun norm(s: String): String {
-    val sb = StringBuilder(s.length)
-    for (c in s.lowercase(java.util.Locale.forLanguageTag("tr-TR"))) {
-        sb.append(
-            when (c) {
-                'ç' -> 'c'; 'ğ' -> 'g'; 'ı' -> 'i'; 'ö' -> 'o'; 'ş' -> 's'; 'ü' -> 'u'; 'â' -> 'a'; 'î' -> 'i'; 'û' -> 'u'
-                else -> c
-            },
-        )
-    }
-    return sb.toString()
-}
-
-data class SearchHit(val date: String, val item: Item)
-
-/** Her kelime, metinde bir kelimenin başında geçmeli: "arda" -> "Arda", "Arda'nın" eşleşir, "katlarda" eşleşmez. */
-private fun wordMatchers(query: String): List<Regex> =
-    norm(query).split(' ').map { it.trim() }.filter { it.length >= 2 }
-        .map { Regex("""(^|[^\p{L}\p{N}])""" + Regex.escape(it)) }
-
-/** Tüm kelimeleri içeren haberler; yeni tarihli ve önemli olanlar önce. */
-private fun searchBulletins(bulletins: List<Bulletin>, query: String): List<SearchHit> {
-    val words = wordMatchers(query)
-    if (words.isEmpty()) return emptyList()
-    val hits = mutableListOf<SearchHit>()
-    for (b in bulletins) for (t in b.topics) for (st in t.stories) {
-        val hay = norm(listOf(t.title, st.title, st.headline, st.detail, st.keyPoints.joinToString(" ")).joinToString(" "))
-        if (words.all { it.containsMatchIn(hay) }) hits += SearchHit(b.date, Item(t, st, b.date))
-    }
-    return hits.sortedWith(compareByDescending<SearchHit> { it.date }.thenByDescending { it.item.story.importance })
-}
-
+/**
+ * Araştır sekmesi: sadece DeepSeek araştırması. Yazı alanı, Araştır (önce ücret onayı), "!" açıklaması ve
+ * önceki araştırmalar listesi (yazdıkça süzülür). Bültenlerde arama Geçmiş sekmesindedir.
+ */
 @Composable
 fun SearchScreen(
     repo: Repo,
     query: String,
     onQuery: (String) -> Unit,
     onOpenResearch: (String) -> Unit,
-    onOpenItem: (Item) -> Unit,
     onSettings: () -> Unit,
-    onHistory: () -> Unit,
     padding: PaddingValues,
 ) {
     val scope = rememberCoroutineScope()
     val keyboard = LocalSoftwareKeyboardController.current
     var sending by remember { mutableStateOf(false) }
     var info by remember { mutableStateOf(false) }
+    var confirm by remember { mutableStateOf(false) }
     var message by remember { mutableStateOf<String?>(null) }
     var list by remember { mutableStateOf<List<ResearchRef>?>(null) }
     var pending by remember { mutableStateOf(repo.pendingResearch()) }
-    var bulletins by remember { mutableStateOf(repo.bulletinCache) }
     val hasToken = remember { repo.githubToken.isNotBlank() }
     var pollKey by remember { mutableIntStateOf(0) }
-
-    // Geçmiş bültenler bir kez indirilir (eskiler telefonda saklanır), arama tamamen telefonda yapılır.
-    LaunchedEffect(Unit) {
-        if (bulletins == null) {
-            runCatching { repo.allBulletins(repo.index().value.bulletins) }.onSuccess {
-                repo.bulletinCache = it
-                bulletins = it
-            }.onFailure { bulletins = emptyList() }
-        }
-    }
 
     // Araştırma listesi; bekleyen varsa sonucu sitede görünene kadar 30 saniyede bir yeniden bakılır.
     LaunchedEffect(pollKey) {
@@ -157,8 +116,7 @@ fun SearchScreen(
         }
     }
 
-    val hits = remember(query, bulletins) { bulletins?.let { searchBulletins(it, query) } ?: emptyList() }
-    val searching = query.trim().length >= 2
+    val filtering = query.trim().length >= 2
     val muted = MaterialTheme.colorScheme.onSurfaceVariant
 
     LazyColumn(
@@ -170,7 +128,6 @@ fun SearchScreen(
             OutlinedTextField(
                 value = query,
                 onValueChange = { onQuery(it); message = null },
-                placeholder = { Text("Örn: Arda Güler") },
                 modifier = Modifier.keepAboveKeyboard().fillMaxWidth(),
                 keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
                 keyboardActions = KeyboardActions(onSearch = { keyboard?.hide() }),
@@ -180,9 +137,9 @@ fun SearchScreen(
                 Modifier.fillMaxWidth().padding(top = 8.dp),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
-                // Solda Araştır, sağda küçük "!" (açıklama dokununca açılır)
+                // Solda Araştır (önce ücret onayı), sağda küçük "!" (açıklama dokununca açılır)
                 FilledTonalButton(
-                    onClick = { research() },
+                    onClick = { keyboard?.hide(); confirm = true },
                     enabled = hasToken && !sending && query.trim().length >= 3,
                 ) { Text("Araştır") }
                 if (sending) CircularProgressIndicator(Modifier.padding(start = 8.dp).size(18.dp), strokeWidth = 2.dp)
@@ -199,14 +156,12 @@ fun SearchScreen(
             }
             if (info) {
                 Text(
-                    "Yazdıkça geçmiş bültenlerde arar. Daha fazlası için Araştır: haber kaynakları taranıp Türkçe " +
-                        "rapor hazırlanır. Bir araştırma ortalama 3-4 dakika sürer ve yaklaşık 0,005 dolar tutar (DeepSeek). " +
-                        "Ekran açıkken sonuç kendiliğinden aşağıda çıkar.",
+                    "Araştır: konuyla ilgili haber kaynakları taranıp Türkçe bir rapor hazırlanır. DeepSeek ile yapılır, " +
+                        "ücretlidir (yaklaşık 0,005-0,02 dolar) ve ortalama 3-4 dakika sürer. Ekran açıkken sonuç " +
+                        "kendiliğinden aşağıda çıkar. Yazdıkça aşağıdaki önceki araştırmalar süzülür. Geçmiş " +
+                        "bültenlerde aramak için Geçmiş sekmesini kullan.",
                     style = MaterialTheme.typography.bodySmall, color = muted, modifier = Modifier.padding(top = 6.dp),
                 )
-            }
-            OutlinedButton(onClick = onHistory, modifier = Modifier.fillMaxWidth().padding(top = 8.dp)) {
-                Text("Geçmiş bültenler")
             }
             if (!hasToken) {
                 Text("Araştır için Ayarlar'dan GitHub erişim anahtarı girilmeli. Ayarlara git",
@@ -215,26 +170,6 @@ fun SearchScreen(
             }
             message?.let {
                 Text(it, style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 6.dp))
-            }
-        }
-        if (searching) {
-            item {
-                SectionTitle(
-                    when {
-                        bulletins == null -> "Bültenler yükleniyor..."
-                        hits.isEmpty() -> "Bültenlerde sonuç yok"
-                        else -> "Bültenlerde ${hits.size} sonuç"
-                    },
-                )
-            }
-            items(hits.take(100), key = { "${it.date}-${it.item.story.sid}" }) { h ->
-                Column(Modifier.fillMaxWidth().clickable { onOpenItem(h.item) }.padding(vertical = 9.dp)) {
-                    Text("${trDate(h.date, short = true)} · ${h.item.topic.title}",
-                        style = MaterialTheme.typography.labelSmall, color = muted)
-                    Text(h.item.story.title, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.SemiBold)
-                    Text(h.item.story.headline, style = MaterialTheme.typography.bodySmall, color = muted, maxLines = 2)
-                }
-                HorizontalDivider()
             }
         }
         if (pending.isNotEmpty()) {
@@ -247,17 +182,16 @@ fun SearchScreen(
             }
         }
         val l = list
-        val shownResearch = if (searching && l != null) {
+        val shownResearch = if (filtering && l != null) {
             val words = wordMatchers(query)
             l.filter { r -> norm(r.title + " " + r.query).let { h -> words.all { it.containsMatchIn(h) } } }
         } else l
-        if (!searching || !shownResearch.isNullOrEmpty()) {
-            item { SectionTitle(if (searching) "Araştırmalarda" else "Önceki araştırmalar") }
-        }
+        item { SectionTitle("Önceki araştırmalar") }
         when {
             shownResearch == null -> item { Centered { CircularProgressIndicator() } }
-            shownResearch.isEmpty() && !searching -> item {
-                Text("Henüz araştırma yok.", fontStyle = FontStyle.Italic, color = muted)
+            shownResearch.isEmpty() -> item {
+                Text(if (filtering) "Eşleşen araştırma yok." else "Henüz araştırma yok.",
+                    fontStyle = FontStyle.Italic, color = muted)
             }
             else -> items(shownResearch, key = { it.id }) { r ->
                 Column(Modifier.fillMaxWidth().clickable { onOpenResearch(r.id) }.padding(vertical = 10.dp)) {
@@ -268,6 +202,20 @@ fun SearchScreen(
                 HorizontalDivider()
             }
         }
+    }
+
+    // Ücretli işlem: onay verilmeden GitHub'a istek gitmez
+    if (confirm) {
+        AlertDialog(
+            onDismissRequest = { confirm = false },
+            title = { Text("Ücretli araştırma") },
+            text = {
+                Text("Bu araştırma DeepSeek ile yapılır ve yaklaşık 0,005-0,02 dolar tutar. Sonuç 3-4 dakikada gelir. " +
+                    "Başlatılsın mı?")
+            },
+            confirmButton = { TextButton(onClick = { confirm = false; research() }) { Text("Araştır") } },
+            dismissButton = { TextButton(onClick = { confirm = false }) { Text("Vazgeç") } },
+        )
     }
 }
 

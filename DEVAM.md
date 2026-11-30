@@ -1,4 +1,4 @@
-# Devam notları (son güncelleme: 25 Kasım 2026, Android arayüzü bitti)
+# Devam notları (son güncelleme: 1 Aralık 2026, H1-H12 yapıldı)
 
 Yeni sohbette Claude'a şunu yaz:
 "haber-bulteni projesine devam ediyoruz, DEVAM.md dosyasını oku. Sıradaki işlerden başla."
@@ -34,6 +34,11 @@ Büyük bir karar gerektiren işte önce sor ("önce karar verelim sonra yap dic
   Konuya özel yazım talimatı gerekiyorsa config.yaml'da `detail_note` alanı kullanılır (kişisel bilgi içermemeli);
   detail_prompt bunu "TOPIC NOTES" olarak verir. Local LLM: seçim okuyucunun VRAM'ine göre elemez, detayda
   parametre sayısı ve yaklaşık 4-bit/8-bit VRAM ihtiyacı yazılır (kaynakta yoksa "yaklaşık" tahmin).
+- **Puan kalibrasyonu ve elenenler (1 Aralık):** SELECT_SYSTEM puan ölçeği 10/9/8/7/6/5/3 olarak tarif edilir (Sonnet'in
+  puanları düşük kalıyordu); DEDUPE_SYSTEM kararsızlıkta haberi tutar. Bülten JSON'unda her konunun altında `dropped`
+  listesi ({headline, importance, why: esik/sinir/tekrar/kopya}, puanı >= 5, konu başına en fazla 10) bulunur;
+  uygulama Akış'ın altında gösterir. history.json'a yazılmaz. Ücretsiz çevrimdışı test: sahte seçim verisiyle
+  `keep_stories(..., drops)`, `apply_dedupe(..., drops)`, `assemble(..., drops)`, `merge_bulletin`.
 - **Tekrar önleme:** `data/history.json` son 7 günün başlık ve kaynaklarını tutar.
 - Aynı olay birden fazla başlığa girerse tekilleştirme birini tutar, habere `also: [başlık id]` ekler.
 - Telegram tamamen kaldırıldı (25 Kasım): `telegram.py`, poll.yml, resend.yml, iş akışlarındaki Telegram adımları,
@@ -56,10 +61,11 @@ Büyük bir karar gerektiren işte önce sor ("önce karar verelim sonra yap dic
 ## Android uygulaması (`android/`)
 - Kotlin + Jetpack Compose, paket `com.marjinalbaykus.bulten`, minSdk 26, AGP 9.5.2, ek kütüphane yok.
   Kod: `MainActivity.kt` (ekran yığını, alt çubuk, sağ üst sıralama/yenile, klavye payı), `data/Model.kt`, `data/Repo.kt`,
-  `ui/Screens.kt` (Akış, haber kartı, grup sıralama, detay, geçmiş + tarih seçici, ayarlar), `ui/Research.kt` (Ara),
-  `ui/Topics.kt` (Konular), `ui/Keyboard.kt`, `ui/Icons.kt`, `ui/Format.kt`, `notify/NewsJob.kt`.
-- Alt çubuk: Akış, Ara, Konular (etiket simgesi), Ayarlar. Üç çizgili menü yok. Geçmiş bültenler Ara sayfasından açılır.
-  Sekmeye ikinci basış (Akış) başa kaydırır. Üst çubukta (sadece Akış) küçük Sırala ve Yenile simgeleri; aşağı çekip yenileme de var.
+  `ui/Screens.kt` (Akış, haber kartı, grup sıralama, Elenen haberler, detay, ayarlar), `ui/Research.kt` (Araştır),
+  `ui/History.kt` (Geçmiş), `ui/Topics.kt` (Konular), `ui/Keyboard.kt`, `ui/Icons.kt`, `ui/Format.kt`, `notify/NewsJob.kt`.
+- Alt çubuk (5 sekme): Akış, Geçmiş (saat simgesi), Araştır, Konular (etiket simgesi), Ayarlar. Üç çizgili menü yok.
+  Sekmeye ikinci basış (Akış) başa kaydırır. Üst çubukta (Akış ve Geçmiş'te açılan bülten) küçük Sırala ve Yenile simgeleri; aşağı çekip yenileme de var.
+  Ekran yığını: `Screen.Bulletin(date)` Geçmiş sekmesinin içinde açılır (Akış'a geçmez, geri tuşu listeye döner); Akış her zaman en son bülteni gösterir.
 - Akış: tarih/gün/hazırlanma saati, sağda küçük piyasa tablosu, "N haber tarandı, M haber seçildi". Haberler baloncuklu kart:
   "Önem X/10" rozeti (>=8 vurgulu), gruplu/puan modunda başlık etiketi, sadece haber başlığı. Okunan haber soluk
   (okundu bilgisi telefonda, "tarih/sid" anahtarıyla, 90 gün). Sırala menüsü: Gruplara göre (varsayılan, gruplar Konular'daki
@@ -67,11 +73,20 @@ Büyük bir karar gerektiren işte önce sor ("önce karar verelim sonra yap dic
   Grup başlığına 1 sn basılı tutunca da sıralama modu açılır (titreşim): sadece grup adları, tutup sürükle, Vazgeç/Bitti.
   Sıra telefonda saklanır ve sunucuya (topics.yml) da kaydedilir; Konular ile aynıdır. En altta: hazırlayan model,
   maliyet (Claude rutininde "abonelik içinde"), süre ve token.
-- Ara: yazdıkça telefondaki bültenlerde arar; solda "Araştır" (research.yml, ort. 3-4 dk, ~0,005 dolar), sağda küçük "!"
-  (açıklama), altında tam genişlik "Geçmiş bültenler" butonu. Geçmiş sayfasında tarihe göre liste ve "Tarih seç"
-  (sadece bülteni olan günler seçilebilir, güne dokununca o bülten Akış'ta açılır). Araştırma detayının altında model, token, maliyet.
+- Araştır: sadece DeepSeek araştırması (research.yml, ort. 3-4 dk, ~0,005-0,02 dolar). Yazı alanı (placeholder yok), solda
+  "Araştır" (önce "Ücretli araştırma" onay diyaloğu: Vazgeç/Araştır, onaysız istek gitmez), sağda küçük "!" (açıklama),
+  altında "Önceki araştırmalar" (yazdıkça süzülür). Araştırma detayının altında model, token, maliyet.
+- Geçmiş: en üstte arama alanı (placeholder yok, büyüteç simgeli; yazdıkça telefondaki bültenlerde arar, ilk aramada
+  bültenler indirilir), sonuçlara dokununca Detay. Arama boşken "Tarih seç" (sadece bülteni olan günler) ve tarihe
+  göre liste; bir tarih o bülteni Geçmiş sekmesinde açar.
+- Akış'ın altında katlanmış "Elenen haberler (N)" (puanı 5 ve üstü, bültene girmeyen haberler: başlık adı, haber
+  başlığı, puan, neden: eşik altı / sınır doldu / önceden verildi / başka başlıkta; tıklanmaz). Sunucudaki `dropped`
+  alanından gelir; eski bültenlerde yoktur, bölüm görünmez. Geçmiş'te açılan bültende de aynı.
+- Silinen konu: konusu aktif konu listesinde olmayan haberler Akış'ta, Geçmiş'te açılan bültende ve Geçmiş aramasında
+  gösterilmez (`Bulletin.withTopics`; konu listesi alınamadıysa süzme yok). Sayaçlar buna göre.
 - Konular: değişiklikler taslak (TopicsDraft, sekme değişince kaybolmaz), alttaki sabit çubukta Kaydet. "Yeni konu ekle"
-  kartının altında küçük "+ Yeni grup" (yeni grup en üste eklenir). Grup başlığında "⋮" menü (uzun basınca da): Adını
+  kartının altında küçük "+ Yeni grup" (yeni grup en üste eklenir). Kart açıkken "İptal" (metni siler, kapatır), kartın
+  dışına kısa dokunuş (kaydırma sayılmaz) veya geri tuşu kartı kapatır (yazılan metin kalır). Grup başlığında "⋮" menü (uzun basınca da): Adını
   değiştir, Yukarı/Aşağı taşı, Sil. Konu "⋮" menüsü: Adını değiştir, Yukarı/Aşağı taşı (gruptaysa), "Başka gruba taşı" (alt
   menü: gruplar + Gruptan çıkar), Kaldır (onay sorar).
   Hızlı kaydetme: Kaydet'e basınca değişiklik ekranda hemen uygulanır; arka planda iş akışı durumu (GitHub runs API,
@@ -88,6 +103,78 @@ Büyük bir karar gerektiren işte önce sor ("önce karar verelim sonra yap dic
   `adb -s c34465ef install -r app/build/outputs/apk/release/app-release.apk`. Kullanıcı Play Protect'te "her zaman gönder"
   seçti, artık sormuyor; yine de yükledikten sonra `dumpsys window | grep mFocusedApp` ile PlayProtectDialogsActivity kontrol et.
 - Emülatör: `Medium_Phone_API_37.0` (İngilizce). İki cihaz bağlıyken `-s` ver.
+
+## İş listesi (1 Aralık istekleri) - yaptıkça [x] işaretle
+
+Çalışma standardı: çok deneyimli kıdemli yazılım mühendisi gibi çalış, dikkatsiz hata yok. Derle, dene, sonucu kendin
+gör (emülatörde ekran görüntüsü), kenar durumları düşün, en basit doğru tasarımı seç. Ücretli API (DeepSeek) ve rutin
+çalıştırma YOK. Commit yap, PUSH YAPMA (mimar kontrol edip kullanıcıya soracak). Telefona yükleme yok.
+
+### Teşhis (mimar, 1 Aralık)
+- Az haber: kod 25 Kasım'dan beri aynı. 25-26 Kasım'da DeepSeek ~2.600 haberden 54 ve 33 haber seçti; Sonnet rutini
+  27-30 Kasım'da 11, 15, 14, 6. Rutin günlüğü (30 Kasım): Türkiye Siyaseti'nin en iyi haberine Sonnet 7 verdi, seviye
+  "az" (eşik 8) olduğu için atıldı; Arda Güler 5, Brent -%7 haberi 7 (eşik 8), oyun haberleri 6. Yani Sonnet puanları
+  DeepSeek'ten belirgin düşük; SELECT_SYSTEM'deki "Be strict; most items are noise" bunu artırıyor. Tekilleştirme
+  "When unsure, treat it as a repeat" ile 2 haber daha attı (o gün ikisi de gerçekten tekrardı).
+- Özet (detay) sadece seçilen haberlere yazılıyor, bu doğru. 1.200 -> 2.500 taranan haber: konu sayısı 9'dan 16'ya
+  çıktı, normal. 25-26 Kasım'daki ~5.300 iki çalıştırmanın toplamı.
+- Barcelona: 29 Kasım bülteni 21:13'te hazırlandı, konu 21:21'de silindi; 30 Kasım'da aranmadı. Kod hatası yok.
+
+### Sunucu (Python)
+- [x] H1. Puan kalibrasyonu (`bulten/daily.py` SELECT_SYSTEM, staged ve daily ortak): puan satırını ve "Be strict; most
+      items are noise" cümlesini şununla değiştir (anlamı koru, İngilizce):
+      "Score importance 1-10 for a reader who follows this topic every day, using the criteria: 10 = historic,
+      9 = the day's top story in this field, 8 = big news widely covered, 7 = clearly worth knowing today,
+      6 = notable but secondary, 5 = minor, 3 = noise. Most raw items are noise, but do not deflate real news:
+      a concrete official decision, ruling, vote, result, launch or deal in the topic, or an event reported by several
+      independent outlets, is normally 7 or higher. On an ordinary day an active topic usually has 1-4 stories at 7+."
+      Seviye eşikleri (topics.py LEVELS) DEĞİŞMEZ.
+- [x] H2. Tekilleştirme (DEDUPE_SYSTEM): "When unsure, treat it as a repeat." yerine "When unsure, keep it (do not
+      list it as a repeat)." ve bir cümle: "In an ongoing story (a court case, a transfer saga, a conflict), a new
+      ruling, official statement, vote, result or a new phase IS a significant new development."
+- [x] H3. Elenenler kaydı: her başlığın çıktısına `dropped` listesi ekle (bülten JSON'unda topic altında):
+      `[{"headline", "importance", "why"}]`, why: "esik" (eşik altı), "sinir" (seviye sınırı doldu), "tekrar"
+      (önceki günlerde verilmiş), "kopya" (aynı gün başka başlıkta). Sadece importance >= 5, başlık başına puana göre
+      en fazla 10. keep_stories ve apply_dedupe hangi haberi neden attığını döndürsün (imzayı bozmadan, ör. ek dönüş
+      değeri ya da ayrı yardımcı fonksiyon); assemble `dropped`'ı yazar. staged ve daily ikisi de. merge_bulletin:
+      eski ve yeni `dropped` birleşir, başlığı aynı olan tekrarlar ve artık stories içinde olan başlıklar çıkarılır.
+      render.py: site sayfasında gösterme gerekmez, /api/b JSON'una geçtiğini doğrula. history.json'a YAZILMAZ.
+- [x] H4. Çevrimdışı test (ücretsiz): sahte sel/flat verisiyle keep_stories + apply_dedupe + assemble + merge_bulletin
+      çağrılarında `dropped` doğru mu; `python -c "import bulten.daily, bulten.staged"`; mevcut bir bülten JSON'u
+      üzerinde render çalışıyor mu. Eski bültenler (`dropped` yok) sorunsuz okunmalı.
+
+### Uygulama (Android)
+- [x] H5. Araştır'a maliyet uyarısı: Araştır'a basınca AlertDialog: başlık "Ücretli araştırma", metin "Bu araştırma
+      DeepSeek ile yapılır ve yaklaşık 0,005-0,02 dolar tutar. Sonuç 3-4 dakikada gelir. Başlatılsın mı?",
+      butonlar "Vazgeç" / "Araştır". Onaysız istek gitmez.
+- [x] H6. Alt çubuk 5 sekme: Akış, Geçmiş, Araştır, Konular, Ayarlar (Geçmiş için takvim/saat benzeri bir simge
+      `ui/Icons.kt`'ye eklenir). `Screen.Search` "Araştır" olur (başlık da "Araştır").
+- [x] H7. Araştır sayfası: yazı alanında placeholder YOK (şu an "Örn: Arda Güler"). Sadece DeepSeek araştırması:
+      yazı alanı, Araştır butonu (H5 onayı), "!" açıklaması (metin: bülten araması kalktığı için güncelle), altında
+      önceki araştırmalar listesi (yazdıkça bu liste süzülebilir, şimdiki "Araştırmalarda" mantığı). Bültenlerde arama
+      ve "Geçmiş bültenler" butonu bu sayfadan KALKAR.
+- [x] H8. Geçmiş sayfası (sekme): en üstte arama alanı (placeholder yok, büyüteç simgesi olabilir); yazdıkça telefondaki
+      bültenlerde arar (Research.kt'deki `searchBulletins`/`wordMatchers` buraya taşınır veya ortak kullanılır),
+      sonuçlar haber kartı olarak listelenir, dokununca Detay açılır. Arama boşken: "Tarih seç" + tarihe göre liste
+      (şimdiki HistoryScreen). Bir tarihe dokununca O BÜLTEN GEÇMİŞ SEKMESİNİN İÇİNDE açılır (yeni `Screen.Bulletin(date)`
+      yığına eklenir; Akış'a GEÇMEZ, alt çubukta Geçmiş seçili kalır, geri tuşu listeye döner). Bu ekran
+      BulletinScreen'i kullanır (kendi yükleme durumu, `repo.bulletin(date)`); sıralama/okundu/katlanma aynı. Akış her zaman en
+      son bülteni gösterir; MainActivity'deki `date` değişkeni ve "Geçmiş bülten" başlık mantığı kaldırılır.
+      Bildirim için `repo.lastSeenDate` sadece Akış'ta güncellenmeye devam eder.
+- [x] H9. Konular > "Yeni konu ekle" kartı: açıkken "Listeye ekle"nin solunda "İptal" (TextButton) olsun: metni
+      temizler, kartı kapatır. Kart açıkken kartın DIŞINDA bir yere dokununca kart kapanır (yazılan metin kalır);
+      geri tuşu da önce kartı kapatır. Kartın içine dokunmak (yazı alanı, seviye, grup menüsü) kapatmaz. Davranış
+      "+ Yeni grup" diyaloğundaki gibi kolayca vazgeçilebilir olmalı ama kart yerinde büyüyerek açılır.
+- [x] H10. Akış'ın en altında (StatsFooter'ın üstünde) katlanmış "Elenen haberler (N)" bölümü: dokununca açılır,
+      her satırda başlık adı, haber başlığı, puan ve neden ("eşik altı", "sınır doldu", "önceden verildi",
+      "başka başlıkta"). Tıklanmaz. `dropped` yoksa bölüm görünmez. Model.kt'ye `dropped` alanı (varsayılan boş).
+      Geçmiş'te açılan bültende de aynı.
+- [x] H11. Silinen konu: Akış'ta (ve Geçmiş'te açılan bültende) konusu şu an aktif konular listesinde olmayan
+      haberler gösterilmez (topics bilgisi alınamadıysa süzme yapılmaz). Sayaçlar buna göre.
+- [x] H12. `assembleRelease` başarılı; emülatörde (`Medium_Phone_API_37.0`) Akış, Geçmiş (arama + tarih açma + geri),
+      Araştır (onay diyaloğu, Vazgeç'e basınca istek gitmemeli), Konular (yeni konu kartı açma/dış dokunuş/İptal)
+      ekran görüntüleriyle denenir. DEVAM.md "Android uygulaması" bölümü yeni yapıya göre güncellenir, bu liste [x].
+      Commit (push yok).
 
 ## İş listesi (25 Kasım istekleri) - yaptıkça [x] işaretle
 Kararlar: alt çubuk = Akış, Ara, Konular, Ayarlar. Geçmiş bültenler Ara sayfasında: "Araştır" kutunun altında solda,

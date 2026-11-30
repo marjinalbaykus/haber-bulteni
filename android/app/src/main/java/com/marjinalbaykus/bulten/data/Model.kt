@@ -19,7 +19,17 @@ data class Story(
     val addedAt: String = "",
 )
 
-data class Topic(val id: String, val title: String, val note: String, val stories: List<Story>)
+/** Elenen haber (puanı 5 ve üstü, bültene girmedi). why: esik, sinir, tekrar veya kopya. */
+data class Dropped(val headline: String, val importance: Int, val why: String)
+
+data class Topic(
+    val id: String,
+    val title: String,
+    val note: String,
+    val stories: List<Story>,
+    /** Seçilmeyen ama puanı 5 ve üstü haberler; eski bültenlerde boş. */
+    val dropped: List<Dropped> = emptyList(),
+)
 
 /** Eşiği aşan hareketler; points: ("1 günde", 4.7) gibi pencere ve yüzde. */
 data class MarketAlarm(val symbol: String, val name: String, val lines: List<String>, val points: List<Pair<String, Double>>)
@@ -117,6 +127,9 @@ fun parseBulletin(text: String): Bulletin {
                     addedAt = s.optString("added_at"),
                 )
             }.sortedByDescending { it.importance },
+            dropped = t.optJSONArray("dropped").objects().map { d ->
+                Dropped(d.optString("headline"), d.optInt("importance"), d.optString("why"))
+            }.filter { it.headline.isNotBlank() },
         )
     }
     val alarms = o.optJSONArray("market_alarms").objects().map { m ->

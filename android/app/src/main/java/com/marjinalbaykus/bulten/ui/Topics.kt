@@ -23,10 +23,20 @@ import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
+import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.gestures.awaitEachGesture
+import androidx.compose.foundation.gestures.awaitFirstDown
 import androidx.compose.foundation.gestures.detectTapGestures
+import androidx.compose.foundation.gestures.waitForUpOrCancellation
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.input.pointer.PointerEventPass
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.layout.LayoutCoordinates
+import androidx.compose.ui.layout.boundsInRoot
+import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.LocalHapticFeedback
+import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.SegmentedButton
@@ -131,6 +141,17 @@ fun TopicsScreen(repo: Repo, draft: TopicsDraft, onSettings: () -> Unit, onSaved
     var waiting by draft::waiting
 
     var addOpen by remember { mutableStateOf(false) }
+    // "Yeni konu ekle" kartı: dışına dokununca (kaydırma sayılmaz) ve geri tuşuyla kapanır, yazılan metin kalır
+    val focusManager = LocalFocusManager.current
+    val keyboard = LocalSoftwareKeyboardController.current
+    fun closeAdd() {
+        focusManager.clearFocus()
+        keyboard?.hide()
+        addOpen = false
+    }
+    var rootCoords by remember { mutableStateOf<LayoutCoordinates?>(null) }
+    var cardCoords by remember { mutableStateOf<LayoutCoordinates?>(null) }
+    BackHandler(enabled = addOpen) { closeAdd() }
     var newText by remember { mutableStateOf("") }
     var newLevel by remember { mutableStateOf(Level.ORTA) }
     var newGroup by remember { mutableStateOf<String?>(null) }
@@ -360,7 +381,24 @@ fun TopicsScreen(repo: Repo, draft: TopicsDraft, onSettings: () -> Unit, onSaved
         }
     }
 
-    Column(Modifier.fillMaxSize().padding(top = padding.calculateTopPadding())) {
+    Column(
+        Modifier.fillMaxSize().padding(top = padding.calculateTopPadding())
+            .onGloballyPositioned { rootCoords = it }
+            .pointerInput(addOpen) {
+                if (!addOpen) return@pointerInput
+                // Olayı tüketmeden izler: kartın dışına yapılan kısa dokunuş (kaydırma değil) kartı kapatır
+                awaitEachGesture {
+                    val down = awaitFirstDown(requireUnconsumed = false, pass = PointerEventPass.Initial)
+                    val up = waitForUpOrCancellation(PointerEventPass.Initial)
+                    val root = rootCoords
+                    val card = cardCoords?.takeIf { it.isAttached }?.boundsInRoot()
+                    if (up != null && root != null && root.isAttached &&
+                        (up.position - down.position).getDistance() < viewConfiguration.touchSlop &&
+                        card?.contains(root.localToRoot(down.position)) != true
+                    ) closeAdd()
+                }
+            },
+    ) {
         LazyColumn(
             contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 4.dp, bottom = 24.dp),
             modifier = Modifier.weight(1f),
@@ -383,7 +421,7 @@ fun TopicsScreen(repo: Repo, draft: TopicsDraft, onSettings: () -> Unit, onSaved
             // Yeni konu ekle: en üstte, açılır kart
             item {
                 Card(
-                    Modifier.fillMaxWidth().padding(top = 10.dp),
+                    Modifier.fillMaxWidth().padding(top = 10.dp).onGloballyPositioned { cardCoords = it },
                     colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerHigh),
                 ) {
                     Column(Modifier.padding(12.dp)) {
@@ -421,12 +459,15 @@ fun TopicsScreen(repo: Repo, draft: TopicsDraft, onSettings: () -> Unit, onSaved
                                     }
                                 }
                             }
-                            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.End) {
+                            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.End,
+                                verticalAlignment = Alignment.CenterVertically) {
+                                // İptal: yazılanı siler ve kartı kapatır
+                                TextButton(onClick = { newText = ""; closeAdd() }) { Text("İptal") }
                                 FilledTonalButton(
                                     onClick = {
                                         adds.add(NewTopic(newText.trim(), newLevel, newGroup))
                                         newText = ""
-                                        addOpen = false
+                                        closeAdd()
                                     },
                                     enabled = newText.trim().length >= 2,
                                 ) { Text("Listeye ekle") }
