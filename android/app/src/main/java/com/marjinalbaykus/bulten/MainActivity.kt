@@ -150,6 +150,7 @@ fun App(repo: Repo, themeMode: ThemeMode, onThemeMode: (ThemeMode) -> Unit) {
     val topicsDraft = remember { TopicsDraft() }   // Konular'daki kaydedilmemiş değişiklikler
     // Liste konumları ekran değişince kaybolmasın
     val homeState = remember { LazyListState() }
+    val historyState = remember { LazyListState() }
     val pageStates = remember { HashMap<String, LazyListState>() }   // Geçmiş'te açılan bültenler (tarihe göre)
 
     // Akış her zaman en son bülteni gösterir
@@ -322,6 +323,7 @@ fun App(repo: Repo, themeMode: ThemeMode, onThemeMode: (ThemeMode) -> Unit) {
                             // Zaten bu sekmedeyken tekrar basınca listenin başına döner
                             if (stack == listOf(target)) {
                                 if (target == Screen.Home) scope.launch { homeState.animateScrollToItem(0) }
+                                if (target == Screen.History) scope.launch { historyState.animateScrollToItem(0) }
                             } else {
                                 stack = listOf(target)
                             }
@@ -350,7 +352,7 @@ fun App(repo: Repo, themeMode: ThemeMode, onThemeMode: (ThemeMode) -> Unit) {
             Screen.History ->
                 if (index == null && error != null) ErrorView(error!!) { reload++ }
                 else HistoryScreen(index, repo, topics, historyQuery, { historyQuery = it },
-                    { push(Screen.Bulletin(it)) }, ::openItem, padding)
+                    { push(Screen.Bulletin(it)) }, ::openItem, historyState, padding)
             is Screen.Bulletin -> {
                 val b = page?.takeIf { it.date == screen.date }
                 val err = pageError?.takeIf { it.first == screen.date }?.second

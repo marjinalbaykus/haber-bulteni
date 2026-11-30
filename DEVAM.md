@@ -147,7 +147,7 @@ gör (emülatörde ekran görüntüsü), kenar durumları düşün, en basit do�
       (uydurma ve tekrar yasağı aynen).
 - [x] H14. SELECT_SYSTEM puan satırının ardına "Use the high end when it is deserved ..." (siyasi/hukuki/rekabet
       belirleyici gelişme 9-10; rutin açıklama, polemik, dedikodu 5 ve altı). Türkiye Siyaseti seviyesi "az" (8+) kalır.
-- [ ] H15. Push (kullanıcı "bitince direkt push yap" demiş, mimar iletti): `git pull --rebase`, yaml kontrolü (yml
+- [x] H15. Push (kullanıcı "bitince direkt push yap" demiş, mimar iletti): `git pull --rebase`, yaml kontrolü (yml
       değiştiyse), `git push`, sonra `gh run list -L 5` ile iş akışlarının başarısını kontrol et. 21:00 TR'den önce
       yetişmezse önce sadece Python commit'i. Telefona kurulum YOK.
 
