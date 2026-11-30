@@ -197,7 +197,9 @@ def next_step(no_fetch: bool = False) -> None:
             res = _read_out(f"secim-{t['id']}")
             ids = state["cands"].get(t["id"], [])
             sel[t["id"]] = (None if res is None else parse_selection(res, ids), len(ids))
-        kept = keep_stories(topics, sel, state.get("existing_counts"))
+        drops: dict[str, list] = {}
+        kept = keep_stories(topics, sel, state.get("existing_counts"), drops)
+        state["drops"] = drops
         state["sel"] = {k: [v[0], v[1]] for k, v in sel.items()}
         state["kept"] = kept
         flat = [(t, s) for t in topics for s in kept[t["id"]]]
@@ -226,7 +228,8 @@ def next_step(no_fetch: bool = False) -> None:
             flat = [(t, s) for t in topics for s in kept[t["id"]]]
             res = _read_out("tekillestirme")
             if res is not None:
-                kept = apply_dedupe(res, topics, flat)
+                drops = state.setdefault("drops", {})
+                kept = apply_dedupe(res, topics, flat, drops)
         pool = _load_pool(state)
         since = datetime.fromisoformat(state["since"])
         jobs = [(t, s) for t in topics for s in kept[t["id"]]]
@@ -258,7 +261,7 @@ def next_step(no_fetch: bool = False) -> None:
             jobs.append((by_id[j["topic"]], j["story"]))
             details.append(build_detail(j["story"], res, pool, j["n_texts"], extra))
         sel = {k: (v[0], v[1]) for k, v in state["sel"].items()}
-        out_topics = assemble(topics, sel, jobs, details)
+        out_topics = assemble(topics, sel, jobs, details, state.get("drops"))
         markets = state["markets"]
         started = datetime.fromisoformat(state["started"])
         bulletin = {

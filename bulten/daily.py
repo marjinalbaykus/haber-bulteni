@@ -19,8 +19,12 @@ criteria, merge items that cover the same event, and write a one-line Turkish bu
 Rules:
 - Use ONLY the given items. Never add facts that are not in the titles or snippets.
 - Merge items about the same event into one story and list all of their ids.
-- Score importance 1-10 for THIS reader using the criteria: 10 = historic, 8 = big news, 7 = clearly worth
-  knowing today, 5 = minor, 3 = noise. Be strict; most items are noise.
+- Score importance 1-10 for a reader who follows this topic every day, using the criteria: 10 = historic,
+  9 = the day's top story in this field, 8 = big news widely covered, 7 = clearly worth knowing today,
+  6 = notable but secondary, 5 = minor, 3 = noise. Most raw items are noise, but do not deflate real news:
+  a concrete official decision, ruling, vote, result, launch or deal in the topic, or an event reported by
+  several independent outlets, is normally 7 or higher. On an ordinary day an active topic usually has 1-4
+  stories at 7+.
 - Importance signals: the same event covered by many independent sources, Hacker News points,
   Hugging Face trend scores. A single clickbait or rumor source is weak evidence.
 - Skip stories that were already reported on previous days (list given) unless there is a significant
@@ -68,7 +72,9 @@ Task 2, repeats from previous days: the reader must not see the same news again 
 today in "repeats" if it reports the same event as a previous-day headline (under any topic) and has no
 significant new development. A significant new development is a new result, decision, official confirmation,
 new numbers that change the picture, or a clearly new phase of the event. Rephrasing, more reactions, analysis,
-or minor details are NOT new developments. When unsure, treat it as a repeat.
+or minor details are NOT new developments. In an ongoing story (a court case, a transfer saga, a conflict), a
+new ruling, official statement, vote, result or a new phase IS a significant new development.
+When unsure, keep it (do not list it as a repeat).
 
 Headlines dated today under PREVIOUS DAYS are already in today's bulletin (an earlier run of the same day);
 the same repeat rule applies to them.
@@ -216,8 +222,9 @@ def needs_dedupe(flat: list, prev: list) -> bool:
 
 
 def dedupe_across_topics(llm: DeepSeek, topics: list[dict], kept: dict[str, list],
-                         prev: list | None = None) -> dict[str, list]:
-    """Aynı olayı iki başlıkta birden vermeyi ve önceki günlerde verilmiş haberi tekrar vermeyi önler."""
+                         prev: list | None = None, drops: dict | None = None) -> dict[str, list]:
+    """Aynı olayı iki başlıkta birden vermeyi ve önceki günlerde verilmiş haberi tekrar vermeyi önler.
+    drops verilirse elenen haberler oraya yazılır (bkz. note_drop)."""
     flat = [(t, s) for t in topics for s in kept[t["id"]]]
     if not needs_dedupe(flat, prev or []):
         return kept
@@ -226,7 +233,7 @@ def dedupe_across_topics(llm: DeepSeek, topics: list[dict], kept: dict[str, list
     except Exception as e:
         print("  tekilleştirme hatası:", e)
         return kept
-    return apply_dedupe(res, topics, flat)
+    return apply_dedupe(res, topics, flat, drops)
 
 
 def dedupe_listing(flat: list[tuple], prev: list | None = None) -> str:
@@ -237,7 +244,7 @@ def dedupe_listing(flat: list[tuple], prev: list | None = None) -> str:
             "\n".join(f"- {d} {title}: {h}" for d, title, h in prev))
 
 
-def apply_dedupe(res: dict, topics: list[dict], flat: list[tuple]) -> dict[str, list]:
+def apply_dedupe(res: dict, topics: list[dict], flat: list[tuple], drops: dict | None = None) -> dict[str, list]:
     drop = set()
     for g in res.get("groups", []):
         for d in g.get("drop", []):
@@ -255,6 +262,10 @@ def apply_dedupe(res: dict, topics: list[dict], flat: list[tuple]) -> dict[str, 
             also = [flat[d][0]["id"] for d in g.get("drop", []) if d in drop and flat[d][0]["id"] != flat[k][0]["id"]]
             if also:
                 flat[k][1]["also"] = sorted(set(flat[k][1].get("also", []) + also))
+    for d in sorted(drop):
+        note_drop(drops, flat[d][0]["id"], flat[d][1], "kopya")
+    for d in sorted(repeats):
+        note_drop(drops, flat[d][0]["id"], flat[d][1], "tekrar")
     drop |= repeats
     out = {t["id"]: [] for t in topics}
     for n, (t, s) in enumerate(flat):
@@ -322,14 +333,38 @@ def build_detail(story: dict, res: dict, pool: S.Pool, n_texts: int, extra: list
     }
 
 
+MIN_DROPPED_IMPORTANCE = 5   # elenenler kaydına sadece bu puan ve üstü girer
+MAX_DROPPED = 10             # başlık başına en fazla bu kadar (puana göre)
+
+
+def note_drop(drops: dict | None, tid: str, story: dict, why: str) -> None:
+    """Elenen haberi kaydeder. why: esik (eşik altı), sinir (seviye sınırı doldu), tekrar (önceki günlerde verilmiş),
+    kopya (aynı gün başka başlıkta). Puanı MIN_DROPPED_IMPORTANCE altındaysa kaydedilmez."""
+    if drops is None or story["importance"] < MIN_DROPPED_IMPORTANCE:
+        return
+    drops.setdefault(tid, []).append({"headline": story["headline"], "importance": story["importance"], "why": why})
+
+
+def top_dropped(lst: list[dict]) -> list[dict]:
+    """Aynı başlığı bir kez tutar (ilk gelen), puana göre azalan sıralar, en fazla MAX_DROPPED döner."""
+    seen, out = set(), []
+    for d in lst:
+        if d["headline"] not in seen:
+            seen.add(d["headline"])
+            out.append(d)
+    return sorted(out, key=lambda d: -d["importance"])[:MAX_DROPPED]
+
+
 HIGH_IMPORTANCE = 9   # bu puan ve üstü seviye sınırına (max_stories) takılmaz
 HIGH_EXTRA = 5        # ama bir başlığa sınırın üstünde en fazla bu kadar ek haber
 
 
-def keep_stories(topics: list[dict], sel: dict, existing_counts: dict | None = None) -> dict[str, list]:
+def keep_stories(topics: list[dict], sel: dict, existing_counts: dict | None = None,
+                 drops: dict | None = None) -> dict[str, list]:
     """Eşik altını atar; aynı haberi (ortak id) iki başlıkta kullanmaz, önemi yüksek olan kalır.
     Seviye sınırı (Az 3, Orta 5, Çok 8) 9-10 puanlı haberleri kesmez: 5 tane 9 puan varsa 5'i de gelir.
-    existing_counts: o günün bülteninde zaten bulunan haber sayısı (konu başına); sınır toplam üzerinden uygulanır."""
+    existing_counts: o günün bülteninde zaten bulunan haber sayısı (konu başına); sınır toplam üzerinden uygulanır.
+    drops verilirse elenenler (esik, kopya, sinir) oraya yazılır."""
     existing_counts = existing_counts or {}
     flat = []
     for ti, t in enumerate(topics):
@@ -337,22 +372,26 @@ def keep_stories(topics: list[dict], sel: dict, existing_counts: dict | None = N
         for s in st or []:
             if s["importance"] >= t.get("min_importance", 7):
                 flat.append((s["importance"], ti, s))
+            else:
+                note_drop(drops, t["id"], s, "esik")
     flat.sort(key=lambda x: (-x[0], x[1]))
     used, kept = set(), {t["id"]: [] for t in topics}
     for imp, ti, s in flat:
         t = topics[ti]
         if s["ids"] and used & set(s["ids"]):
+            note_drop(drops, t["id"], s, "kopya")
             continue
         cap = t.get("max_stories", 5)
         have = existing_counts.get(t["id"], 0) + len(kept[t["id"]])
         if have >= (cap + HIGH_EXTRA if imp >= HIGH_IMPORTANCE else cap):
+            note_drop(drops, t["id"], s, "sinir")
             continue
         used |= set(s["ids"])
         kept[t["id"]].append(s)
     return kept
 
 
-def assemble(topics: list[dict], sel: dict, jobs: list, details: list) -> list[dict]:
+def assemble(topics: list[dict], sel: dict, jobs: list, details: list, drops: dict | None = None) -> list[dict]:
     by_topic: dict[str, list] = {t["id"]: [] for t in topics}
     for (t, _), d in zip(jobs, details):
         by_topic[t["id"]].append(d)
@@ -368,7 +407,8 @@ def assemble(topics: list[dict], sel: dict, jobs: list, details: list) -> list[d
         elif not stories:
             note = "Kayda değer bir gelişme yok."
         out_topics.append({"id": t["id"], "title": t["title"], "stories": stories,
-                           "note": note, "candidates": n})
+                           "note": note, "candidates": n,
+                           "dropped": top_dropped((drops or {}).get(t["id"], []))})
     return out_topics
 
 
@@ -428,6 +468,12 @@ def _run_of(b: dict) -> dict:
     return run
 
 
+def merge_dropped(old: list[dict], new: list[dict], stories: list[dict]) -> list[dict]:
+    """Eski ve yeni elenenler birleşir; aynı başlık bir kez kalır, artık bültende yer alan haberler çıkarılır."""
+    shown = {s["headline"] for s in stories}
+    return top_dropped([d for d in list(old) + list(new) if d["headline"] not in shown])
+
+
 def merge_bulletin(old: dict, new: dict) -> dict:
     """Aynı günün ikinci çalıştırması: eski haberler AYNEN kalır (sid değişmez, uygulamadaki okundu bilgisi
     "tarih/sid" ile tutulur), yeni haberler eklenir (added_at ile). generated_at eskisi kalır, updated_at yenisi olur."""
@@ -439,7 +485,8 @@ def merge_bulletin(old: dict, new: dict) -> dict:
     for tid in order:
         o, n = by_old.get(tid), by_new.get(tid)
         if o is None:   # eski bültende olmayan başlık: olduğu gibi eklenir, haberleri yeni sayılır
-            topics.append({**n, "stories": [{**s, "added_at": run_at} for s in n["stories"]]})
+            topics.append({**n, "stories": [{**s, "added_at": run_at} for s in n["stories"]],
+                           "dropped": merge_dropped([], n.get("dropped", []), n["stories"])})
             continue
         stories = [dict(s) for s in o["stories"]]
         last = 0
@@ -455,7 +502,8 @@ def merge_bulletin(old: dict, new: dict) -> dict:
         stories.sort(key=lambda s: -s["importance"])   # kararlı: eşitlikte eski haber önce
         note = "" if stories else ((n or {}).get("note") or o.get("note", ""))
         topics.append({"id": tid, "title": (n or o)["title"], "stories": stories, "note": note,
-                       "candidates": o.get("candidates", 0) + (n or {}).get("candidates", 0)})
+                       "candidates": o.get("candidates", 0) + (n or {}).get("candidates", 0),
+                       "dropped": merge_dropped(o.get("dropped", []), (n or {}).get("dropped", []), stories)})
     ost, nst = old.get("stats", {}), new.get("stats", {})
     stats = dict(nst)   # model: son çalıştırmanınki
     for k in _SUM_KEYS:
@@ -541,14 +589,15 @@ def run_daily(cfg: dict, date: str | None = None) -> dict:
     with ThreadPoolExecutor(6) as ex:
         sel = {tid: (st, n) for tid, st, n in ex.map(stage1, topics)}
 
-    kept = dedupe_across_topics(llm, topics, keep_stories(topics, sel, existing_counts(existing)),
-                               previous_headlines(hist, topics))
+    drops: dict[str, list] = {}
+    kept = dedupe_across_topics(llm, topics, keep_stories(topics, sel, existing_counts(existing), drops),
+                               previous_headlines(hist, topics), drops)
 
     print("Detaylar yazılıyor...")
     jobs = [(t, s) for t in topics for s in kept[t["id"]]]
     with ThreadPoolExecutor(6) as ex:
         details = list(ex.map(lambda ts: detail_story(llm, ts[0], ts[1], pool, since), jobs))
-    out_topics = assemble(topics, sel, jobs, details)
+    out_topics = assemble(topics, sel, jobs, details, drops)
 
     alarms = [m for m in markets if m["alarms"]]
     bulletin = {
