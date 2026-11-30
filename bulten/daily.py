@@ -25,6 +25,10 @@ Rules:
   a concrete official decision, ruling, vote, result, launch or deal in the topic, or an event reported by
   several independent outlets, is normally 7 or higher. On an ordinary day an active topic usually has 1-4
   stories at 7+.
+  Use the high end when it is deserved: a development that changes the political, legal or competitive
+  picture for a top national figure, party, club or company (e.g. a court ruling or new evidence that decides
+  whether a main opposition leader can run for president) is 9-10, even on a topic where only very important
+  news is shown. Routine statements, polemics, rumors and commentary stay at 5 or below.
 - Importance signals: the same event covered by many independent sources, Hacker News points,
   Hugging Face trend scores. A single clickbait or rumor source is weak evidence.
 - Skip stories that were already reported on previous days (list given) unless there is a significant
@@ -51,9 +55,11 @@ Rules:
 - title: Turkish title, at most about 12 words.
 - headline: the one-line Turkish bullet (at most about 25 words). Improve it if the articles give better
   facts, otherwise keep it.
-- detail: 1-3 short paragraphs separated by a blank line, at most about 120 words in total. What happened,
-  key numbers and only the context needed to understand it. Write like a neutral news agency: no filler,
-  no repetition of the headline or of earlier sentences, no closing summary or commentary.
+- detail: 2-4 short paragraphs separated by a blank line, about 150-250 words in total (shorter only if the
+  material is thin). What happened, key numbers and the context needed to understand it. Give the background
+  a reader needs to understand why it matters (who the people are, what happened before) when the material
+  supports it. Write like a neutral news agency: no filler, no repetition of the headline or of earlier
+  sentences, no closing summary or commentary.
 - Never address or describe the reader. Do not mention any reader's devices, hardware, phone, team,
   habits or other personal details, and do not write "for the reader" style sentences.
 - Refer to sources by publisher name if needed, never by bracketed item numbers like [3].

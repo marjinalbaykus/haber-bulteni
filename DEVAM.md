@@ -29,7 +29,7 @@ Büyük bir karar gerektiren işte önce sor ("önce karar verelim sonra yap dic
 - **Saklama:** config.yaml `retention_days: 730`. render, daha eski bültenleri ve karşılığı kalmayan sayfaları siler.
 - **Haber metni kuralları (kullanıcı isteği, 25 Kasım):** haberde kullanıcının hiçbir kişisel bilgisi (donanım, telefon,
   takım vb.) geçmez; bu yüzden `detail_prompt` konu kriterini (criteria) modele VERMEZ, kriter sadece seçimde kullanılır.
-  Detay en fazla ~120 kelime, 1-3 paragraf, tekrar yok. "Öne çıkanlar" (key_points) kaldırıldı: modelden istenmiyor,
+  Detay 2-4 paragraf, yaklaşık 150-250 kelime (malzeme azsa kısa), gerekli arka plan (kişiler, öncesi) dahil, tekrar yok. "Öne çıkanlar" (key_points) kaldırıldı: modelden istenmiyor,
   site ve uygulama göstermiyor (eski bültenlerde alan dursa da görünmez).
   Konuya özel yazım talimatı gerekiyorsa config.yaml'da `detail_note` alanı kullanılır (kişisel bilgi içermemeli);
   detail_prompt bunu "TOPIC NOTES" olarak verir. Local LLM: seçim okuyucunun VRAM'ine göre elemez, detayda
@@ -142,6 +142,14 @@ gör (emülatörde ekran görüntüsü), kenar durumları düşün, en basit do�
 - [x] H4. Çevrimdışı test (ücretsiz): sahte sel/flat verisiyle keep_stories + apply_dedupe + assemble + merge_bulletin
       çağrılarında `dropped` doğru mu; `python -c "import bulten.daily, bulten.staged"`; mevcut bir bülten JSON'u
       üzerinde render çalışıyor mu. Eski bültenler (`dropped` yok) sorunsuz okunmalı.
+
+- [x] H13. Detay uzunluğu 2 katı: DETAIL_SYSTEM "2-4 short paragraphs ... about 150-250 words" ve arka plan cümlesi
+      (uydurma ve tekrar yasağı aynen).
+- [x] H14. SELECT_SYSTEM puan satırının ardına "Use the high end when it is deserved ..." (siyasi/hukuki/rekabet
+      belirleyici gelişme 9-10; rutin açıklama, polemik, dedikodu 5 ve altı). Türkiye Siyaseti seviyesi "az" (8+) kalır.
+- [ ] H15. Push (kullanıcı "bitince direkt push yap" demiş, mimar iletti): `git pull --rebase`, yaml kontrolü (yml
+      değiştiyse), `git push`, sonra `gh run list -L 5` ile iş akışlarının başarısını kontrol et. 21:00 TR'den önce
+      yetişmezse önce sadece Python commit'i. Telefona kurulum YOK.
 
 ### Uygulama (Android)
 - [x] H5. Araştır'a maliyet uyarısı: Araştır'a basınca AlertDialog: başlık "Ücretli araştırma", metin "Bu araştırma
