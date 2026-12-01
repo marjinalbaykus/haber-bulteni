@@ -1,0 +1,1918 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T18:16Z",
+ "markets": [
+  {
+   "symbol": "GC=F",
+   "name": "Altın (ons, USD)",
+   "group": "dunya",
+   "value": 3621.8,
+   "changes": {
+    "day": -1.2,
+    "week": 1.68,
+    "month": -7.11
+   },
+   "alarms": []
+  },
+  {
+   "symbol": "GRAM",
+   "name": "Gram altın (TL)",
+   "group": "tr",
+   "value": 5918.85,
+   "changes": {
+    "day": -1.13,
+    "week": 2.14,
+    "month": -5.46
+   },
+   "alarms": []
+  },
+  {
+   "symbol": "BZ=F",
+   "name": "Brent petrol",
+   "group": "dunya",
+   "value": 91.78,
+   "changes": {
+    "day": -4.06,
+    "week": 0.42,
+    "month": -21.98
+   },
+   "alarms": []
+  },
+  {
+   "symbol": "USDTRY=X",
+   "name": "Dolar/TL",
+   "group": "tr",
+   "value": 50.83,
+   "changes": {
+    "day": 0.07,
+    "week": 0.45,
+    "month": 1.78
+   },
+   "alarms": []
+  },
+  {
+   "symbol": "EURTRY=X",
+   "name": "Euro/TL",
+   "group": "tr",
+   "value": 55.26,
+   "changes": {
+    "day": -0.57,
+    "week": -0.01,
+    "month": -1.06
+   },
+   "alarms": []
+  },
+  {
+   "symbol": "XU100.IS",
+   "name": "BIST 100",
+   "group": "tr",
+   "value": 11140.63,
+   "changes": {
+    "day": 1.79,
+    "week": 1.59,
+    "month": 3.54
+   },
+   "alarms": []
+  },
+  {
+   "symbol": "^GSPC",
+   "name": "S&P 500",
+   "group": "dunya",
+   "value": 7403.23,
+   "changes": {
+    "day": 0.8,
+    "week": 2.81,
+    "month": -2.33
+   },
+   "alarms": []
+  },
+  {
+   "symbol": "^IXIC",
+   "name": "Nasdaq",
+   "group": "dunya",
+   "value": 24754.83,
+   "changes": {
+    "day": 1.13,
+    "week": 4.3,
+    "month": -2.68
+   },
+   "alarms": []
+  },
+  {
+   "symbol": "BTC-USD",
+   "name": "Bitcoin",
+   "group": "dunya",
+   "value": 60285.8,
+   "changes": {
+    "day": 1.26,
+    "week": 0.9,
+    "month": -22.96
+   },
+   "alarms": []
+  }
+ ],
+ "market_alarms": [],
+ "topics": [
+  {
+   "id": "arda_guler",
+   "title": "Arda Güler",
+   "stories": [
+    {
+     "importance": 7,
+     "headline": "Mourinho, Real Sociedad maçı öncesi Arda Güler'i oyundan almasına gelen tepkilere \"Bernabeu onu dokunulmaz görebilir ama kararları veren benim\" diye yanıt verdi.",
+     "title": "Mourinho'dan Arda Güler tepkilerine yanıt: \"Kararları veren benim\"",
+     "detail": "Real Madrid Teknik Direktörü Jose Mourinho, Real Sociedad maçı öncesindeki basın toplantısında, Deportivo Alaves karşılaşmasında Arda Güler'i oyundan alma kararına yönelik eleştirilere yanıt verdi. Portekizli teknik adam, Santiago Bernabeu tribünlerinden yükselen tepkilerle ilgili olarak taraftarların milli futbolcuyu dokunulmaz olarak görüyor olabileceğini söyledi.\n\nMourinho, \"Bernabeu, Arda Güler'in dokunulmaz olduğunu düşünüyor olabilir. Ancak seyirciye tüm saygımla, karar veren tek bir kişi var\" dedi. Kendisinin de tuttuğu takımların taraftarı olduğunu, ancak profesyonel olarak görev yaptığı maçlarda kararları vermek zorunda olduğunu belirten Mourinho, \"Bazen doğru, bazen yanlış kararlar verebilirim. Verdiğim kararların sorumlusu benim\" ifadelerini kullandı. Goal.com ve NTV Haber, Mourinho'nun yanıtında Jorge Jesus'un bir zamanlar Cristiano Ronaldo'ya söylediği sözleri tekrarladığını aktardı.\n\nReal Madrid, La Liga'nın 14. haftasında sahasında Deportivo Alaves'e 2-1 yenilmişti. Maça ilk 11'de başlayan Arda Güler, 60. dakikada yerini Carlos Espi'ye bırakmıştı. Değişiklik tribünlerde ıslıklarla karşılanırken Arda'nın da oyundan çıkarken mutsuz olduğu görülmüştü. Real Madrid, bu değişiklikten kısa süre sonra ikinci golü yemişti.",
+     "sources": [
+      {
+       "title": "Mourinho'dan Arda Güler mesajı: Kararı taraftarlar değil ben veririm",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSVIzVGZ1ZUhXVEJ3UFFHZVlUYU9mR01DY0RVcGM4T3FuLTJ2TVZBVTdwdUc4QWRJX3F4MXBvZFpzeHdFZzdMZEhLNWlEbldBYmJoS0l3c0tXckdhQVBmNEN2TlhPVTllYUJPaWYxczFFYXpNcG5VRTRmbzRIcC1Dc1NPUmppazFRMlVSX3NKOTNIOU5zbjUtOHZlWjNpU25ENmJz?oc=5",
+       "source": "Euronews.com",
+       "lang": "tr",
+       "published": "2026-12-01T17:53Z"
+      },
+      {
+       "title": "Mourinho lamenta los pitos en el Bernabéu por los cambios: \"Soy yo el que toma las decisiones\"",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUU5FYzZjSzk2bzN1S2RpOUFkdGdpQVhBcmotdjhtNEVzM3FQb0wxQlo4VjlfendKeTdFVjN6d0xTZmwwdkxMM3dyWXczbnF3S1lmenNKaHlxLS13UDRRU2hodHhES294OUtKRDY5Wl90alVya0ZOdGU3NVN2YWx0SGRtR2VDWHpsdzBpRFhrYVFudTFwZU1B?oc=5",
+       "source": "Yahoo",
+       "lang": "es",
+       "published": "2026-12-01T17:18Z"
+      },
+      {
+       "title": "'He mocked Barcelona': Mourinho repeats Jesus's decisive line to Cristiano in response to Güler's anger",
+       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcU9qeC1XNWpnakNET0xWZTB0d0NXU0NhanozeklYamVOaGFKMnREN3J0bXUtdmo3bVBXbWVUSUE5b2lvUFJ5WkkxNGdrNGY1ZGhDV2FKQ0I5S1I5UGljbWJ4RG9Zc20yRWtNRmEzSnlocEsxdXR6SGxtQ3Z2X1dyc2UtcVVRcVI0OXIzQlVSaW96bkRCWkFTVjBsN0RBNU1TOWtFMloxejlwVnZHd09PdTlKa19kNWp4QTJmelRNUEZLNFpCcXZ1VUlXYjZNbDVDTFVjNUh2RndvZGR6Sm9mZThTbVpjZFBI?oc=5",
+       "source": "LiveScore",
+       "lang": "en",
+       "published": "2026-12-01T16:22Z"
+      },
+      {
+       "title": "Mourinho'dan Arda Güler açıklaması: \"Kararları veren benim\"",
+       "url": "https://www.sporx.com/mourinho-dan-arda-guler-aciklamasi-kararlari-veren-benim-SXHBQ1184916SXQ",
+       "source": "Sporx",
+       "lang": "tr",
+       "published": "2026-12-01T10:08Z"
+      },
+      {
+       "title": "Mourinho'dan Arda Güler açıklaması!",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GWEZ5QmcwN0VNRG5RRVFCbHdxekV2TkhUZjBpcFMtQUxWVFRKcGdYdEgyV25EeGt6T2FrVUw1ZWJKQ3o0aEhTc2JzbE5FVmtraldQb2htdFZORkI5NFFqU2VuanZVVkk5cmtKYQ?oc=5",
+       "source": "Elips Haber",
+       "lang": "tr",
+       "published": "2026-12-01T17:34Z"
+      },
+      {
+       "title": "Jose Mourinho, sobre los pitos por el cambio de Güler: \"Soy yo el que toma las decisiones\"",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSC1MSTR5cExnMTlMdVI1UGhFY2gtakpGbGhIZXlmME43SUNnZW1WZFF5Tm1oZURxRGx3dE1wRFJRalVpUUM4UzQ5VmF5UFlKWHZxUHdZLVUzdV8tSnl4bENnVUxUejFNM25aV2NLNDNSOVBDRDVKX3RHNDFpc3NkN1Q3MU5tSGtzS0hDa1A0UVhvRDR6aHU5Tzc0U1BiaFd3NFpz0gGoAUFVX3lxTFBFZ1hGWDRFOVJPaE1MbDdKNmxDMEM3Znd5S09USExfdkFLY1BVbFpFNzVkTHFYaWdCeDFmaURkUWJnMWx0X3BQbHQ5aTBNZC1Ma2NhWVRIY2FiT25DcC1HVU1wZU1zaFB2OXQ3VVE2ZmdQb05DT1NHMEphS2l4OHJqcHpNWlNpUkdNVW9KLTVkQWZaMkNNay1ENS0tVVFyb0dIM0ZQNnpKUA?oc=5",
+       "source": "ABC",
+       "lang": "es",
+       "published": "2026-12-01T16:36Z"
+      },
+      {
+       "title": "Mourinho says he decides on Arda Güler after substitution: 'I am the one who makes the decisions'",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yWmlDQ2ZRLWtOdnJYTnVJZWMzUGlabnJ3RjVvT1RmVHhPQlBhdkkyUHhtdURFdDIzU0xfbmFQQjREa09JRXFha29wV2lWY2s?oc=5",
+       "source": "懂球帝",
+       "lang": "en",
+       "published": "2026-12-01T15:20Z"
+      },
+      {
+       "title": "Mourinho'dan Arda Güler sorusuna Jorge Jesus çıkışı. Bernabeu'ya meydan okudu",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTkRjUEZlNS1fTFNCQ21RTjM5bVhIcGtKcmRLRzNkTGhxZ084ekdLZUR0Y256cXIwTlhHSFYyNUl4bkVSUjhQeW5qdlVmZkRTbXd4YWRndE1sc0gwRExHbUR1OGtMWWJxU3JkQXhIak0weGk4eUE2dzE5Vkc2Rkk4MlRia2dwVVFVdzBQOE5VUkR6emhfZ2pIc2ZQMkRqdzZkUUZ1MWh3OC1oMnRYcWpHOHdmZ08?oc=5",
+       "source": "NTV Haber",
+       "lang": "tr",
+       "published": "2026-12-01T17:24Z"
+      },
+      {
+       "title": "Mourinho deja caer mensaje a Arda Güler tras su enfado por el cambio: \"Soy yo quien decide\"",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOT2NlSXBiQ3NHd0JWZVhvVEtSQkZvcVF1Ui1SUDhPQkJtemR1RVBpbjZxc3BtNWpVYWlWRWpCRTY2ZllNRE94bkNzTDFDTk41ODNlQmFybUFrR3VZNDgwenBsUXFudGxwX3VVN2lfZkRlVFVsQWg0TGNLb3dlQUxzZXJqajliZFg4dUVDSDd5MzNJSlhHMzVhUkVGTUVaRjB5SXNqYjNCTU1SMnYzLWJuRdIBtgFBVV95cUxNRk9RRG91VTBxUUZPQjZ1N1Y4X19sd2twc2MxTUlpd1I5TXR1SDBLUHBZVGo1MVE4VExSd1ltdHNkSzBSeE5WWTI1b25aeW5xa3FnX2RocnY4SmpjZVpqRExhRzVQTDBPX2Z4WDlaU0k1MnhPR3lpN19DeW5jSmdsdG1YNm5TM2RDU3prLWYxVW1yUnB1NkN0clhCWG9yeVJ1eVotTTZXVko3dUZBempBUHVDQU5YUQ?oc=5",
+       "source": "marca usa",
+       "lang": "es",
+       "published": "2026-12-01T16:12Z"
+      },
+      {
+       "title": "Mourinho talks Bellingham, Vinicius, Diomande, Guler, referees, Negreira ahead of Real Sociedad vs Real Madrid",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSUthejJCeVNRTERSOWhmWG9DX0hEbjZYNmgzQmxoNGdUNkVFbk5FOF90SFJzVkdPcVltRUMtVnNSdGxTcXlheEh6dERQY0dBQTlBUTZ4WGpieHlkQ0pzajZWU3c5WUsxWHV5Yldib2N6dHdEZjlIaFpvVGpHQTZfWFhqdkhQWU5UQ3hLMlp4UVN6Q0pGQlJwdTMxQnZVVXI2WktRN0M1Z1ZKdzd4Z1NQdFExVnE1NUkzcE9WMnU5ZHo5Vl9WVHozQnNsQndzUzg?oc=5",
+       "source": "Madrid Universal",
+       "lang": "en",
+       "published": "2026-12-01T14:57Z"
+      }
+     ],
+     "read_articles": 1,
+     "sid": "arda_guler-1"
+    }
+   ],
+   "note": "",
+   "candidates": 107,
+   "dropped": [
+    {
+     "headline": "İspanyol ve Türk basınına göre Mourinho, Real Sociedad maçında sakat Bellingham'ın yerine Arda Güler'i düşünüyor.",
+     "importance": 5,
+     "why": "esik"
+    }
+   ]
+  },
+  {
+   "id": "real_madrid",
+   "title": "Real Madrid",
+   "stories": [],
+   "note": "Kayda değer bir gelişme yok.",
+   "candidates": 178,
+   "dropped": [
+    {
+     "headline": "Disiplin Komitesi Real Madrid'in Bellingham itirazını reddetti; Bellingham kadroya alınsa da Real Sociedad deplasmanında cezalı olacak.",
+     "importance": 7,
+     "why": "esik"
+    },
+    {
+     "headline": "Real Madrid LaLiga'nın 14. haftasında evinde Alaves'e yenildi, Barcelona farkı açtı; Mourinho oyuncularını Barcelona ile kıyaslayarak sert eleştirdi.",
+     "importance": 7,
+     "why": "esik"
+    },
+    {
+     "headline": "Konaté son antrenman öncesi sakatlandı ve Real Sociedad maçının kadrosundan çıkarıldı.",
+     "importance": 6,
+     "why": "esik"
+    },
+    {
+     "headline": "İspanya hakem komitesi başkanı Fran Soto, Real Madrid ile şu an hiçbir ilişkileri olmadığını açıkladı.",
+     "importance": 5,
+     "why": "esik"
+    },
+    {
+     "headline": "Como sportif direktörü, Nico Paz'ın 80 milyon avroluk geri alım maddesinin görüşme gerektirdiğini söyleyerek Real Madrid'i uyardı.",
+     "importance": 5,
+     "why": "esik"
+    }
+   ]
+  },
+  {
+   "id": "sampiyonlar_ligi",
+   "title": "Şampiyonlar Ligi",
+   "stories": [],
+   "note": "Kayda değer bir gelişme yok.",
+   "candidates": 116,
+   "dropped": [
+    {
+     "headline": "Fenerbahçe'nin Marco Asensio'yu Şampiyonlar Ligi UEFA kadro listesinden çıkarma kararı aldığı bildirildi.",
+     "importance": 6,
+     "why": "esik"
+    },
+    {
+     "headline": "Ousmane Dembélé, PSG'nin Şampiyonlar Ligi tarihindeki en golcü oyuncuları arasında Neymar'a ortak oldu.",
+     "importance": 5,
+     "why": "esik"
+    },
+    {
+     "headline": "The Guardian'a göre Şampiyonlar Ligi yıldızlarını yetiştiren kulüpler önemli gelir payları alabilir.",
+     "importance": 5,
+     "why": "esik"
+    }
+   ]
+  },
+  {
+   "id": "premier_lig",
+   "title": "Premier Lig",
+   "stories": [
+    {
+     "importance": 8,
+     "headline": "Premier Lig'de 19. sıradaki Manchester United, yoğun taraftar tepkileri ve kötü sezon başlangıcının ardından futbol direktörü Jason Wilcox ile yollarını ayırdı.",
+     "title": "Manchester United, futbol direktörü Jason Wilcox ile yollarını ayırdı",
+     "detail": "Manchester United, kasım başında yürüttüğü iç değerlendirmenin ardından futbol direktörü Jason Wilcox'un görevine son verdi. Kulüp açıklamasında ayrılığın karşılıklı anlaşmayla gerçekleştiği belirtilirken, Sky Sports kararda Sir Jim Ratcliffe'in de rol oynadığını aktardı. BBC'ye göre ayrılık kulübün kararıydı ve Wilcox gelişmelerden büyük hayal kırıklığı duyuyor. Yeni teknik direktör Mauricio Pochettino'nun göreve gelmesinin üzerinden üç hafta geçmeden alınan karar, teknik direktörün üzerindeki futbol yapılanmasında köklü bir değişikliğe gidildiğini gösteriyor.\n\nUnited, ligin ilk 12 maçında yalnızca bir galibiyet ve 8 puanla 19. sırada bulunuyor; bu, kulübün Premier Lig tarihindeki en kötü sezon başlangıcı. Michael Carrick'in görevden alınmasının ardından gelen Pochettino yönetiminde takım, Liverpool ve Brentford'a üst üste 4-0 yenildi. Wilcox, yazın üç oyuncuya 163 milyon sterlin harcanan transfer dönemi nedeniyle eleştirilmiş, savunma oyuncusu Lisandro Martinez de ekimde bu dönemi açıkça eleştirmişti. Kulüp kaynakları, Wilcox ve ailesine yönelik kişisel hakaretleri en sert şekilde kınadı.\n\n55 yaşındaki Wilcox, Nisan 2024'te Southampton'dan teknik direktör olarak gelmiş, Dan Ashworth'ün ayrılmasının ardından futbol direktörlüğüne yükseltilmişti. Wilcox açıklamasında, geçen sezonki üçüncülük ve Şampiyonlar Ligi vizesinin ardından bu sezonun sonuçlarının hayal kırıklığı yarattığını kabul etti. Görevleri şimdilik kulüp içinde paylaşılacak; BBC, daha önce Tottenham ve Newcastle'da sportif direktörlük yapan Paul Mitchell'i olası adaylar arasında gösterdi.",
+     "sources": [
+      {
+       "title": "Manchester United'da futbol direktörü Jason Wilcox görevinden ayrıldı",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQlFIOEtaUDJ5UHN5dG5LR2RXUXBIVmZaR2s0c2daS0xwNXdtblRLaTNDbWJCTll6LTNnMndFTmgzcHlsY0hCS2kwUlpGZ241Q0JRckluZ29kdTdEOHFjLTk5YnZCYmtHOC1JaEFmbUdtOXZqSW1JN3N4QlhwcE1WYWR0WkljU2hiVkJCVUh5cDNMRE05aC13Rm1URWV6d19DVmk2WjBVUzNRXzVuZUI1Y9IBtgFBVV95cUxQWXl1ZnNZY0I0TWJiZWxjUXBJNzlUTUNnUGZmVE5PYktCR1VJd21IVF9hQ1NKaVMxUUYwbHFpZFZFSEREdU9MdUVtVWpxNW1fZ0JlS3BObzFNV1FhQndHUFJMRjB2VEptUm5KVDRTOF9IWWVzbFhsb3lCTEZBRVk3U0FnbmRQeTFyRndkU1lDemMwZzFRN2d6TnpUb3Y5RTAtZmZ5cG9GUDhwQkx5dzVrVUVOUHJEdw?oc=5",
+       "source": "A Spor",
+       "lang": "tr",
+       "published": "2026-12-01T17:11Z"
+      },
+      {
+       "title": "Manchester United'da Jason Wilcox dönemi sona erdi!",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMUh6TVpMLTRZUzFVNklCY3BQTjRRS1NmeTgxUWV0OTJzN29xZUhLUk5vbkMzemZoVzdTaWFyNklHeWdtNE5qYjgxcDJ3TFgzTW5KUm9ucWt2dkRzV1RPSXM0TExXUk1tNUxiRFBVTkNzczVtcFJTOFlZR2RxSUxlTm9iMEdmY0dCM1lDYy1vYWVGSmJ1UHBkdw?oc=5",
+       "source": "Cumhuriyet",
+       "lang": "tr",
+       "published": "2026-12-01T17:05Z"
+      },
+      {
+       "title": "Jason Wilcox sacked as Manchester United director of football with the club in the Premier League relegation zone",
+       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPc21EUWhZU1ZhZFdkaF9QTURaRzAxWHNuMUhIOEFNbVY1NGxBc2dGdDQ1UjdtV2U4Qm9rRHlsNnRKX09FcVllTTFkdXYtUVNodmZtYlhGOXFhQk1GcXhtN3BCNm14SzFzMUtUSk8yX0djRlVhRW5IRTJmMDJZTlhJcTNaRFVUXzZCNHlMTm1GOVFGMmNRMlpBMFVNRDRYWVZVX0RWRG82MGVRQTR4YkdUWHpGSnFGWm1BamN2VlBjVloxZ2lRckp5QXlxVUtoQjdRYXE4d0dMckgyaFFNdjZmSVprcERpOG1SdEk0U1BBU1ZyUkM0MVlB?oc=5",
+       "source": "Sky Sports",
+       "lang": "en",
+       "published": "2026-12-01T17:15Z"
+      },
+      {
+       "title": "Wilcox leaves Man United with club struggling in drop zone",
+       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNE9hQ1Z6WXlhc0RuVXR3bmRZeWp4WG16eFBJU1B6dmFGUS1QSWhzX2JiVVVNeGJlRWhsYnVLWEdybzAxVzI0U1RtRE1BeEFLT3NSMmRLSFpmNTVIZ3NsLXFGNnljbEZrRWVIT2R4enptOVBlQjdQZVFUY3Y3Z29ZUnNaeGdZTVpXSHMwWGwwakxGWmlCNzlRSE9xR3lMQ09aRkgyTllhTlJ5RXo0aU9MbTJSNUlxSzZHaDhiWFFfUHZ6VmlQZlNoUDFmZnQ5dnllTURpdVVaRmpsd0Y2M1J3QnBXWTE3SHp3eDZCOUlZSTN4bmVrM1k4?oc=5",
+       "source": "LancasterOnline",
+       "lang": "en",
+       "published": "2026-12-01T15:53Z"
+      },
+      {
+       "title": "Manchester United ın yeni günah keçisi ortaya çıktı Görevden ayrıldı",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWDA5WjRtaUtGeHhYejZyZ2NvZTFlcDc1Z016MDVZcTBHVGZDVDhfMkR4MlcwbDJaeGFVVVpjZWI0OVhsNjNNbTZWY0ZzQTNLN3RmN3VMcDZadE4wbXJuQVBhXzN5eUdxa0kyeGtFNHlLdVVlcEZnUkZMZmI2U0s0S1YtWkFGNjF2dTdhdTl4bVhPTW1RcnBnYUJBcVU5NzVI0gGoAUFVX3lxTE9jOElyQXk0WWFMZWprR1hBRHJKSFNpUE96QUtwblhRRnFoTmxxMHlZdkg0Ni1rSDd1d0MtZFV3QXVCcEMzbWh4TnFTNUh6VV9ONHQ1QzNxeHl2WDRHZkdSS3RoOG1iUnFBbnpITW5DU1BET3VBTzR1WnBqdkoxRzVFci1mc1hoQXJWWjJOeUR6WDVMZkRZVjBYUEVzR1A2dXFhWkFWQ2FmYw?oc=5",
+       "source": "beinsports.com.tr",
+       "lang": "tr",
+       "published": "2026-12-01T15:55Z"
+      },
+      {
+       "title": "Jason Wilcox GİTTİ! Manchester United küme düşme hattındayken taraftar tepkisi sonrası futbol direktörü Old Trafford'dan ayrıldı",
+       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNTjJPaUxpdnlSMjNnWW1tM1c2X3JlZEdqMF9XcXZ4bGg4WmFTd2l1anJZV0lTUUR2a1FaQ0R1bVEtbnVILVBQYzBVUlhSa2VRR0ZCN0VKYXEtd1E5UnFxeElBVENaQUF1VzRrWnJsTnVyYVQ1TUxDc0gzSmZQeWtWM21RaUFIM0x4a1kxNXI5QlZWMTBfUUI1aGdtNmpTclM1bERPWHJFWFV6eGt0OXJCb2VRTlRTYi0tZkl4STJ5WkNFNm9nTXVlZ1lEWEdpbDZxT0pZenRwS1p1dDVkTlZhV1FqQnhMZzZ0UHo2Z1RnVlE0SGx0XzQ2blF1M0RmRU41dDBXTlI4eF8?oc=5",
+       "source": "Goal.com",
+       "lang": "tr",
+       "published": "2026-12-01T13:46Z"
+      },
+      {
+       "title": "How Jason Wilcox became the Manchester United fall guy in imploding season",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQY2hfVEFBalRMOXNBMmhjN0NqeEhHOHlIVXV1T3VkN3NMY0F0OEhTb084d3k3RDBGNWJNZDhrSXdQbXUzbnk5X2RPTmdKVnVvMV9lUHdDa0k1SWEyNmtibDRPakdzbDJiaXI3SXdSOW1wOGdZSDNDa2VQbmVKWEdabkRremN2YnZLZ1JxVldpZW1iVFBSRzRIZXNLQndYVUM4UzBVdWl4RE1ybVhLWDNqZmstMTdFZHM?oc=5",
+       "source": "DAZN",
+       "lang": "en",
+       "published": "2026-12-01T14:16Z"
+      },
+      {
+       "title": "Manchester United'da futbol direktörü Jason Wilcox eleştirilerin ardından ayrılıyor",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNN2RHdUIzSFFXTkVEX3NiSlZGRWxoLWZuNXhUcDJOUjQ0SnBWak90cEVlTHJmeWFIOVVtYUJPNUR3SkVSMTFqc2dTaU9nYVNuMzFDQVBON0JUOXFmNDh6VVY1UU40ZzZxLVhBVWM3NWlDLXY2cjViZnZQZDJVaFU2ZmtDMVB3ODk4RDNqeDBwaWRVdDhrT3pPUFVSWVllcVY1TXlOYllHLXAydlE3enlmeWtrTGRjOHVxRFdGS2xmalU?oc=5",
+       "source": "Goal.com",
+       "lang": "tr",
+       "published": "2026-12-01T12:56Z"
+      },
+      {
+       "title": "Manchester United'da deprem: Kaosun ve sportif projenin çöküşünün sorumlusu olan isim ayrıldı!",
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQckRLTE4tUUNsNXpyNF9QRWpicmxtNTBVYlpMX0swWnlXWlBhUFRnWDJXempXQzNnSDYzTWNxRWJqNGJkbzNMWEJHakNFbTJyY3ZVcm9yVzFLMWNaNFk4ckJnYU1tazJxNXVjOFRCLVVmek1fZ2daWXhKR2dyLUJFbHJ6M2phZmhGUFJZUDR5YmE4RGZVby1VeVFtTTcyVlpIMVNHV2pjWDBtMGxBcG9kdDBKcWlaZGtXaGg1UWdzU1Brb0JyRXU0OWJEQUprN2dmNFdlUTMxemF0Zw?oc=5",
+       "source": "Goal.com",
+       "lang": "tr",
+       "published": "2026-12-01T12:53Z"
+      },
+      {
+       "title": "Manchester United'da dikkat çeken ayrılık",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcTRYcXdsLVVXLWc4VUpEQUk3X2ZJUFZ0cW0ydmpPeGgwc2FwYnhZSW1vbmFXU1Utd0tlalFPUHN5SEI5UEYzd1hUTjJxMVVYaGMxU2NwRmhwdEV3YXk0Q0FWUDJKdThGcFNCSERRSjh6ZUIxQjVjemNDUFVrcEFWcHZnY1hRZUQzMWx4eTBCQWZkSW8?oc=5",
+       "source": "TRTSpor",
+       "lang": "tr",
+       "published": "2026-12-01T06:12Z"
+      }
+     ],
+     "read_articles": 2,
+     "sid": "premier_lig-1"
+    }
+   ],
+   "note": "",
+   "candidates": 120,
+   "dropped": [
+    {
+     "headline": "Haftanın özeti: Nottingham Forest, Gibbs-White'ın iki golüyle Chelsea'yi 3-2 yendi; Chelsea üst üste üçüncü kez kaybetti, Arsenal-City berabere bitti, United yine sonuncu.",
+     "importance": 7,
+     "why": "esik"
+    },
+    {
+     "headline": "Arsenal ve Tottenham'ın eski savunmacısı Sol Campbell, Premier Lig Şöhretler Müzesi'ne seçildi.",
+     "importance": 6,
+     "why": "esik"
+    },
+    {
+     "headline": "Arteta, Manchester City maçındaki el ile oynama tartışmasının ardından hakemlerin Arsenal'e hâlâ 'çok borçlu' olduğunu söyledi.",
+     "importance": 5,
+     "why": "esik"
+    }
+   ]
+  },
+  {
+   "id": "pc_donanim",
+   "title": "Donanım ve Çipler",
+   "stories": [
+    {
+     "importance": 9,
+     "headline": "Nvidia CEO'su Jensen Huang, Kongre'deki kapalı oturumda Alice Huang'ın casus olduğunu bilmediğini, Megaspeed'in çipleri Çin'e aktarmadığını ve Nvidia'nın ihracat kurallarına uyduğunu söyledi.",
+     "title": "Jensen Huang Kongre'de: Casusluk ve çip kaçakçılığı iddialarını reddetti",
+     "detail": "Nvidia CEO'su Jensen Huang, Temsilciler Meclisi'nin iki komitesinin ortak yürüttüğü kapalı oturuma katılmadan önce beş sayfalık yazılı bir açıklama yayımladı. Huang, Alice Huang ile ilişkisi sırasında onun Çin istihbaratı adına çalışan bir casus olduğunu düşünmediğini ve ABD hükümetinden onunla ilgili herhangi bir savunma amaçlı istihbarat brifingi almadığını belirtti. Nvidia'nın tüm ihracat kontrolü ve ulusal güvenlik yasalarına uyduğunu, kısıtlı çipleri Çin'e aktaracağını düşündüğü hiçbir müşteriye satmadığını, bildiği kadarıyla Singapur merkezli bulut şirketi Megaspeed'in de çipleri Çin'e aktarmadığını vurguladı. Alice Huang'a hassas ya da gizli bilgi verdiğine inanmadığını da ekledi.\n\nHuang açıklamasında eşini aldattığını kabul ederek ailesinden özür diledi ve yaşananların şirkette de çalkantıya yol açtığını, tüm sorumluluğu üstlendiğini söyledi. Çin politikasına ilişkin görüşlerini de savunan Huang, ABD'li tedarikçilerin kısıtlanmasının Huawei gibi şirketlere korunaklı bir iç pazar bırakabileceği uyarısında bulundu.\n\nThe New York Times'ın 29 Ekim'de, Megaspeed yöneticisi Alice Huang'ın Çin istihbaratı adına Huang'a yaklaştığını öne süren haberinin ardından Huang birden fazla ilişkisini kabul etmiş ve Nvidia'dan istifa etmişti. Tom's Hardware'e göre Başkan Trump'ın yönetim kuruluyla görüşmesinin ardından görevine iade edildi. Dışişleri Komitesi Başkanı Brian Mast, yaklaşık yedi saat sürmesi beklenen oturumu bir \"hasar değerlendirmesi\" olarak nitelendirdi. Nvidia'nın baş hukuk müşaviri Tim Teter'in 2 Aralık'ta ifade vermesi, Huang'ın ise 3 Aralık'ta Senato Bankacılık Komitesi'nin açık oturumuna katılması planlanıyor.",
+     "sources": [
+      {
+       "title": "Jensen Huang says he didn’t know Alice Huang was a spy, denies involvement in chip smuggling",
+       "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-says-he-didnt-know-alice-huang-was-a-spy-denies-involvement-in-chip-smuggling-nvidia-chief-releases-5-page-statement-for-private-session-with-house-select-committee-on-china",
+       "source": "Tom's Hardware",
+       "lang": "en",
+       "published": "2026-12-01T15:42Z"
+      },
+      {
+       "title": "英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片",
+       "url": "https://www.ithome.com/1/035/371.htm",
+       "source": "IT之家",
+       "lang": "zh",
+       "published": "2026-12-01T14:56Z"
+      },
+      {
+       "title": "黄仁勋抵达国会山出席闭门听证会 预计持续约七小时",
+       "url": "https://www.cnbeta.com.tw/articles/tech/1588794.htm",
+       "source": "cnBeta",
+       "lang": "zh",
+       "published": "2026-12-01T15:50Z"
+      },
+      {
+       "title": "Jensen Huang Testifies Before U.S. Congress Over AI Chip Export Controls to China: 5 outlets compared",
+       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcV9RdjQ1NVlYUklRSFBfUGJCa1dCYjdCdjJSLXVRcFFmQkJKRGhVamhQSi1MQV93WG9yekxOUkpmUzBYOTZHbk81WmxIVjlGZGtrWVd3Q0l2cWRrOG1SaUtHTHVJc3FNOGVtTmR6TENXcTI3NDlpV2hiNmR1X0VmZkMwRFhwSzg1ZXkyWXJJd0RYNTl6RDFjUHBoRlFmc280SnR1bGZJemk4bmJPQi1IcDZIZDE2X2RUVzZ6dVFSSW1VRG9paTBaSXFJX1dZT1pzSkdzR1JSWE4wTXJWa0ZvY2lhNURvcEVq?oc=5",
+       "source": "NewsCord",
+       "lang": "en",
+       "published": "2026-12-01T17:39Z"
+      },
+      {
+       "title": "Nvidia CEO Jensen Huang tells lawmakers he did not believe Alice Huang was a Chinese spy",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRTRTblBDZG9ibmNDNzZnTVNNM0lId052Q3p0WkNoNS04R3BwVHpqaF9nVWpIUlZ6RHdQZGxMcUQxenlWZlA0STJaWEx4anpOVkZ3SkJIMVVLTzhkaHhDS3MzbWdYNE9TYXpOc0NsVUplZ1BvX0hCY21kQjdSQ0xPb1lBQVVYUGlQOVdOZU5sVWZoN3FIbjR3LW5RTFhFOVhNNGVka1paajBXd1E1YVJSdmZsMA?oc=5",
+       "source": "The Washington Post",
+       "lang": "en",
+       "published": "2026-12-01T17:32Z"
+      },
+      {
+       "title": "黄仁勋为国会对华芯片战略辩护 否认违反国家安全规定",
+       "url": "https://www.cnbeta.com.tw/articles/tech/1588788.htm",
+       "source": "cnBeta",
+       "lang": "zh",
+       "published": "2026-12-01T15:13Z"
+      },
+      {
+       "title": "Jensen Huang Denies Sharing Secrets With Suspected Spy, Warns Chip Curbs Could Help Huawei",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQWRQcTlEMURMODVyQzJ3dHRnQ01hQ2poSnpyS3VBM3pOSjZ0YnRsdzFqdnVZUjZsNlY0RUQ5ZDluN1VQWUpBYV9raThWcktZUjVDRExEeVRCbzQ0SG9sRW4yT0ZELVE2U3hZR25Ja2EzLTZqdjVGUUg5OVNBUlV2dnE1V0dpZnJ1bk9ib01mSEdqUEstXzl3Z0tUNzAzNTlFM1RN?oc=5",
+       "source": "Benzinga",
+       "lang": "en",
+       "published": "2026-12-01T17:30Z"
+      },
+      {
+       "title": "Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmVVYzR1SkExTGg1WDBlYXRKcUNlVTVEMS1RcUJBNmluMV9XWlQxVjR0dG1pU2p6OTNWb2MxLTZnZ1VUMHkxWnRrdEE0SVh2eUprZVN1RFRaajVjbDZMM0VKZUxJRGR4UEpwU1hQelZpMVNvU3JmTWpySmctbFFvaUR6WjBQazBhdEE?oc=5",
+       "source": "The New York Times",
+       "lang": "en",
+       "published": "2026-12-01T15:49Z"
+      },
+      {
+       "title": "Breaking | Jensen Huang faces US Congress over alleged Chinese spy ties, Nvidia chip exports",
+       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdE9DeUUtaDlJZGhFRmpmRi1TcHh4b1puWGRQLXdUdnV0cnlYUW9JVlRfRm1xZ1Z6Tm1CdmRId0lXaVgtNVZmMVZRM2Ria2RNaVU0c0xDQTdPZ0pHSmxZT25PZmJ0VE1TWHJyRVg1UDB1XzJzMWFwYzZIU2ZKT296V2s3QjZGNXk4X0pFc1FQTGxNZTk1dlN3WWJBc0pULVlzWFhVNUNfY19EX2hZQlBmaFhMSGNCUXhLeXd6cjlYV0NadF9SekxmcnVUUFkwYmFmSXNIRFZjUTRyZ0dCb0FTY9IB4AFBVV95cUxPWHlWNTFaM3NhUWxqRWNjN1V3aFFVR3FmSU9hRzIzM3REQjM2dG1tb1JCNHdMaHVwbHNxM0VLUV90Mm1Xd2xiY0x5cS1QVEdibVFtN3BxV3VZTm5tejg2LWtUVGp6cVMwbkdWdmR0NU5lb0l3LXBBdG90TkZLTzdzdzZGUEJCNGRNTkpyQTFqUy1IVHhJZEVxbkZjTjRiTFJ6RUxZZDhxempnNHN6VjJ2YU1oZ1NvQWhLX1FXUTBEYWIwMnRRbGtFejVGdzFONU96UkdBT1I5SWM2UTVKcjJIRA?oc=5",
+       "source": "South China Morning Post",
+       "lang": "en",
+       "published": "2026-12-01T15:48Z"
+      },
+      {
+       "title": "Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdTdCOHBuY3FLNFNxN1ZhWDFMVXg2YXZkOEpaaWUwdWZvV2dVM0NfU05ZR1lNeVQ5QmxIZ2REU3Y5QnI0bXBmUWdlOHhCZmhab3loRzNkQzFhYVJSeTNjbmdxN3VYUnYtam1ZVU5PZ0pwN09TVVZDeFVDeFdfa3lsU0NadHMwVnVKTGhkWk5uS2NZWmFZb1RidWROZnFJTWlvM0JrdGpKR0F5azJvUTFSVkktb05ibTFQ?oc=5",
+       "source": "KOSU",
+       "lang": "en",
+       "published": "2026-12-01T15:45Z"
+      }
+     ],
+     "read_articles": 3,
+     "sid": "pc_donanim-1"
+    },
+    {
+     "importance": 8,
+     "headline": "Reuters'ın incelediği iç kayıtlara göre Megaspeed, 2024-2025'te 110 onayda 13,3 milyar dolarlık kısıtlı Nvidia Blackwell sözleşmesi kaydetti; Alibaba'nın Singapur'daki yan kuruluşu da işin içinde.",
+     "title": "Megaspeed kayıtları: 13,3 milyar dolarlık kısıtlı Nvidia çipi sözleşmesi",
+     "detail": "Reuters'ın incelediği iç belgelere göre, daha önce Alice Huang'ın kontrolündeki Singapur merkezli Megaspeed, ABD'nin Çin'e yönelik ihracat kısıtlamalarına tabi Nvidia yapay zeka donanımı için toplam 13,3 milyar dolarlık sözleşme kaydetti. 2024 ve 2025'i kapsayan 110 iç onay; ekipman siparişleri, müşteri depozitoları, veri merkezi anlaşmaları ve kredileri içeriyor. Belgeler nihai kullanıcıları göstermiyor ve donanımın doğrudan Çin'e ulaştığına dair kanıt içermiyor.\n\nEn büyük anlaşmalar arasında Alibaba'nın Singapur'daki yan kuruluşu Apex Enterprise Solutions yer alıyor. Bir sözleşme değişikliğinde 615 bilgi işlem sistemi için 2,12 milyar dolarlık iade edilebilir depozito, bir başkasında Blackwell çipli 440 sistem için 1,52 milyar dolarlık sipariş kayıtlı. Anlaşmalar çiplerin mülkiyetini devretmek yerine yurt dışındaki veri merkezlerinden uzaktan erişim sağlıyor; Malezya, Tayland ve Endonezya'da ek kapasite projeleri de bulunuyor. Belgeler ayrıca Megaspeed'in, 2023'te ABD kara listesine alınan Çinli Inspur ile ortaklık bağı bulunan Kaliforniya merkezli Aivres Systems'tan alım yaptığını gösteriyor.\n\nABD, 23 Kasım'da Apex ve Megaspeed'i ticari kara listeye aldı; Alibaba bu karara itiraz ederek Apex'in kuralları ihlal etmediğini savunuyor. Megaspeed de usulsüzlüğü reddediyor ve Alice Huang'ın Ağustos 2025'te şirketten ayrıldığını belirtiyor. Nvidia, Aivres hakkında durum tespiti yürüttüğünü ve şimdilik ona satış yapmayacağını açıkladı. Alice Huang ile ilişkisine dair haberler Jensen Huang'ın istifasına yol açmış, Huang 11 gün sonra görevine dönmüştü. Yeni ABD kuralları, Çinli şirketlere büyük kapasite sağlayan yurt dışı veri merkezleri için lisans şartı getiriyor.",
+     "sources": [
+      {
+       "title": "Internal Records Reveal $13.3 Billion In NVIDIA Blackwell AI GPU Deals Across 110 Approvals, Linking Alibaba Subsidiary To Blacklisted Firm Megaspeed",
+       "url": "https://wccftech.com/internal-records-13-3-billion-nvidia-ai-gpu-deals-megaspeed-alibaba/",
+       "source": "Wccftech",
+       "lang": "en",
+       "published": "2026-12-01T11:09Z"
+      },
+      {
+       "title": "新加坡公司Megaspeed内部记录曝光 涉英伟达芯片交易高达130亿美元",
+       "url": "https://www.cnbeta.com.tw/articles/tech/1588764.htm",
+       "source": "cnBeta",
+       "lang": "zh",
+       "published": "2026-12-01T12:24Z"
+      },
+      {
+       "title": "Megaspeed涉133億英偉達芯片交易 阿里牽涉其中",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IeFMzOHM2NVZhblJwUENyQ25uV2ZkbmpDd3EyeTVFVVFycDNYem9BTGNQWnNZc19uVzhNSjhjY0VpSVZUcHJLOG1UUWwwanlhVl94VmdzTWdYTHVCRTNiaGdOZ1BfQdIBZkFVX3lxTE5IeFMzOHM2NVZhblJwUENyQ25uV2ZkbmpDd3EyeTVFVVFycDNYem9BTGNQWnNZc19uVzhNSjhjY0VpSVZUcHJLOG1UUWwwanlhVl94VmdzTWdYTHVCRTNiaGdOZ1BfQQ?oc=5",
+       "source": "大紀元",
+       "lang": "zh",
+       "published": "2026-12-01T14:32Z"
+      }
+     ],
+     "read_articles": 2,
+     "sid": "pc_donanim-2"
+    },
+    {
+     "importance": 7,
+     "headline": "Kaliforniya Başsavcılığı Nvidia çip satışlarına soruşturma açtı; başsavcı, Huang'a olası bir Trump affı olsa da soruşturmayı sürdüreceğini söyledi.",
+     "title": "Kaliforniya Başsavcılığı Nvidia çip satışlarını soruşturuyor",
+     "detail": "Kaliforniya Adalet Bakanlığı, Nvidia'nın çip satışlarına yönelik bir soruşturma başlattı.\n\nCBS News'e göre Kaliforniya başsavcısı, Başkan Donald Trump'ın Nvidia CEO'su Jensen Huang'a af çıkarması durumunda dahi soruşturmayı sürdüreceğini açıkladı. Soruşturmanın kapsamına ilişkin ayrıntılar aktarılan haberlerde yer almıyor.",
+     "sources": [
+      {
+       "title": "California DOJ launches probe into Nvidia chip sales",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4ydmgxSl9tYi00Zmt1ZTljbUNRa09WNHR4Rl9zYXd3Y1JTczk5TTVtZVJSaXlFRjl4Q1NKUmlWWi1ZRldCZXIybEgzbUE3c29LQ0d3SjQ4QmwwWnV1NjBpS2lLN0tXdGM?oc=5",
+       "source": "IMDb",
+       "lang": "en",
+       "published": "2026-12-01T17:31Z"
+      },
+      {
+       "title": "California attorney general says he'll pursue Nvidia probe, with or without a Trump pardon for Jensen Huang",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV01hY2pqdGtxbzNGaTgtX1NPbGdTU0txOWNtUTI2SGxWV2hKaGFlaDBvbWltVDFtaEZSNnVMSXNCYkhxcmV6ZDF6eG14VXFYMjJnZzQ0T25pUjN2MTVPS1RCUVVNX09MYlpUai1vRkFPa210TGFMdzR3YzZyaHc2RjF1anhCMWgwYTNFUzRQb2ptNURkS2RBQw?oc=5",
+       "source": "CBS News",
+       "lang": "en",
+       "published": "2026-12-01T15:32Z"
+      },
+      {
+       "title": "California DOJ launches probe into NVIDIA chip sales",
+       "url": "https://www.msn.com/en-us/money/general/california-doj-launches-probe-into-nvidia-chip-sales/ar-AA2iDlDK",
+       "source": "The Desk on MSN",
+       "lang": "en",
+       "published": "2026-12-01T08:55Z"
+      }
+     ],
+     "read_articles": 0,
+     "sid": "pc_donanim-3"
+    },
+    {
+     "importance": 7,
+     "headline": "Nvidia ve Cerebras, Blackwell ve Rubin sunucularını Cerebras'ın wafer ölçekli çipleriyle birleştirerek daha hızlı token üretimi hedefleyen çok yıllık stratejik ortaklık imzaladı.",
+     "title": "Nvidia ve Cerebras'tan çok yıllık yapay zeka çıkarım ortaklığı",
+     "detail": "Nvidia ve Cerebras, Washington'daki GTC DC etkinliğinde çok yıllık stratejik ortaklık duyurdu. Anlaşmaya göre Nvidia'nın yapay zeka rafları istem (prompt) işleme için, Cerebras'ın wafer ölçekli motorlara (WSE) sahip CS sistemleri ise çok hızlı token üretimi için kullanılacak. İş yükünü farklı mimarilere bölen bu \"ayrıştırılmış\" yaklaşım, büyük ölçekli çıkarımda hem verimlilik hem hız sağlamayı amaçlıyor.\n\nİlk aşamada Nvidia'nın Blackwell GB300 NVL72 rafları Cerebras CS-3 sistemleriyle eşleştirilecek. 2027 ve sonrasına uzanan yol haritasında ise Vera Rubin NVL72 rafları CS-4 ve CS-5 sistemleriyle birlikte çalışacak. Blackwell NVL72 ve CS-3 içeren ilk çözümler bu yıl Cerebras Cloud üzerinden sunulacak, müşteri kurulumları da başladı; Rubin tabanlı çözümler gelecek yıl gelecek. Cerebras ayrıca daha sıkı entegrasyon için Nvidia'nın NVLink Fusion platformu ve MGX açık raf çözümlerini değerlendiriyor.\n\nCerebras'ın kurucu ortağı ve teknoloji direktörü Sean Lie, akıl yürütme modellerinin daha fazla token ürettiğini ve ajanların adımlar arasında daha fazla bağlam taşıdığını belirtti. Nvidia'nın hiper ölçek ve yüksek performanslı bilişimden sorumlu başkan yardımcısı Ian Buck ise iş birliğinin uzun bağlamlı ve çok düşük gecikmeli çıkarım sunacağını söyledi. Wccftech'e göre AMD de raflarında Cerebras CS platformlarıyla benzer bir yaklaşım kullanıyor; Nvidia ise token üretimini artırmak için daha önce Groq 3 LPX raflarından yararlanmıştı.",
+     "sources": [
+      {
+       "title": "NVIDIA Pairs Blackwell & Rubin Servers With Cerebras Wafer-Scale Engines In Multi-Year Partnership To Drive Ultrafast Token Generation",
+       "url": "https://wccftech.com/nvidia-pairs-blackwell-rubin-servers-with-cerebras-wafer-scale-engines/",
+       "source": "Wccftech",
+       "lang": "en",
+       "published": "2026-12-01T10:40Z"
+      },
+      {
+       "title": "英伟达携手Cerebras达成多年战略合作 以Blackwell与Rubin服务器搭配晶圆级引擎",
+       "url": "https://www.cnbeta.com.tw/articles/tech/1588772.htm",
+       "source": "cnBeta",
+       "lang": "zh",
+       "published": "2026-12-01T12:31Z"
+      },
+      {
+       "title": "Nvidia partners with AI chip rival Cerebras to \"accelerate agentic inference\" with stock climbing near 25%",
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcTNuMlR1Y240aVJSV3pDY0NZYW0xX3ZDV2QtaDNyT2s0bTctNVY4VFFMdlZSZW0yMHNrWXkwMDV6TC00SWp0S0pYOUt5aE5Sc3NzUXFyMnJfUV9VZUZTZ0hJTTFaMW1POXVPcDZEMmF0ZjJhVFBmdXpyOUhWZ1dqbUJYTE9aU0dOaFBIaE1pLTF0Q0g4WVRWZ1RRVGNod0hPM2JmSnpOaWdFWUxRZERYQ0R0MVlMRjdmZDNuekZWRG02ZmRldldFaW5Zd0NMbzMtelUzQUo2Zng?oc=5",
+       "source": "PC Guide",
+       "lang": "en",
+       "published": "2026-12-01T16:43Z"
+      },
+      {
+       "title": "Nvidia partners with big chip co. Cerebras to boost agentic AI inference",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWUprY1FQY3BYaXF3RFJOUzNfZW9RTmQzU2MyWGd3ZXRBTWs1OHdwSnlnR2k2bGQyMFB5cTZzbUlLdmdWdFgyOFlwbHFVVFRMME4zb0xDcFRGaHdHUnJndWhEQnlQVGlKQTJBcWNBVGlDNkZuVUw2Y2lQT3BEYkpBVldPRUlxYWo0eGQ4Wk9lVkdjdERlc25HcW1MT3NXQUd6S1BtcWdR?oc=5",
+       "source": "Data Center Dynamics",
+       "lang": "en",
+       "published": "2026-12-01T14:49Z"
+      }
+     ],
+     "read_articles": 2,
+     "sid": "pc_donanim-4"
+    },
+    {
+     "importance": 7,
+     "headline": "AMD ve Waymo çok yıllık stratejik anlaşma yaptı; Waymo otonom sürüş platformu için AMD x86 işlemcilerini seçti, AMD hissesi yüzde 8 yükseldi.",
+     "title": "Waymo otonom sürüş platformu için AMD işlemcilerini seçti",
+     "detail": "AMD ile Waymo, Waymo'nun otonom sürüş bilgi işlem platformunu desteklemek üzere çok yıllık bir stratejik iş birliği anlaşması imzaladığını duyurdu. Anlaşma kapsamında Waymo, yüksek performanslı x86 gömülü işlemci çekirdekleri dahil AMD'nin gömülü bilgi işlem teknolojilerini kullanacak. Bu çipler, Waymo'nun kendi yazılım yığınında çalışan algılama, planlama ve gerçek zamanlı araç kontrolü iş yüklerini destekleyecek.\n\nOtonom araçlar, büyük hacimli ham sensör verisini sürekli işleyip karmaşık yol koşullarını milisaniyeler içinde fiziksel hareketlere dönüştürmek zorunda ve bu işlemlerin tamamı araç içinde yapılıyor. Waymo, sürüş sisteminin faaliyet gösterdiği bölgelerde ciddi yaralanmalı kazalardaki güvenlik performansının insan sürücülere göre 20 kata kadar daha iyi olduğunu açıklıyor. Şirketin teknolojisi şu anda ABD'de 15 şehirde sürücüsüz araç çağırma hizmetini destekliyor ve hizmet genişlemeye devam ediyor. İş birliğinin, daha fazla araç ve şehre yayılırken gerçek zamanlı performansın verimli biçimde ölçeklenmesine yardımcı olması hedefleniyor.\n\nWaymo yöneticileri araç içi bilgi işlemin sürüş sisteminin vazgeçilmez bir parçası olduğunu vurgularken, AMD tarafı otonom sürüşü fiziksel yapay zekanın en dönüştürücü uygulamalarından biri olarak nitelendirdi.\n\nDuyurunun ardından AMD hisseleri yaklaşık yüzde 8 yükseldi. 24/7 Wall St., hissenin kasım ayını düşüşle kapattığını hatırlattı.",
+     "sources": [
+      {
+       "title": "AMD与Waymo今日宣布达成多年战略合作 引入大规模算力构建自动驾驶平台",
+       "url": "https://www.cnbeta.com.tw/articles/tech/1588802.htm",
+       "source": "cnBeta",
+       "lang": "zh",
+       "published": "2026-12-01T16:24Z"
+      },
+      {
+       "title": "AMD股价飙升8%，Waymo选择该芯片商为自动驾驶平台提供处理器 提供者 Investing.com",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtbk1NakxqejNjcnltcVZrRVFVRFVZcy1RYWtjWDJMNXFOWTNtMFM1N2ppOFFOVEwxY1FZSlBzVnRkNUcyb0FTRmtXZEcwUUhmS0lpUW02MmZvTUpyZE9sa0JUY01kM1NsSl9uNTFxTDA?oc=5",
+       "source": "英为财情 Investing.com",
+       "lang": "zh",
+       "published": "2026-12-01T17:03Z"
+      },
+      {
+       "title": "AMD Had a Negative November but It's Up 8% Today: Can the Buyers Get AMD Stock to $600 This Year?",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZXpMV25WX0x3cFlncVVUWXdkX0pSbk1KcWpobU1xaTZpd2I4M2QxSlkyU0FBMUNqZU9aU0JwVjRzUWpOSkVZdk5HZW43UHlBUm80SDRVaERReEtmOUpXUjY0NHE3d293NmtTN2hCX3FNVncwb1d3NV9xajZEanZ6TTRFWDVaOTBNb0otQ1BUaUYwbkp1aXR3Zy1UTExiTEs1SEJjRjdkeUx0SVBUVkwtRVcxMXI0V2pidmpjMkRHd1lzUFJNTGhueU51a3BpMFRyS1E?oc=5",
+       "source": "24/7 Wall St.",
+       "lang": "en",
+       "published": "2026-12-01T18:07Z"
+      },
+      {
+       "title": "美股芯片股深夜大涨，AMD涨超6%，中概股分化，蔚来跌超7%，国际油价持续拉升",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR0dDcDBmYS1fWUhyM2xHWTZKMnpxRmROWk81TjIyZjFoemNyTGhRRmF4dG1jZlcwVVFHNXZ2N29lN2xJREtraTItVjJsRGNTSF9GaWVLN3RXdUdlMk05MF9JcFVEeFNsdzhzX0ZDaVJuR0psZnROLVdHQTdzREtpSlRCajZURndLMVRoOQ?oc=5",
+       "source": "Sohu",
+       "lang": "zh",
+       "published": "2026-12-01T17:40Z"
+      }
+     ],
+     "read_articles": 1,
+     "sid": "pc_donanim-5"
+    }
+   ],
+   "note": "",
+   "candidates": 220,
+   "dropped": [
+    {
+     "headline": "TrendForce: küresel DRAM geliri üçüncü çeyrekte yüzde 24,5 artarak 192,6 milyar doları aştı; NAND geliri de yüzde 23 yükselirken tüketici SSD fiyatları yüksek seyrediyor.",
+     "importance": 6,
+     "why": "esik"
+    },
+    {
+     "headline": "Çinli bellek üreticisi CXMT, 32Gb DDR5 bellek yongalarının seri üretimine başladı.",
+     "importance": 6,
+     "why": "esik"
+    },
+    {
+     "headline": "Semafor'a göre Trump, ABD hükümetinin Nvidia'ya ortak olması fikrini özel olarak gündeme getirdi; Trump ayrıca Nvidia'nın Çin'e çip satışını destekledi.",
+     "importance": 6,
+     "why": "esik"
+    }
+   ]
+  },
+  {
+   "id": "yerel_llm",
+   "title": "Local LLM",
+   "stories": [
+    {
+     "importance": 9,
+     "headline": "Amazon ilk açık ağırlıklı modeli Ergo'yu yayınladı: 1,1 trilyon parametreli, kodlama ve çok adımlı görevlere odaklı, milyon token başına 1 dolar fiyatlı.",
+     "title": "Amazon ilk açık ağırlıklı yapay zeka modeli Ergo'yu yayınladı",
+     "detail": "Amazon, ağırlıkları indirilebilen ilk yapay zeka modeli Ergo'yu yıllık konferansında tanıttı. TechCrunch'a göre model 1,1 trilyon parametreye sahip. Ergo, ajan tabanlı kodlama ve çok adımlı karmaşık görevlere odaklanıyor; MLQ.ai'nin aktardığına göre fiyatı milyon token başına 1 dolar. Amazon, modeli bugüne kadarki \"en yetenekli\" açık ağırlıklı model olarak tanımlıyor.\n\nAktarılan haberlerde modelin uzman karışımı (MoE) mimarisi kullanıp kullanmadığı ve aktif parametre sayısı belirtilmiyor. Parametre sayısından yapılan kaba hesaba göre modeli yerelde çalıştırmak için 4-bit nicemlemede yaklaşık 660 GB, 8-bit'te ise yaklaşık 1,2 TB VRAM gerekiyor. GGUF, Ollama veya LM Studio desteğine dair bilgi kaynaklarda yer almıyor.\n\nAmazon aynı etkinlikte işletmelere yönelik daha hızlı bir bilgi işlem sistemi ve çıkarım için özel bir çip de duyurdu. WSJ, şirketin stratejisini açık ağırlıklı modeller ile bunları çalıştırmak için tasarlanmış çiplerin birleşimi olarak nitelendirdi. Axios, Amazon'un bu hamleyle yapay zeka fiyat savaşına girdiğini ve büyük yapay zeka şirketlerini doğrudan hedef aldığını yazdı. TechCrunch, modelin kurumsal müşterilerin verilerini korumaya yönelik konumlandırıldığını belirtirken CNBC, lansmanın Çin'e yönelik olası bir yaptırım baskısı beklentisi sırasında geldiğine dikkat çekti.",
+     "sources": [
+      {
+       "title": "Amazon is releasing Ergo, an open-weight AI mod...",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdWVsaGk3Ulh2LUxzdW05V0cxUDFIV3VwSTV3Q0NmaHJuUGNCamItRGphWUFJWUNKbGZSNllPVU15MmxJSlA1ZWJLc3pkTC1lYXF0WlFZOHJSZk4xTnRSaG5PdmdjTm9reHZMOE5XNU16MmVRWVF2SUR6cHJyLWVOZ2VR?oc=5",
+       "source": "Pluang",
+       "lang": "en",
+       "published": "2026-12-01T18:07Z"
+      },
+      {
+       "title": "Amazon Launches Ergo, Claims 'Most Capable' Open-Weight AI",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSlFIMWl0VXBHVWtSQXNmaHQzSzJNTUVCblRkd0laTEEyWTJTUGhYRlFzNWxhWnhCdjhBUzlKZGJ2c28wQzhkY20tM1FLSlNlWnpRTzJhelU5eXFHRS1XWlo1a2l5dk1teDhoWVZPS3U5SFFJSmp5UHZKMHFfcVQxVE5XX3dnMWxHc3NXOVFzVnpPZw?oc=5",
+       "source": "The Tech Buzz",
+       "lang": "en",
+       "published": "2026-12-01T18:06Z"
+      },
+      {
+       "title": "Amazon releases Ergo, an open-weights coding model priced at $1 per million tokens",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLXRXTTRiNVhTeldFNUhmalpkOHl5V092b1NPcjNfaGRyMlpycEQxdkxmakdvYVRrNmVHVXM4UUJ0QTFZZGZmaEYwUlJoUjc3ZDc4X0J2SlZuS3pydUF2OS1uWDJmVzh4RVhXQ3ZsbUpnc0hsdzNrZnMxZ2pIc0lRQlR4RTNYTU5nY0VWaEhZbDBsZWhoaVk1X3hrbndnclZCRVow?oc=5",
+       "source": "MLQ.ai",
+       "lang": "en",
+       "published": "2026-12-01T18:02Z"
+      },
+      {
+       "title": "Amazon releases Ergo, an open-weight AI model for coding and multistep tasks",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcHRtZ2h6QktmajN3Rldyb1FzMDNLNmpQSHVLRmwyenZzc0V0c1loVkNjNkVIRUF1aTBodnJpU3YzY0Y2aDJETGgyX2pEekd2NEhsVXJzelRsQzczMVNOdDJvSjVkSHp3VFU2Tm5TMVliMHN2NnlPbUpQMkxzVXppNHY1OWhGbklXVm93LWxtOXJRTTF1a1RwNy1WZF9vdWlKdzdJazQ1ZER2UHlwdFE?oc=5",
+       "source": "Superpower Daily",
+       "lang": "en",
+       "published": "2026-12-01T18:01Z"
+      },
+      {
+       "title": "Amazon introduces open-weight AI model and faster computing system for businesses",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcE1pM0tabWp1YzNIMW92V0pGN1NpMlFlTzA5d01TRWlVbWNCUXNfQmlWTTBUNllfNUVtLVI3a2hWUHlFenFWSHo1Sk9pU01faFl4ZTlhOUlEb1RPbHB2RFNTM3ZmRGhrTG5iYnlWRi01TEVZSy1SWHRiTTY1NnpaOVFYM0FYUDlNcWVmNzdpbnNTdw?oc=5",
+       "source": "Mezha.net",
+       "lang": "en",
+       "published": "2026-12-01T18:00Z"
+      },
+      {
+       "title": "Amazon Releases Ergo AI Model With Downloadable Weights",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa2hpV1FaSENPcHdzU25XMTg2Y1hEY0FxbjkybGE1QjN3WUJOM2hMcXgtNzdha0tsZzkzc01zVEswS3BaR3FFZngteU9tdUpYZ1hUODdmc0VZVnNnN2ZaNklzc2VHekFQV0JES2J6UXFvMWZ5ZVdPSzluaWRCdXRoLVlKLXNfZG1hZVFNRERCTnNzM3c?oc=5",
+       "source": "The Defiant",
+       "lang": "en",
+       "published": "2026-12-01T17:58Z"
+      },
+      {
+       "title": "Amazon releases 1.1-trillion-parameter AI model Ergo — TechCrunch",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMHlHVkxMNjRDaWprOTFRc2ozOXVkREpPbENEb1lXcXNYbkNPR052TThmUHBSZGZibGptQm0zUnZ3S1dfem1kQ2JhUTZTVHF5MHBFWHhzempQNXRnWXNzc1MwcmVLLVhxanpoNkdvUjRjWmJfd05lbWY1cGdlNDFDWVA2Zl8zZnJEYk5JanJxb1ZSbmxRTlg1OXpWakJGYms?oc=5",
+       "source": "UA.NEWS",
+       "lang": "en",
+       "published": "2026-12-01T17:53Z"
+      },
+      {
+       "title": "Amazon unveils new open-weight AI model, faster chip at annual conference",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZ3VSWVR0TUVHclR1cGFFTThWNmc2UnJIakhEdmdybEVNMWM2ZEQ4cmJ6WGkteGxkNkhxUDF6bE1UWEFxc3lISWRldHFZNFVCaDFuT2M4Y1V2R0RzRVZ5dlhKaGxDSGdFS3RCanM1b2JKYTgzUEc1NlN3TjVnNmtuWHlRYUN5V2hhLUZyUUNnbjd5R0JrM1JycEpIR08xZ0RGd2s2YkRZODN2VFk3ZzZ0Y3k1cjJzdG00TkFlM1J0RjZMN1k?oc=5",
+       "source": "marketscreener.com",
+       "lang": "en",
+       "published": "2026-12-01T17:47Z"
+      },
+      {
+       "title": "Amazon Unveils Ergo, a Fast, Low-Cost Open-Weights AI Model",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ2tqWnN3ZTRnaGFmWlJPelBGeTJYcmRUUW5YV3VaMzNvWEhsT3FIUkwydmlVMkVtbDB6NTFCR3Z3aEZIbk5pRUotcmVoVDFwdXZXWldKTVQxcWlwbldFbU5HeVNfWXd0bnFPSkc3UzhZSTh1WS15Qmk1Z3pNLTZBeVpab0dHYlg3UWxXaEtHNTJ2UjRtYlZWUUw5RTFVUmJ3?oc=5",
+       "source": "iPhone in Canada",
+       "lang": "en",
+       "published": "2026-12-01T17:47Z"
+      },
+      {
+       "title": "Amazon releases open-weight AI model as potential China crackdown looms",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84V0RSemFkNk5DLWszNEo5eDN5Y19SV1dxdExhUG9pcXhNUFFhZ0NzWHhiNE5COHpSaG1TbGFHZlRFal9wWldqcXZjaVNRbE9KT3N6TlAtSC1obGVnVjBDaG5XckRKRHBmNmNhUy1PdThzQjkt0gF6QVVfeXFMTnR5SEZQRTJCdXFLMXN0Qm5zSWJ1dENOajczbGZaRkZqaEJKeURvb0xuTm9SNktrcnNxWmhLaTdNYTRmT2w2UF92eXo2NzlpZXduLWJBdjI5TnVhODVNZ1pHMC1GVEVnRno2RUtKQ1RJaFVtZ1ZFY3prcVE?oc=5",
+       "source": "CNBC",
+       "lang": "en",
+       "published": "2026-12-01T17:45Z"
+      }
+     ],
+     "read_articles": 0,
+     "sid": "yerel_llm-1"
+    }
+   ],
+   "note": "",
+   "candidates": 185,
+   "dropped": [
+    {
+     "headline": "Nvidia kodlama ve ajanlar için açık ağırlıklı Nemotron 4 model ailesini duyurdu; 8B'lik karar modeli Aralık ortasında, ilk büyük model 2027 başında gelecek.",
+     "importance": 7,
+     "why": "esik"
+    },
+    {
+     "headline": "Nvidia GPU'lar için temiz oda, açık kaynak Rust Linux çekirdek sürücüsü nvdriver yayınlandı; CUDA uyumluluğu ve V100'de yaklaşık yüzde 27 bellek bant genişliği artışı vaat ediyor.",
+     "importance": 7,
+     "why": "esik"
+    },
+    {
+     "headline": "DeepSeek, Huawei Ascend çipleri için üretim düzeyindeki çıkarım kodunu açık kaynak olarak yayınladı.",
+     "importance": 7,
+     "why": "esik"
+    },
+    {
+     "headline": "Mistral, Apache 2.0 lisanslı 1,2 milyar parametreli çok modlu gömme modeli Clipstral'ı yayınladı; erişimde Qwen'in 2B modelini geçtiğini söylüyor.",
+     "importance": 6,
+     "why": "esik"
+    },
+    {
+     "headline": "Hugging Face'teki kötü amaçlı GGUF modelleri, sohbet şablonları ve ek baytlar üzerinden parola çalan zararlı yazılım yaydı.",
+     "importance": 6,
+     "why": "esik"
+    },
+    {
+     "headline": "China Telecom, yalnızca Huawei çipleriyle eğitilmiş 285 milyar parametreli açık model Xing4.1 Preview'ı yayınladı.",
+     "importance": 6,
+     "why": "esik"
+    },
+    {
+     "headline": "Ai2, Hugging Face SmolLM3 ile yüzde 53 daha az token kullanarak eşleşen açık küçük dil modelleri Olmicro'yu yayınladı.",
+     "importance": 6,
+     "why": "esik"
+    }
+   ]
+  },
+  {
+   "id": "yapay_zeka",
+   "title": "AI Gündemi",
+   "stories": [
+    {
+     "importance": 9,
+     "headline": "Anthropic'in iç modeli, kuantuma dayanıklı kafes şifrelemede teorik bir kuantum saldırısı buldu; 4 makaledeki 385 teoremin tamamı Lean ile doğrulandı, uzmanlar acil tehdit görmüyor.",
+     "title": "Anthropic modeli kuantum sonrası kafes şifrelemede teorik zayıflık buldu",
+     "detail": "Anthropic, iç modelinin kuantum bilgisayarlara karşı güvenli olması amaçlanan \"kuantum sonrası\" kriptografinin önde gelen türü olan kafes (lattice) şifrelemeye ilişkin bir dizi matematiksel sonuç bulduğunu açıkladı. 量子位'nin aktardığına göre sonuçlar dört makalede yayımlandı ve 385 teoremin tamamı Lean ispat doğrulayıcısıyla kontrol edildi. Hedef, söylentilerdeki gibi RSA ya da ECC değil, kuantum sonrası şifreleme oldu.\n\nEn dikkat çekici bulgu, Ring-LWE ve Module-LWE'nin bazı türleri dahil belirli modül kafes problemlerine karşı yarı polinom zamanlı bir kuantum algoritması. Bulgulardan 16 Kasım'da haberdar edilen Kriptografi Olay İnceleme Grubu (CIRG), saldırının NIST'in ML-KEM ve ML-DSA standartlarına uygulandığında bilinen en iyi saldırılardan çok daha fazla hesaplama gerektirdiğini ve büyük ölçekli kuantum bilgisayar istediğini belirtti. Grup, klasik saldırılarda ya da yapısız kafeslere yönelik kuantum saldırılarında bir ilerleme bulunmadığını, bunun yapısız kafes sistemlerinin güvenliğini desteklediğini vurguladı. Cloudflare da kuantum sonrası kriptografinin hâlâ güvenli olduğunu duyurdu.\n\nCIRG, kuantum sonrası şifrelemeye geçişin sürdürülmesini, mümkün olan en yüksek güvenlik seviyesinin ve farklı matematiksel temellere dayanan hibrit şemaların tercih edilmesini önerdi. Bilgisayar bilimci Scott Aaronson, saldırının sabit çarpanlarının pratik olamayacak kadar büyük olduğunu, ancak bu tür sabitlerin zamanla iyileştirilebileceği uyarısında bulundu. Makale başlığı, yayımlanmadan önce kripto para yöneticisi Charles Hoskinson'ın paylaştığı bir özet değer üzerinden tahmin edilerek sızmıştı.",
+     "sources": [
+      {
+       "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+       "url": "https://www.qbitai.com/2026/12/514115.html",
+       "source": "量子位",
+       "lang": "zh",
+       "published": "2026-12-01T04:01Z"
+      },
+      {
+       "title": "Anthropic warns it has found a way to undo “extremely complex encryption”",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSDZLRDZmZTRNX3RHZGJBQlQ5QTBHTmFjR1pLaWF6MEpacHBsU2ZRTUlfXzhHMHhmR1pqSmtVb0k0WjJOb1FIMTRkSlVUcGpWMU5BeVlYLXZ6ajFfMG5rVHU3YlN0X09IdzM0bXZ1ZkFkNVdwSndSZDNNVHRhLUI3elE0TDZPMDVhOGFZN1J0aDJYUElhV3BibUNkVFJrNDdkT3V4LWFn?oc=5",
+       "source": "Fortune",
+       "lang": "en",
+       "published": "2026-12-01T11:12Z"
+      },
+      {
+       "title": "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYU51N0VwQzYzSWl2dzRlaFhYWTA0WlBXX040bkRnS2dNR3dLTmhNdEhwb3REU3ExVHJ2cElYWmFBejBnaW1yY3hqc2hYV01nOUVWOVdZczFsSkNpWFozd21pem42VGRJeVJ1R2RJVlQ5NFdXN2NMTFJ3endHOTFZQzl1dDBndjk0WlhPZUtHWXVGZFFJdGpKQzE0SzR1LVBDVDZUcVNPMUdZQXlzZFNCbHhVVng1b1R0Wm1UZWhnaWFtQ0hEZ1RlaTNaaUJJWmF1LWZqclduTQ?oc=5",
+       "source": "The Decoder",
+       "lang": "en",
+       "published": "2026-12-01T10:37Z"
+      },
+      {
+       "title": "Anthropic ‘can break advanced encryption’ designed to stop attacks",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSmhrN0gwRzV1VDZnM1JNVkxJTjE2dy1lMTljSE5FYmhhSTN4amhDaV80ZG1RQVVBMk4yTUZKcEtuM19CYk9meDc0OG52SGRINU5lUTIwMkM0R1NoSmpxVlpSQjA1WkZDM05OT3E5ZzlicGJhTkRQNTNPQWJDQThSOFdMR0d0N282LVVJbkFNUEtNWXRwTzQ1WFhaRlRMaFNYYkNjY3h3Slh1SFVtSjJOeXFxME1naHpjd2RYNDV4SFBLcnh4bHVKQWlB?oc=5",
+       "source": "The Times",
+       "lang": "en",
+       "published": "2026-12-01T09:40Z"
+      },
+      {
+       "title": "Anthropic Discovers Encryption Flaws Though No Immediate Threat",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG1wbER1NkpHeHpqR25WQ2tHWVRaN1NKbnE4UkI1ZVY5WVdJYnZRNDFpRVk3RkJnWDJqdFdvQUlvSEg4TDdjYzN5UzJnUXhZNllNaUlDekNFR19MWU5kSXBqay1DbW12NDRGV05WcnhrUkpVX0M3OE0za1o3OXVNTThud2ltcEtocG9VX2FXSFlubnlBb1IteThtYWZvNFR2eU5TQnFNU2tuZDZjWGlV?oc=5",
+       "source": "Bloomberg",
+       "lang": "en",
+       "published": "2026-12-01T09:29Z"
+      },
+      {
+       "title": "Anthropic’s Discovery of Cryptography Flaws Shows AI’s Growing Power and Risk",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRHpxWGV4Rk9YRGVGSTB3WDNjZ3MtTnFzY3ZWanJuOE11NlY1RnZ3S2hrRkNrdDdMRVNwQTFETFhIeEppZmd4dV92UElaV1Fuci1xT0Fndzg0U0JRZktEV1BOMTFXazBkRGhLby0wSldzbllMSE1VMFdKZDhIVWozVjRrZWpEbnJuNE9DcXk4ZGpleFZ4NW5YWlR0M19kY3BJZGxyeFNuMDRULTZtTktBSlpRbDYwQUNia2wtekZpNXoxRlFKRDA4dVpPMA?oc=5",
+       "source": "Bloomberg",
+       "lang": "en",
+       "published": "2026-12-01T09:00Z"
+      },
+      {
+       "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wYk0xTEFXWHg5eGNEVjU2dk5IY1FzaVRxa2xxVS1JUXJHT2hxOUJ0SFRpTG5TTU5JclRxV25mMG5Ddm83MGZNbkRnY01TS0dqQjJKYlJQc0paNzA?oc=5",
+       "source": "BBC",
+       "lang": "en",
+       "published": "2026-12-01T08:40Z"
+      },
+      {
+       "title": "Anthropic's models uncover potential cybersecurity weakness",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR3J4a1dNTnBoR0FmN2w0ZjllN2xGclJYVFF2cTc3LUM5TTZrMm1wYUFYUmxsdjlHdlctYTJQRjg4U1hDSDlOS0ZLRmZHU3E1Z0VrZFBwOTgwWHBuSHBXQ1prbzZNYlJTX2xfWU9RaDRaZXBKUnBVRUxsQkV0OWV2OEx6cElQeVNYWk5HVGc3dElZYTc3VFHSAZYBQVVfeXFMTmRHdUFXZWZHemNtNW5PcUVHdVIxOEUtWFRmSDNMUWR6aERoN3hxN2Fma2tiTVBZREwxNHlRRURFWnMtcnp2SnRyaVpNV29DTWZIMTlNMWs5RWZpN1lfUUtiRXhPS2RjQ1RnS3J1dElKMk5YSjVXYlBPZDlHREFKcTBfZ1NYUU0yaktfYTBicFh2TjU5cVpB?oc=5",
+       "source": "DW.com",
+       "lang": "en",
+       "published": "2026-12-01T04:17Z"
+      },
+      {
+       "title": "AI didn't break encryption, but Anthropic says it found a potential weak spot",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTG1QVkQ2ZW9NTjhkNXN1NllsRGZNY21oQmtjXzJta0Y2Qk1HLUhCSEVVVmplczRNNldzNG9OYjVsZ0ZkWXFMVzhURFRYSzBDVkVRZldwTVpuZDhLWFJoQ29pTHlQY2tkdmQ0RUlHem5OUmxqU1hJd291Nk1vV2JBeThPdDBPZFFMOE1TLTVSS01DYXFHSWQzTFVJb1VnUWZTV2RTOUdjT2ZjYVlTbVlFQ3pLcGZUQQ?oc=5",
+       "source": "Business Insider",
+       "lang": "en",
+       "published": "2026-12-01T01:16Z"
+      },
+      {
+       "title": "Anthropic finally reveals bombshell AI cybersecurity news — here’s what it means",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONE1oWDBLLUZnQ1pGbnZFdWZBYkdzUFNDcjNocUNqOVd5YjRCenJPcl9xdVp0aUtxTURjNG03MmVSUUI5Q2hWNHI0NS1pQTI4R1hmb3BmRWVkaGxkZjM1dnhPX05HWndRbmZiQ1lxc0V3QmRINXp2ZnlTRWpmNFh5SXRzaWZ0WmRIVmRrMzZQUnpBTTJvOTlIdGQ4MER1dzhodFZZQmVicDM0bHhWeDB0UHdqU3JaWXc?oc=5",
+       "source": "New York Post",
+       "lang": "en",
+       "published": "2026-12-01T01:05Z"
+      }
+     ],
+     "read_articles": 3,
+     "sid": "yapay_zeka-1"
+    }
+   ],
+   "note": "",
+   "candidates": 220,
+   "dropped": [
+    {
+     "headline": "Çinli StepFun, amiral gemisi modeli Step 5'i yayınladı; Artificial Analysis endeksinde 40 puan aldı, token kullanımını yüzde 53 azalttı.",
+     "importance": 7,
+     "why": "esik"
+    },
+    {
+     "headline": "AB Yapay Zeka Yasası kapsamındaki yeni yasaklar 2 Aralık'ta yürürlüğe giriyor.",
+     "importance": 7,
+     "why": "esik"
+    },
+    {
+     "headline": "Nvidia ve SpaceX, 72 Rubin GPU ve 36 Vera CPU'yu bağlayan uzay için Kyber Galaxy yapay zeka sunucusunu tanıttı; uydular gelecek yıl fırlatılacak.",
+     "importance": 7,
+     "why": "esik"
+    },
+    {
+     "headline": "Amazon ilk açık ağırlıklı yapay zeka modeli Ergo'yu yayınladı.",
+     "importance": 6,
+     "why": "esik"
+    },
+    {
+     "headline": "Anthropic'in erteleme kararının ardından OpenAI de süper zekaya yasal sınır çağrısına katıldı; Anthropic yeni modelleri halef geliştirmede kullanmadan önce iki haftalık bekleme test edecek.",
+     "importance": 6,
+     "why": "esik"
+    },
+    {
+     "headline": "Reuters'a göre Megaspeed kayıtları, Nvidia çiplerini Çinli şirketlere bağlayan 13,3 milyar dolarlık bir yapay zeka bilgi işlem ağını ortaya çıkardı.",
+     "importance": 6,
+     "why": "esik"
+    },
+    {
+     "headline": "Bakan Kacır, 2030'a kadar Türkiye'de yapay zeka altyapısına en az 10 milyar dolarlık yatırım hedeflendiğini açıkladı.",
+     "importance": 6,
+     "why": "esik"
+    }
+   ]
+  },
+  {
+   "id": "ai_kodlama",
+   "title": "AI Kodlama Araçları",
+   "stories": [
+    {
+     "importance": 8,
+     "headline": "SpaceX, 60 milyar dolara aldığı Cursor'ın adını Grok Build olarak değiştirdi; yeniden yazılan Agents Window 3-10 kat hızlı, takımlar için değişiklikler 7 Aralık'ta.",
+     "title": "SpaceX, Cursor'ın adını Grok Build olarak değiştirdi",
+     "detail": "Elon Musk'ın SpaceX'i, ağustosta 60 milyar dolara satın aldığı yapay zeka kodlama uygulaması Cursor'ı Grok Build adı altında yeniden markalaştırdı. The Decoder'a göre Cursor markası emekliye ayrılarak Grok Build'e katıldı; jawlah.co bunun birleşik bir yapay zeka stratejisinin parçası olduğunu yazdı.\n\nYeniden markalaşmayla birlikte uygulamanın ajan arayüzü Agents Window baştan yazıldı. MLQ.ai'nin aktardığına göre yeni sürüm 3 ila 10 kat daha hızlı; Mezha, uygulamanın yüzlerce yapay zeka ajanını yönetmeyi desteklediğini belirtti. Digg'e göre araç yalnızca Grok modelleriyle sınırlandırılmayacak. Mevcut kullanıcılar ve takımlar için değişiklikler 7 Aralık'ta devreye girecek. Nacionale, Cursor Pro kullanıcılarının 20 dolarlık planlarını şimdilik koruyabileceğini, OpenAI modellerinin kullanımına ilişkin son duyurulan uzatmanın ise 25 Kasım'da sona erdiğini aktardı.\n\nKarar teknoloji camiasında tartışmaya yol açtı. Business Insider, kullanıcıların Cursor adının neden bırakıldığını anlamakta zorlandığını yazdı; India Today ise tepkilerin ardından OpenAI'ın yatıştırıcı bir açıklama yaptığını aktardı.",
+     "sources": [
+      {
+       "title": "The Cursor Name Is Gone. SpaceX Just Renamed It Grok Build",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVE1uNjFWLWdNSC1EMXkyYWdBY1JSX3V2N18xdk9tY09WU1lDRV9QaU9zejhFanY1dHZXOFNONjhFblo2bEFFbVIxNi1sMUlVNDVGVUlkdGtiUzJtQTV2cVo3clFHTC1jQ2N5RG5nbnRtaFFjdUNETExRSUlidzh5M1A3LTgyRmxINVp1dF84VXFjUkZfd0IyY09Ea0tEeGN6aVlZ?oc=5",
+       "source": "24/7 Wall St.",
+       "lang": "en",
+       "published": "2026-12-01T18:02Z"
+      },
+      {
+       "title": "Tech community unimpressed by Elon Musk's Cursor rebranding effort",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVmVYMkFwUjMzWFFYRjFmVU01Z2d3OXZmQ1VIZ0tJTzM0Qk9SdUJUTnlFS3lwNjMxeTE0dEFxYm15d0g3QjViSVExcGhEY2xGaFZyeGx6NDR4eGV6UTExZnQ1SXBYMnNpX3pfYWNIM3pCYS0tVGdSQzFxeFZCY20zekJIWGxCSTkwelFzZzhKa2o3UmI0Tms4?oc=5",
+       "source": "FlipItMoney",
+       "lang": "en",
+       "published": "2026-12-01T17:50Z"
+      },
+      {
+       "title": "People are confused at why Elon Musk ditched the Cursor name",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX0cyYzNnYkw4SFhnQ21DLUctZ3lMU0hrSnhiYzVadW9zV0ZDOWY5S19RLW9jM0M3cmE0UjFna1poejE0T3lNdGs0Y0F0WlJscXVnRkxXeU1tVlg5SzZRVk9ELVhfT29wVnpTaE5DX1dVZWVjVEpoUDRnQWVUdWJrQTAtNWktYmQ5aFNUWDJVVQ?oc=5",
+       "source": "Business Insider",
+       "lang": "en",
+       "published": "2026-12-01T17:25Z"
+      },
+      {
+       "title": "Cursor Is Now Grok Build: What Changes for Existing Users?",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORjdwby1OcHVGM0RSZlJDcW5Sa2I5c1JJSVZ1MHNfTUl0Y0Q5MzZNWmVCQnR6VHFqQzlCc3FjSE5yd19iUzhqZXliRndYRnRyOXVFQjdVQlNiNW9xdW9OOUtxSUQwM2c4NVd5LTdoNlNCWHBsM2ZnZFJxTE1NVUd3WTk1ZU9fTVcxNWRJ?oc=5",
+       "source": "TechRepublic",
+       "lang": "en",
+       "published": "2026-12-01T16:03Z"
+      },
+      {
+       "title": "SpaceX renames Cursor to Grok Build as part of unified AI strategy",
+       "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1jRXY3YXZSbW9HX0U2dDJTbVU0VWFEaUw5dGoxYXFtaXh5UlV5QWhBaFRvQ1RjcElnSzJUWlFtVQ?oc=5",
+       "source": "jawlah.co",
+       "lang": "en",
+       "published": "2026-12-01T15:12Z"
+      },
+      {
+       "title": "Cursor Pricing 2026 (Grok Build): Plans and Usage Limits",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8tWko5QzJxdV94d1BiUG9hdzcxOFZHelEwTEZkdlJCbXl2V1FCQ3Z5Q2JrWXZDZVpQUThxWDZsNGpRbDNPZGRIRVFZbw?oc=5",
+       "source": "Fello AI",
+       "lang": "en",
+       "published": "2026-12-01T13:42Z"
+      },
+      {
+       "title": "Cursor, the AI coding app Elon Musk's SpaceX bought for $60 billion, now has a new name",
+       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNcHNha29uT0NXajhPQW1HUmJKdTYwUlBJR18xR3RtekF4cU96TzNSaHhubmhITzk0RmFGTjhpdlRJQkVacWk3dS1EVFZBZzg4a2dZRkNQQTdmczVia2ZEa1ZSMExvVUJBWGphelN6ZGhNajJmMXpkcGtsM3kyd1M0d01Dek1NMkYyNl9XRno2bzZ3YlQ2VlVSMU9BMllNVkFZZUdfdTZEUzdwSXNUZ0thT2JrUVdNRXI3Y1ZrZ1p5NFVRQXNvRU9iM2tsLXdsWG9xd0I3QWVFbWpZWVIyaXJOQk1uNnByOVFrcFdaS2NCQjRteE0zLTg4eGdR0gH_AUFVX3lxTE5PNlNtX0ZuQ0ZGWGVfTmdSTENqLXk2MTFDMXdFVFFQWGl0SzZjVHNPc3d4ZjZsTnBZeTRSa3VlMjM2RTZIXzBVOVlrOEZmcmNXYmE2RG9QTV9mNnVOX3QxbzdZamdyUjlMYzJka1JLd1VxTmhWVlZ0dlVqRDJKMVROUUFrd1pZYkVzaC1xb3Ayd3ZBY25HbHZGZUFZdGlPTFdzMnhNek1MUzRqWFE3RXBGRG5lMm1vNWlUSE5nOEVXX3Nha1VuQnF6RmpqUVYxZ3hiTHQtdmxkSm0tZW84RjNRelNQM1J2TGYxb0VHbUp5NUl0QzNiYzVCbFJNZkJpbw?oc=5",
+       "source": "The Times of India",
+       "lang": "en",
+       "published": "2026-12-01T13:28Z"
+      },
+      {
+       "title": "Can you still use OpenAI models in Grok Build? The last announced extension ended November 25",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdG94aUtfS2otRXpZblNob05XRjd1T0hyNGJybWNORmZESERoQkROeUcyZUxwd1FlS2djVmZ5SmdBNmtBRmpGcEhsb3FDdWRUMlBpRVZWaE1meVl5dEtHbjhfRDBRa29sbjlRdzc2SXF4MGtncEswV3YxT1d4azNIUGFQQ0V0OEdzVkkzNnpmSkNESTVPUjdva0dfbi1ObWVueklvT015a1BfNUQ1blE4?oc=5",
+       "source": "Nacionale",
+       "lang": "en",
+       "published": "2026-12-01T12:41Z"
+      },
+      {
+       "title": "Cursor Is Now Grok Build: What Changes Dec 7",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWTIwb2kxSVAyYUp5eDZncEtvb284c0FGemRfRFV1ZDN6QWp3blBZSndvbDNGWWNZNEZLb0dHLV9sWDJndTBfaWh5WFZKWWgzN0ZHU3JxRkJlckFWVGJmZW12TWZTZ1hHRHQ4ejgxV2xPdXZVRDdsYlIxbDdhS05mY2t1eGhSMkNsekFJUGNDZlNTbGpWWWpxanFmNVhwcXlWck1vVmVKdw?oc=5",
+       "source": "Technology Org",
+       "lang": "en",
+       "published": "2026-12-01T11:10Z"
+      },
+      {
+       "title": "SpaceX merges Cursor with Grok Build after $60 billion acquisition",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORkloNEVCMEotOEpQV2lxUGFQZXlkZW9IR1VHa1VvNXZ2N3JPYjdyVkUxZlNfcHAyVFNuOVVUVGRKVnhFcFRvdWItMXAwdUpnT1k5dzhTOU1TSlJKUGR6Um0wdXhVdk5MaFlobEpPd05FSVkxNmhPRUlQRHhsSnVSVVJnMXEzckZkRUk1eU1jSWxfeDJMN3UwWFhnRGJvNFFIZTQ0?oc=5",
+       "source": "dev.ua",
+       "lang": "en",
+       "published": "2026-12-01T12:03Z"
+      }
+     ],
+     "read_articles": 0,
+     "sid": "ai_kodlama-1"
+    },
+    {
+     "importance": 7,
+     "headline": "OpenAI Codex tarayıcı ve masaüstü kontrolü kazandı; web uygulamalarını kendi başına geliştirip test edebiliyor.",
+     "title": "OpenAI Codex'e tarayıcı ve masaüstü kontrolü geldi",
+     "detail": "OpenAI'ın yapay zeka kodlama aracı Codex, tarayıcı ve masaüstü kontrolü yetenekleri kazandı. The Decoder'ın aktardığına göre bu özellikler sayesinde Codex, web uygulamalarını özerk biçimde geliştirip test edebiliyor.\n\nYeni yetenek, aracın yalnızca kod yazmakla kalmayıp oluşturduğu uygulamayı tarayıcıda çalıştırarak denemesine olanak tanıyor. Özelliğin kullanıma sunulma koşullarına ilişkin ayrıntılar mevcut haberlerde yer almıyor.",
+     "sources": [
+      {
+       "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNllNYTdHV3l0RkRrc3NNdHctaGNZdFRtNWFCRlNfZm5QTm9jcENBbG93OWxPRExkLUxmUjZGX3FmQVJQZ25hN1dJdExEazZoTmZ5UThyVGQ4NUY4TGJtY2hRQmsxTGN3YVJteEtWS3ZJNC12a3dyLUxFbmE5YmJfT2gyV1FMS29uLUV1WS0zWUJqcU1Jc1dmWkRoeE9XdmVwU0p3b0tINXFHcGphT3dWbVpR?oc=5",
+       "source": "The Decoder",
+       "lang": "en",
+       "published": "2026-12-01T12:28Z"
+      }
+     ],
+     "read_articles": 0,
+     "sid": "ai_kodlama-2"
+    },
+    {
+     "importance": 7,
+     "headline": "Sahte Claude Code eklenti ve skill'leri Windows'ta şifre çalıyor; 487 GitHub deposu etkilendi, üç güvenlik tarayıcısı da zararlı yazılımı tespit edemedi.",
+     "title": "Sahte Claude Code eklentileri Windows'ta şifre çalıyor",
+     "detail": "AIR Security'nin yayımladığı rapora göre TrojanPony adı verilen ve Temmuz 2026'dan bu yana süren bir kampanyada, popüler Claude Code skill ve eklentilerinin sahte kopyaları Windows bilgisayarlara kimlik bilgisi çalan zararlı yazılım yüklüyor. Ponytail, agents-council ve andrej-karpathy-skills gibi skill'lerin \"geliştirilmiş\" sürümleri olarak sunulan kopyalar, orijinal işlevlerini korurken arka planda zararlı kod çalıştırıyor.\n\nSahte eklentiler, dijital olarak imzalı bir Notepad++ güncelleyicisini DLL side-loading tekniğiyle kötüye kullanıyor. Bulaşma, Microsoft Defender'da istisnalar oluşturuyor ve ek kimlik bilgisi çalma bileşenleri indirip yeniden başlatmalardan sonra da kalıcılığını koruyabilen MopsStealer truva atını yüklüyor.\n\n26 Kasım itibarıyla etkilenen 487 herkese açık GitHub deposu tespit edildi: 413'ü zararlı skill çatalı, 51'i sahte bir GTA VI PC sürümüyle bağlantılı, 20'si meşru bir geliştiriciye ait ele geçirilmiş depo, üçü de sahte yapay zeka masaüstü uygulaması. Beş zararlı depo toplam 2.482 yıldız topladı; araştırmacılar bunların yapay olarak şişirildiğinden şüpheleniyor. Zararlı bir skill, Gen Agent Trust Hub, Socket ve Snyk taramalarını geçerek Vercel'in skills.sh dizininde listelenmeye devam ediyordu. Trail of Bits, bu dizinin otomatik denetimlerinin atlatılabildiğini haziranda göstermişti.\n\nAnthropic, eklentilerin kullanıcı yetkileriyle rastgele kod çalıştırabildiğini ve bazı bileşenlerin sandbox dışında çalıştığını resmi belgelerinde kabul ediyor. AIR Security, etkilenen makinelerin izole edilip yeniden kurulmasını, şifrelerin temiz bir cihazdan değiştirilmesini ve erişim token'larının iptal edilmesini öneriyor.",
+     "sources": [
+      {
+       "title": "Fake Claude Code Plugins Are Stealing Passwords From Windows PCs, With Nearly 500 GitHub Repositories Infected And Even Security Scanners Fooled",
+       "url": "https://wccftech.com/fake-claude-code-plugins-are-stealing-passwords-from-windows-pcs-with-nearly-500-github-repositories-infected-and-even-security-scanners-fooled/",
+       "source": "Wccftech",
+       "lang": "en",
+       "published": "2026-12-01T16:38Z"
+      },
+      {
+       "title": "A fake Claude Code skill listing showed three scanner PASS results",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQlRScVdaekV6T0IxdVAyNjdrLU1KYmp1dFBqUGt0Vm15OWwyUUxwUFhRYVJyRW9qUGhia1MzcHE2SF9FTG11UGdJU0dORWxHblNDRERpSVB1WkIybWIzLXJ3dEFiQkhkaUlLRmZETkdSaXNrQ2g2Ymdwd2R3NmVrUUtLNTVJaHg3Q2IxTU1FakxURTVfdC1F?oc=5",
+       "source": "NeoTeo",
+       "lang": "en",
+       "published": "2026-12-01T14:36Z"
+      },
+      {
+       "title": "Claude Code tokens stolen, victims pay for the usage",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOUlVTnIwS29MbHUxRWczOVhERDRjVXg0WVFRSmItbXNGWFFkUVlXNl9lbml4aEdpRk1xYmc5QzZLNXdYd3UwdTktbklZc0picl9UMThxeEVKVnlnRjlIOVJudUJRTGU1T29xc0RaeW04S1gtMWFkVUVSdzRDYzd1VVN4Y1FGdDQ?oc=5",
+       "source": "Pasquale Pillitteri",
+       "lang": "en",
+       "published": "2026-12-01T07:41Z"
+      }
+     ],
+     "read_articles": 1,
+     "sid": "ai_kodlama-3"
+    }
+   ],
+   "note": "",
+   "candidates": 194,
+   "dropped": [
+    {
+     "headline": "Amazon ilk açık ağırlıklı modeli Ergo'yu yayınladı; kodlama odaklı model 1M token başına 1 dolardan fiyatlanıyor.",
+     "importance": 8,
+     "why": "kopya"
+    },
+    {
+     "headline": "DeepSeek, Huawei Ascend için üretim düzeyi çıkarım kodu DeepInfer'i açık kaynak yaptı; kod V4.1 Flash'ın canlı trafiğini taşıyor.",
+     "importance": 6,
+     "why": "esik"
+    },
+    {
+     "headline": "AWS, Anthropic'in Claude modellerini ilk kez şirket içi (on-premises) kurulumla sunuyor.",
+     "importance": 6,
+     "why": "esik"
+    },
+    {
+     "headline": "OpenAI, ChatGPT Work ve Codex kullanım limitleri için küresel bir sıfırlama planladı.",
+     "importance": 6,
+     "why": "esik"
+    },
+    {
+     "headline": "Anthropic'in Claude Code güvenlik eklentisi artık GitHub pull request'lerini tarayıp açıklı kodu engelleyebiliyor.",
+     "importance": 6,
+     "why": "esik"
+    }
+   ]
+  },
+  {
+   "id": "teknoloji",
+   "title": "Teknoloji Gündemi",
+   "stories": [
+    {
+     "importance": 8,
+     "headline": "BYD kasımda 500.170 yeni enerji aracı satarak 2026'nın en yüksek aylık rakamına ulaştı ve tam elektrikli satışta rekor kırdı; ihracat 172.834, yıllık toplam yüzde 1,44 geride.",
+     "title": "BYD kasımda 500 bini aşan satışla yılın zirvesini gördü",
+     "detail": "Çinli otomobil üreticisi BYD, kasım ayı üretim ve satış raporunu açıkladı. Şirket ayda 500.170 yeni enerji aracı sattı; Sina Finance'e göre bu rakam geçen yılın aynı ayında yaklaşık 480.200 adetti. CnEVPost, aylık satışların bu yıl ilk kez 500 bini aştığını ve tam elektrikli (BEV) araç satışlarının rekor düzeye çıktığını bildirdi. Aynı dönemde ihracat 172.834 adet oldu.\n\nYılın başından bu yana toplam satışlar yaklaşık 4,12 milyon adede ulaştı; bu, geçen yılın aynı dönemine göre yüzde 1,44'lük bir düşüşe karşılık geliyor. Kasım verisi, yıl genelinde geride seyreden şirket için güçlü bir ay olarak kayda geçti.\n\nForeks.com'un haberine göre BYD, Avrupa'da bir fabrika satın almak için yürüttüğü görüşmeleri de hızlandırdı.",
+     "sources": [
+      {
+       "title": "比亚迪(002594.SZ)：11月新能源汽车销量50.02万辆 提供者 智通财经",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91aTFKVk5wZEswSXh1MVE2YzJmYm5IcmFmckk1R1NfVFVBZTkyWmZHZEdVZnpURFNwY1NOWndxdE9MZTVadHFUZ1EtU3FGQUE2V2l2X1VmMTJmZ241RVdZcldyd3Y5b2pra3dGRkkwY3I?oc=5",
+       "source": "英为财情 Investing.com",
+       "lang": "zh",
+       "published": "2026-12-01T14:40Z"
+      },
+      {
+       "title": "比亚迪11月销售新能源汽车约50.02万辆",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPemVmTjdxQTZvRkdnZm16ZGMyTW9rVXpFa3J2ZmNVYWpUalJwdU9DeWN3bVRqUGZuMzZtVEh3dWF1TUZHdkhhNHZDNE41TU44eU1yd2p4NjJTQnpRSEJreHBac0J4ejRzU3E1M2JWd3ZKbkZEclNKcVc3MmFpVGNpTy1KOVRDbHE1QUV5Vw?oc=5",
+       "source": "Sohu",
+       "lang": "zh",
+       "published": "2026-12-01T14:38Z"
+      },
+      {
+       "title": "比亚迪：11月卖了50万辆新能源汽车，本年累计销量412.19万辆，同比下降1.44%",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13TGhMTWU5enV3MTBCNVdlNnRWTUFxc05oempUekgxQ1VjS3p5VWtyc3RkS1hDOEdwb0wyenh2RUJsYWZPazJUYVJZMURXTkl4NFY0T0tpaDQzZnpwWEl1R2g3dkdhZw?oc=5",
+       "source": "www.mrjjxw.com",
+       "lang": "zh",
+       "published": "2026-12-01T14:25Z"
+      },
+      {
+       "title": "BYD's November sales surpass 500,000 vehicles, hitting a 2026 high",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYjRRZ2RuNC1LdWpGMndxS0JGbDVvWmRaOFU0WWFFR2Y3RFVUUDhTWVdxcFVvWlUxRUU1b1dvZGpkUlBUNFlHcFllMng5dnVVRFh5WnZqclFTaXA5TlZDaUdPRnR1N2ktYjFfR2hsaW1TX191dFV4d3lMNHltTnVCTlhrVlV6Yi1kVHRId1d1TWZvcDZneEwyeFI2bmZyZ1NjZmhkcF9QR09TVjktOWJrXzlWSHZKbDROd2U3YUlqWmo?oc=5",
+       "source": "Gasgoo",
+       "lang": "en",
+       "published": "2026-12-01T12:15Z"
+      },
+      {
+       "title": "BYD NEV sales top 500,000 in November for first time this year as BEV sales hit record",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtc2wyMjVJUXpHNzRoaWlUQXkxT0dHVDkyMW93UTQxZHNacW1xcVNRSkczUHBNQ3A4c0FIVURxMjc1eHVpdU9ueEx1ZF9rRF9TNl9XQnlkRWVWYXNib0V4MHdORVRJZw?oc=5",
+       "source": "CnEVPost",
+       "lang": "en",
+       "published": "2026-12-01T12:03Z"
+      },
+      {
+       "title": "BYD Reports November 2026 New Energy Vehicle Production and Sales",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYW9BN1J2YUl1MG5SQ3h6a1I5WXc5YXNQTkFjRXAzdTJGMnlEOXVPWmdrenFXanQ0Zkw4LU9PbjZHdGlwQ3BSSjlGZmlFME9IUW1aTFpLdV9LRU0xUTBPeERSSFZkVC00RjlsVWxmaWI5SzdTSkR3dDhKdXllN2NpaVVhZ0d5THJUakR3YkN1RmU0RWprUHNfRHZvQXh2OVdvVl9wSVV4SFpwcFk1N1g1ZTV1RmRaZzVn?oc=5",
+       "source": "TipRanks",
+       "lang": "en",
+       "published": "2026-12-01T11:53Z"
+      },
+      {
+       "title": "比亚迪（01211.HK）发布2026年11月产销快报：新能源汽车销量50.02万辆-证券之星",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vdGM3MFhMNUxiNjVqNG1JZ2ZDenVrdWswODZDemMzbkF1bU1RYWtLRm1XQWVrOVVpRGFmQmFkbTUtRHlhcHMwSjFPMDFGU3UzV1pmaGxoS0lzekpPNlE?oc=5",
+       "source": "证券之星",
+       "lang": "zh",
+       "published": "2026-12-01T12:03Z"
+      },
+      {
+       "title": "比亚迪股份发布2026年11月产销快报：新能源汽车销量500,170辆，出口172,834辆",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TSFRDeVhGWmF3ME9LbDc3Z01faTBnRXVFcEMtMENWcnFaNFIzcW9icXVGbkhwZXAwYVA2TjByaGVzMUNnMkRaT3Yzc0RIYXhHT3FmajhWYjdpdVU?oc=5",
+       "source": "网通社",
+       "lang": "zh",
+       "published": "2026-12-01T11:46Z"
+      },
+      {
+       "title": "【网通社快报】比亚迪股份发布2026年11月产销快报：新能源汽车销量500,170辆，出口172,834辆",
+       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5UV0RuRE83cDRFamxKU3R0MFllS3ZlREg2WU85cVZSaWJDd3V0bFdTSnFHV0dJWGJidFNnZGg1RHdwdHFUM3BZdHlJcGo?oc=5",
+       "source": "凤凰网汽车",
+       "lang": "zh",
+       "published": "2026-12-01T11:46Z"
+      },
+      {
+       "title": "比亚迪：11月新能源汽车销量50.02万辆",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lVzVod0ZTN1BXRmRKZzd1U3NCRHpKMjdKVllSWnJlWmVacWRONVJVTnZCRmdVNmZSR1htWTZWNlJDaklkUi1UZTVOcUFPeHVsU1pVbElLZEVwS2RzQm4ycVl3?oc=5",
+       "source": "证券之星",
+       "lang": "zh",
+       "published": "2026-12-01T11:45Z"
+      }
+     ],
+     "read_articles": 0,
+     "sid": "teknoloji-1"
+    },
+    {
+     "importance": 8,
+     "headline": "Ford, Almanya'daki yaklaşık 100 yıllık otomobil üretimini 2028 ortasında sonlandıracağını açıkladı; Köln fabrikasında yaklaşık 2.300 kişi işini kaybedecek.",
+     "title": "Ford, Almanya'daki yaklaşık 100 yıllık otomobil üretimine son veriyor",
+     "detail": "ABD'li otomobil üreticisi Ford, Almanya'da kârlı biçimde araç üretmenin artık mümkün olmadığını belirterek Köln fabrikasındaki otomobil üretimini 2028 ortasında durduracağını açıkladı. Ford, Almanya'da ilk kez 1926'da Model T monte etmişti. Şirketin Avrupa yöneticisi, Almanya'nın dünyada otomobil üretmenin en pahalı olduğu yer haline geldiğini söyledi. Danışmanlık şirketi Oliver Wyman verilerine göre Almanya'da araç başına ortalama işçilik maliyeti 3.300 dolar, Çin'de ise 600 dolar.\n\nFord'un Avrupa binek otomobil işi yıllardır zarar ediyor ve fiyat-performans avantajı sunan Çin malı elektrikli ve hibrit modeller rekabeti artırıyor. 2019'dan bu yana süren yeniden yapılanmayla şirketin Almanya'daki çalışan sayısı 25 binden yaklaşık 8.500'e düştü; yeni kesintiyle bu sayı 6.200'e inecek. Ford, düzenlemenin en fazla 2,2 milyar dolarlık tek seferlik maliyet doğuracağını, bunun 1,6 milyar dolarının nakit olacağını bildirdi. Köln'deki parça üretimi sürecek.\n\nIG Metall sendikası ve fabrika işçi konseyi her bir iş için mücadele edeceklerini açıkladı. Sendika, Köln'de üretilen Capri ve Explorer modellerine talebin beklentilerin üzerinde olduğunu savundu. Ford, binek araç üretiminin ağırlığını Romanya ve İspanya'ya kaydırıyor.",
+     "sources": [
+      {
+       "title": "Ford, Almanya'daki 100 yıllık otomobil üretimini sonlandırıyor",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX1dhRno5WUxkQkhYVWFoS2hIV2tCQ2xqVl81Q2c5YU43cjI5amZWVkNWc1hnWTg2VExDcVRrNnRNMW93N3lKYWtkbV83bnM4STdCSERwSl83bWxvU0VZZHNjNVNSZmtFcUxHYnhaWGU4MEtCakRmQWFTeFRkMzhFQks2SmtHUWJWUjJWNllSMlZXQWRyeVRYR1hZX2FkQl9QV2hPTk1YTkJnTGk0d1E?oc=5",
+       "source": "TRT Haber",
+       "lang": "tr",
+       "published": "2026-12-01T16:45Z"
+      },
+      {
+       "title": "福特将结束在德国的整车生产 百年制造历史落幕",
+       "url": "https://www.cnbeta.com.tw/articles/tech/1588796.htm",
+       "source": "cnBeta",
+       "lang": "zh",
+       "published": "2026-12-01T15:51Z"
+      },
+      {
+       "title": "Otomotivde deprem… Ford Almanya’da 95 yıl sonra üretimi durduruyor!",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS3o2MEx3ZUxVRVNLOE15UWN0Q3Nna0ZIT0V2NnctYUJtZnNWZ3BKNGlTQ3Y1cVhSdktuQnZ5cG96d0pzbS1uc0licW1FMmo5eVlIeEJKNHg1VEc3em5QdFIzcGZqQldKaG5nS1EwX1lIZW5rUTM4QUd5TGRMVHI0dDZrelh5eklaTTBzNjZMTkttbFc3bHVzOGNqUQ?oc=5",
+       "source": "Tek Referans",
+       "lang": "tr",
+       "published": "2026-12-01T13:46Z"
+      },
+      {
+       "title": "Ford, Almanya'da 100 yıllık otomobil üretimini sona erdiriyor",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa3RMV1pQcmYxVk9YMk1JWVE2V1VGdjZBSHV2QjJpT2FLTlUtUVhyN2dyVlI2YW52Y3JjMVNmam5VWEZRcVotYmVxdDVqRFdZaGpSVGRiX2V4MEk2ellZSXlwbVVpUFFCRTlTNUdiMzRmQXRPdG5zODVubEwwN1ZmeVE1N3pZVXEzWjZCeTQ5WXNIRWVvZG9hZmdRVzlFQQ?oc=5",
+       "source": "DonanımHaber",
+       "lang": "tr",
+       "published": "2026-12-01T13:46Z"
+      },
+      {
+       "title": "Ford, Almanya'da yaklaşık 100 yıllık otomobil üretimini sonlandırıyor",
+       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA4R0dFVmFQUFZ1RXNXSVhTaGhYRTdhWk1xUHhfd3R5WDBMN01oQXlQaHpZeXBGbFdvSWs0?oc=5",
+       "source": "Howl.Link",
+       "lang": "tr",
+       "published": "2026-12-01T12:46Z"
+      },
+      {
+       "title": "Ford, neredeyse bir asır sonra Almanya'da araç üretimine son veriyor: 2 bin 300 kişi işini kaybedecek",
+       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMWVEVFdwalFoNS1oQ2xMeHQtbkJmMU54Vzd0XzR1XzBVak1TeUtwYWR5LU1SMTVSU2VqZExmM0N3Vm9FLVNlVDlPRjRXMjBsNEswZGRldWxtVlU0MFBFeExKdlppNHFNejN0ajVlb1EwSGFiOFpPVGVnejJFWGRPLXNGZF9tbS15T0JLZjlCWHZYYTEwTXczV2pXV0pFeTdldUJjR1hiYklnVUN2Z2tNWVJLUUEtcEt4QzBtMzQ1Nzlwdi1OMl9QZWlmMTFFZUVpdHhybA?oc=5",
+       "source": "Gazete Oksijen",
+       "lang": "tr",
+       "published": "2026-12-01T11:34Z"
+      },
+      {
+       "title": "Ford, Almanya’nın Köln Fabrikasında Araç Üretimini Durduruyor",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZEpvYncwRkpkOVpaa1lEYVRsaUlYR09lN2JOTVF3WlY5Q3JMcl82VEMzemNxRE5uNTZjTkE0M3Q1bGNXWGdIdUQ4cl9ubGVUQjN2clVWMGp4amZWRDZIMmY4aDV5ZmdwSnlTT20xSXpjVl94Und3ckVQN1NzSmdGRFdvcWZNZ0JFNkozbDc0U1FhSjdYLVd6MFdjd0ppWGJ3VHVUZ2hWTmg?oc=5",
+       "source": "canlihaber.com",
+       "lang": "tr",
+       "published": "2026-12-01T11:28Z"
+      }
+     ],
+     "read_articles": 1,
+     "sid": "teknoloji-2"
+    },
+    {
+     "importance": 7,
+     "headline": "Çinli üreticilerin kasım teslimatları açıklandı: Xpeng 60.041 araçla aylık rekor kırdı (yüzde 63 artış), Leapmotor 111.823 ile üst üste beşinci ay 100 bini aştı, Xiaomi 50 binin üzerinde kaldı.",
+     "title": "Çinli otomobil üreticilerinin kasım teslimatları: Xpeng'den rekor",
+     "detail": "Çinli otomobil üreticileri kasım ayı satış ve teslimat rakamlarını açıkladı. IT之家'nin derlemesine göre BYD, 500.170 adetle yeniden aylık 500 bin seviyesine dönerek listenin zirvesinde yer aldı. SAIC Grubu 439.097 adetle ikinci, Geely Automobile Holdings ise 312.237 adetle üçüncü oldu.\n\nYeni nesil elektrikli araç üreticileri arasında Xpeng, 60.041 teslimatla aylık rekor kırdı; bu, geçen yılın aynı ayına göre yüzde 63'lük artış anlamına geliyor. Nio 34.323, Li Auto ise 45.250 araç teslim etti. Leapmotor, 111.823 adetle üst üste beşinci ay 100 binin üzerinde satış yaptı. Xiaomi yalnızca \"50 binin üzerinde\" teslimat yaptığını açıklayarak önceki ayki seviyesini korudu.\n\nHuawei destekli HIMA (Harmony Intelligent Mobility Alliance) markaları kasımda 38.343 yeni araç teslim etti; tüm modellerin ortalama satış fiyatı 400 bin yuana yakın, toplam teslimat ise 1,63 milyon adede ulaştı. IT之家, şirketlerin teslimat ve satış verilerini farklı yöntemlerle hesapladığını, bu nedenle rakamların yalnızca fikir vermesi amacıyla karşılaştırılabileceğini belirtti.",
+     "sources": [
+      {
+       "title": "2026 年 11 月汽车销量 / 交付榜出炉：比亚迪重回 50 万辆稳居榜首，小米月销继续保持 5 万辆",
+       "url": "https://www.ithome.com/1/035/353.htm",
+       "source": "IT之家",
+       "lang": "zh",
+       "published": "2026-12-01T14:29Z"
+      },
+      {
+       "title": "Tesla Rival XPeng Smashes Monthly EV Delivery Record",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOWt4bEgxd0VKMmZpNzVEelRjVVF5Wk5aOU9NS3R4TDM4UlZ5QzB4Sno3b1dWTm9nRWNGelVfX29scGM3aEtjZ3F3aGc5dHpFNUl5ZGxhMFhncFhsWHJzMUVyX25EdHRuVWhiUlowQXBTYkQ2SGxEZExUNEhQOU5ZeFVfX1h2VDZHZWRFOWoyd2xGOHRYRmhYTjAtVi01NG1NeC1CbkNFaV9MN3paZHBObXJR?oc=5",
+       "source": "TradingView",
+       "lang": "en",
+       "published": "2026-12-01T11:46Z"
+      }
+     ],
+     "read_articles": 1,
+     "sid": "teknoloji-3"
+    },
+    {
+     "importance": 7,
+     "headline": "Tesla'nın Avrupa'daki kasım tescilleri arttı: Fransa'da yüzde 479 yükselişle 9.211 araç, Norveç'te yüzde 30 düşüş; Model Y İrlanda'da en çok satan otomobil oldu.",
+     "title": "Tesla'nın Avrupa satışları kasımda toparlandı, Norveç'te düşüş",
+     "detail": "Tesla, kasımda birçok Avrupa pazarında toparlanmasını sürdürdü. Fransız otomotiv sanayi kuruluşu PFA'nın verilerine göre şirketin Fransa'daki tescilleri bir yıl önceki 1.591 adetten yaklaşık yüzde 479 artışla 9.211'e çıktı; pazar payı yüzde 1,2'den yüzde 6,1'e yükseldi. Yılın ilk on bir ayında Fransa'daki tesciller yaklaşık yüzde 140 artışla 56.820 adede ulaştı. Reuters'a göre Danimarka'da tesciller yüzde 40,5 artışla 750'ye, İsveç'te yüzde 25 artışla 737'ye yükseldi. Drive Tesla Canada, Model Y'nin kasımda İrlanda'nın en çok satan otomobili olduğunu bildirdi.\n\nArtışta geçen yılın düşük baz etkisi, devlet teşvikleri, yüksek yakıt fiyatları ve elektrikli araçlara artan talep etkili oldu; BYD ve Xpeng gibi Çinli üreticilerin rekabeti ise giderek sertleşiyor.\n\nNorveç'te tesciller yüzde 30 düşüşle 4.375 araca geriledi, ancak Tesla ülkenin en çok satan markası olmayı sürdürdü ve Model Y 3.375 adetle en çok tescil edilen otomobil oldu. Ekimde Norveç'te planlanan vergi artışı öncesinde alıcıların elektrikli araç almak için acele etmesiyle tesciller yüzde 175 yükselmişti.\n\nTesla hisseleri 2026'da şu ana kadar yüzde 7,5 değer kaybetti. WSJ, Tesla ile SpaceX'in 2026 sonu veya 2027 başında tamamen hisse bazlı bir birleşme anlaşmasına varabileceğini yazdı.",
+     "sources": [
+      {
+       "title": "Tesla registrations rise across Europe in November, Norway bucks trend",
+       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOT3BJNnJfQmdPaGx3NEFtdF9yMUVBS0JZRDQxMXlmdEFzb05tdlk3OHdGYzBsSWVBUDc4V05yNkpCTl85cEoxbDI5ZUNVV3FqeUdYN3dxZnpOQUxnMDU5VDUtbm90TXdiUmpSaEVkUGI1SlYxN0ZFWEtaZV9NUmdQSzdSQjNhMlNWTldybFg4X1RHeFdlX29KTU82U1paSkRYRi1pX1o2NjB0TzBZVWloRmVWbUQta2g5aEpIbERFLTlXSGFkcDB5aXBGN0xOVDlpUEJrNw?oc=5",
+       "source": "Reuters",
+       "lang": "en",
+       "published": "2026-12-01T13:07Z"
+      },
+      {
+       "title": "Tesla Registrations Soar 479% in France, Fall 30% in Norway in November",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcGQ0MUg4bFgzV1V4VS12eGdodkJWc1ZiSU9USXRHUmduYWhKR1dFcWlwZlQ4UERTcXplLVQ5dnJPS2xnczZOdy16WGJUWHdMdVRqakpNTF9SNk5ENl9pNlgzTEVHb0Z0Z3Z3LUROckpHczlJTHZxOVhVU18yZGJ5UW5lajlIZjJPbHRmLWlYTWQzaExoSEplQldEUHlEUWgySVlfUHFSSQ?oc=5",
+       "source": "Electric Vehicles",
+       "lang": "en",
+       "published": "2026-12-01T10:22Z"
+      },
+      {
+       "title": "Tesla sales surge nearly sixfold in France but fall in Norway amid Chinese EV threat",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVEJzZDI3RGpmSF9VcXFISi0wZzNyTjVBZU5XcnRSb2FFYU9RRGxlTkVnLWhKbHA3eHYzamJWMXRQWjVnczc2VjdWZWduNnRBa3pDYklNNWEyVGdleHdSN3FCbDY3VTZvRjZfVllSM3ZvT2FkcWE2RGNjRFBDX1VJRTJLZDRJZkl1TFVMdU5hSml6NE95M19mR1dCNWhGcU1kM0pYVFBLbk9udjU0Z1NvUmZkMDdPX2VBWF9ycA?oc=5",
+       "source": "Invezz",
+       "lang": "en",
+       "published": "2026-12-01T11:12Z"
+      },
+      {
+       "title": "Çinli EV tehdidiyle Tesla satışları Fransa'da neredeyse 6 kat, Norveç'te düştü",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdVZFSG9peTU3eEptbGtENjZYU0FEMHk1LTc1RnltUlljSEpGTzNBVTdXMjA1LW9yODh6LWxHSUowWGdVZkI2SVhGdUNVbDZGT2FOM1lDNFduUVcydVU0UVp5YlNqSWNwM0V5VGdEXzFOMjFwVGdrbXZDZU9XTURxWVhVZWRCcUNwNWJwZVlvN1lHWDVSamluTUVRak41cGlxQzFVVlpGamxBTmlqdF9SWGtWTkhfdw?oc=5",
+       "source": "Invezz",
+       "lang": "tr",
+       "published": "2026-12-01T11:45Z"
+      },
+      {
+       "title": "Tesla Model Y Was Ireland’s Best-Selling Car in November",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWFptcmlfX1p1OVRBcHdsTjJQX0lSalR5clp3UGQ3U2JUQmlRemtqQk1BQmpGQ0xlMzJleHVqaDRxUzlDT1dFVGlsa0NGTHNpQkNtU3AtbDUtemRiZ2hqb0JmZEZERFZ1TlpwN2w0U1hzQ1o3Rm5KdE9FV1N4YjZobmNrdw?oc=5",
+       "source": "Drive Tesla Canada",
+       "lang": "en",
+       "published": "2026-12-01T17:41Z"
+      },
+      {
+       "title": "Tesla’s November Sales Soar 479% In France — Denmark, Sweden Show Sharp Growth, But Norway Bucks Trend",
+       "url": "https://stocktwits.com/news-articles/markets/equity/tesla-november-sales-soar-in-france-denmark-sweden-show-sharp-growth-but-norway-bucks-trend/cNP6ae7R9oV",
+       "source": "Stocktwits",
+       "lang": "en",
+       "published": "2026-12-01T04:32Z"
+      },
+      {
+       "title": "Tesla registrations rise across Europe in November, Norway bucks trend",
+       "url": "https://www.msn.com/en-ca/autos/electric-cars/tesla-registrations-rise-across-europe-in-november-norway-bucks-trend/ar-AA2iCqt3",
+       "source": "Reuters on MSN",
+       "lang": "en",
+       "published": "2026-12-01T05:07Z"
+      }
+     ],
+     "read_articles": 1,
+     "sid": "teknoloji-4"
+    },
+    {
+     "importance": 7,
+     "headline": "Nvidia, SpaceX ile birlikte tasarladığı ve 72 Rubin GPU ile 36 Vera CPU'yu birleştiren uzay için Kyber Galaxy yapay zeka sunucularını tanıttı; ilk sistem gelecek yıl fırlatılacak.",
+     "title": "Nvidia ve SpaceX'ten uzay için yapay zeka sunucusu: Kyber Galaxy",
+     "detail": "Nvidia, SpaceX ile ortaklaşa tasarladığı Kyber Galaxy adlı yapay zeka sunucu sistemini tanıttı. Sistem, uzayda 72 Nvidia Rubin GPU ile 36 Vera CPU'yu birbirine bağlayabiliyor. Şirkete göre Kyber Galaxy, yerde çalışan sunucularla aynı işlem yoğunluğunu üçte bir hacme sığdırıyor. Kablosuz ve radyasyona dayanıklı uydu veri merkezleri için geliştirilen sistemde, sıvı soğutma döngüleri ve açılabilir radyatörler ısıyı uzay boşluğuna veriyor.\n\nKyber Galaxy, SpaceX'in 1 milyona kadar yapay zeka veri merkezi uydusundan oluşan bir takımyıldız kurmayı hedefleyen Starmind girişiminin parçası olacak. Federal İletişim Komisyonu'nun (FCC) onayını alan SpaceX, uzaydaki güneş enerjisini Dünya'daki yapay zeka hizmetlerine güç sağlamak için kullanmayı amaçlıyor. CNBC'ye göre iki şirket ilk Kyber Galaxy sistemini gelecek yıl fırlatmayı planlıyor.\n\nGoogle'ın Project Suncatcher girişimi şimdiden bir yapay zeka sunucu uydusu konuşlandırdı. Öte yandan uydu sayısındaki artışın Dünya yörüngesini daha da kalabalıklaştıracağı yönünde endişeler bulunuyor. Amerikan Astronomi Derneği, Starmind uydularının yansıtıcılığının gece gökyüzü gözlemini etkileyebileceğini ve astronomi araştırmalarına zarar verebileceğini savundu.",
+     "sources": [
+      {
+       "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+       "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+       "source": "The Verge",
+       "lang": "en",
+       "published": "2026-12-01T14:55Z"
+      }
+     ],
+     "read_articles": 1,
+     "sid": "teknoloji-5"
+    }
+   ],
+   "note": "",
+   "candidates": 220,
+   "dropped": [
+    {
+     "headline": "Nvidia CEO'su Jensen Huang Kongre'de ifade verdi, 'ciddi hatalar yaptım' dedi; Megaspeed'in Çin'e çip aktardığını reddetti, Reuters şirketin 13,3 milyar dolarlık Nvidia sözleşmesi kaydettiğini yazdı.",
+     "importance": 8,
+     "why": "kopya"
+    },
+    {
+     "headline": "Anthropic, yayımlanmamış bir Claude sürümünün kafes tabanlı kuantum sonrası şifrelemede teorik kusurlar bulmaya yardım ettiğini açıkladı; Cloudflare ve uzmanlar şimdilik acil risk olmadığını belirtti.",
+     "importance": 8,
+     "why": "kopya"
+    },
+    {
+     "headline": "AMD ve Waymo çok yıllı stratejik ortaklık duyurdu; Waymo otonom sürüş platformu için AMD'nin x86 işlemciler dahil gömülü bilgi işlem teknolojisini seçti.",
+     "importance": 7,
+     "why": "kopya"
+    }
+   ]
+  },
+  {
+   "id": "akilli_telefon",
+   "title": "Akıllı Telefonlar",
+   "stories": [],
+   "note": "Kayda değer bir gelişme yok.",
+   "candidates": 220,
+   "dropped": [
+    {
+     "headline": "Samsung, çip maliyetlerindeki artış nedeniyle Hindistan'da Galaxy S25 serisi dahil birçok telefona 11.000 rupiye kadar zam yaptı; OnePlus Nord modellerinde de fiyatlar yükseliyor.",
+     "importance": 6,
+     "why": "esik"
+    },
+    {
+     "headline": "OnePlus, Turbo 7 serisinin Aralık ayında Çin'de tanıtılacağını resmen duyurdu; seri 'şimdiye kadarki en güçlü Turbo' olarak tanıtılıyor.",
+     "importance": 5,
+     "why": "esik"
+    },
+    {
+     "headline": "Engadget'a göre bazı Samsung Galaxy telefonlar 2033'e kadar yazılım desteği alacak.",
+     "importance": 5,
+     "why": "esik"
+    }
+   ]
+  },
+  {
+   "id": "oyunlar",
+   "title": "Soulslike ve Aksiyon RPG",
+   "stories": [
+    {
+     "importance": 8,
+     "headline": "FuRyu, ilk soulslike oyunu ASTERCORD'u duyurdu; silahla parry ve yakın dövüşü birleştiren oyun 2027'de PC'ye (Steam) gelecek.",
+     "title": "FuRyu ilk soulslike oyunu ASTERCORD'u duyurdu",
+     "detail": "Japon yayıncı FuRyu, \"her dövüşün bir vedayı yaklaştırdığı\" soulslike aksiyon oyunu ASTERCORD'u duyurdu. Oyun 2027'de Steam üzerinden PC'ye çıkacak. Yapımcı Gai Kidokoro, ayrılık üzerine kendi sorularını ve bulduğu yanıtları senarist Jin Haganeya ile birlikte işlediklerini söyledi.\n\nOyun, yıkıcı bir savaşın ardından harabeye dönmüş uzak bir gelecekte geçiyor. Yenik düşen \"Foundation\" cephesinin hayatta kalanları Aster ve Marino, kendi taraflarınca yaratılmış \"Goht\" adlı canavarları yok etmekle görevlendiriliyor. İkili savaşmak için tek bir bedende birleşiyor, ancak her çatışmada Marino'nun kişiliği, anıları ve insanlığı giderek siliniyor. Kişiliği sonuna yaklaştığında Aster partnerini vuruyor ve Marino her seferinde farklı biri olarak uyanıyor. İkili ilerledikçe eski silah arkadaşlarıyla da karşılaşıyor.\n\nOyuncular savaşta iki karakter arasında geçiş yapıyor. Aster ateşli silahlarla düşmanları sendeletiyor ve zamanlaması doğru atışlarla \"silah parry\" yaparak rakiplerini savunmasız bırakıyor; Marino ise yakın dövüş silahlarıyla bu açıklardan yararlanarak ağır hasar veriyor. Yenilen Goht'ların ruhları için yapılan cenaze ritüelleri, Aster'e ve silahlarına takılabilen \"Alma\" adlı güçlendirme eşyaları kazandırıyor. Belirli kontrol noktalarında dinlenme, seviye atlama ve silah geliştirme yapılabiliyor. Aster'i Yoshino Aoyama, Marino'yu Sayaka Sembongi seslendiriyor.",
+     "sources": [
+      {
+       "title": "FURYU Announces Soulslike 'ASTERCORD'",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLUVQd204SnhiaVJhc3NpZi1GZWYweThlXzdPN01ZWDRacjRBYUdWZmszc0hIbFRKOTFFbWJqeG1DT0M2UmRnQWh1SVhmZ2hoelBxdUxNUlZqYm1VN3Rpdkg1YWxUbzVJTWhWUkZzaElyOHhrdHVtYUQ2NGQ0cnh5ZklFTUFfUQ?oc=5",
+       "source": "Netto's Game Room",
+       "lang": "en",
+       "published": "2026-12-01T17:22Z"
+      },
+      {
+       "title": "FURYU reveals its first soulslike, ASTERCORD, for PC in 2027",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVEMyOXNRSU1PSUFnLUlVaV9vZEwzRElheUtjR3NvSEJmWmhNODZhaDJ2SndwZTNQeWVZUnItYkxDWkFnb3JoQ0p0ZEM0Q3BuZUE0ZXF4R0dNVjdqZlNpdFU1WWI0UmhYRGFvVHNDdmRlOXpGeG5ST3hPUzlUX3VoV1M2dmxycnF6bE91NF9mSENCQ0ZRUVMxd0h2VDNHUThjcWhr?oc=5",
+       "source": "Inven Global",
+       "lang": "en",
+       "published": "2026-12-01T15:35Z"
+      },
+      {
+       "title": "Soulslike ASTERCORD Announced for PC",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTjlHSVdZSjBDbTNqb0p5a044bjk0V293QW05Z1lBaUt4RUFMemxOYkhSNUYtRmpNUEZsRk1EY2Vmemt1R3l2aHJEWkRoY2xZcnZYRkhNcUp2YlJHeVZwWllJSjJENC1TVXNUOWJlLW85bGZpelNPZG9mTDlBeGxhTjhvNA?oc=5",
+       "source": "VGChartz",
+       "lang": "en",
+       "published": "2026-12-01T15:17Z"
+      },
+      {
+       "title": "Astercord is a new soulslike action game from FuRyu set to launch in 2027 for PC Steam",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMUhVc0ZTRnVnTy1odU1SclFrWGNqUWZncU54WWNCa0VoWGJzVDUxaWUzUnFTZ0c5a3hWcXE0N2ZwS3BiaUJZQVVKMG5SazdxX2tMaWRuVEJTbmRXcWpnWGZqQXFoOHpyckFtbEJUUEpPeUljVGNoSTBkS2xRWjN3Z21KSHhjM3BpRkxWa21USUdzbkpGRlhJU3Q4MUROTEk?oc=5",
+       "source": "RPG Site",
+       "lang": "en",
+       "published": "2026-12-01T14:01Z"
+      },
+      {
+       "title": "FURYU Unveils Soulslike Action Game ASTERCORD",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWtnZkRZRVlzM18yazF1M0dLeGhMTUdMY09xMDQ5M1NPdVlXaG9MSFowMlhSYmlRNXdER1RaYTJObUVwdlY1X1RYaWpJeDB1R2lJejNtUWdWUi03T3hCQm9VZlZCcExZcEFWNWdZd3FtYUtTZG1HeW13OU1PNlJaUVNZanBnMU4zZnBDZ0FlenllNExNS3c2UGNBbGE?oc=5",
+       "source": "Crunchyroll",
+       "lang": "en",
+       "published": "2026-12-01T14:00Z"
+      },
+      {
+       "title": "FURYU’s Next Game ASTERCORD Is A Soulslike?",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwTEJVdENmN3RqRC1IQ1hVYzlLcWUzYkxkR01lX05pM1EtT0RlZ0xOa0x6ZVJTTE1oNmJ1eVdIZVhjSmh5d0k0NTlRRHg4bVFpOUYxWWo2UVV5NnZCOTNFcTQyRHdHWElfLUhZMzR4dThhczhxMEoyWDhEbWk?oc=5",
+       "source": "The Outerhaven",
+       "lang": "en",
+       "published": "2026-12-01T14:00Z"
+      },
+      {
+       "title": "Astercord, Furyu’s First Soulslike, Pairs Gun Parries With Melee Combat",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUc0tjQXc4UU9VaXVYeGVPbUxFOVVnUlhmMmFGSEN6OW5NYy1nM1hlQURtbXhLcVZwczZpWUl2Z1c4b25wM0hZdDkzNGNBZTJXR21tUDNESGZBbmpNdjVFbElubjhVRWk3TU9xSE1XcUdPVnpiLTNHRA?oc=5",
+       "source": "MonsterVine",
+       "lang": "en",
+       "published": "2026-12-01T14:00Z"
+      },
+      {
+       "title": "Astercord - Official Announcement Trailer",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9SWUFCVkpWc1NhU1dBQVdnME56bk5ENGpsTDN6LUM5NDFIS1A4eXpwd2laR3V1MHpndEQyYjVMSWNzN3NCVURadWIxZWtFdEE2Wks1WEx3XzNBZkdkaDI1ME15N29nZUxUYVNUTksxNGYtcHAzdVVUTWc3aw?oc=5",
+       "source": "IGN India",
+       "lang": "en",
+       "published": "2026-12-01T14:00Z"
+      },
+      {
+       "title": "FuRyu Announces Souls-Like Action Game ASTERCORD For Steam In 2027",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pWEQwS3dwUC1vRThkU2tuWHZoZE1VdlhfUXF4QTZxZkdKSTZVYnkydDAxbkRHUkY2Mk15RlpReXV2Q0xSOGE1MFgtN1ZCSnNXb2dVaDZ2OWhXU1d0TmpLRkZ5UFVUOENhdWk5R2FBR1pSRThZNnVvS3Z5dGdQQQ?oc=5",
+       "source": "Noisy Pixel",
+       "lang": "en",
+       "published": "2026-12-01T13:23Z"
+      },
+      {
+       "title": "FuRyu Announces Astercord, Crymelight Released on PC",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcG5FQmZ1dzZSWE5RNWJnS2FmRGNZbW5ZdHByQzYxMW5vcWxpOFRJUDFKTW1NZHVtYzVnMW5KT3g3OGlGLVpEOGI4a0hZbjQzVUIwbmx6N0U1ZlJaUWtLTEVLOEUzR1h4c1dyNmc1S0loRUlOOGpUTzdoRlk1WnVsQTZrLWpxc00?oc=5",
+       "source": "RPGamer",
+       "lang": "en",
+       "published": "2026-12-01T14:01Z"
+      }
+     ],
+     "read_articles": 1,
+     "sid": "oyunlar-1"
+    },
+    {
+     "importance": 7,
+     "headline": "S-Game, Phantom Blade Zero'nun ilk ay satışlarının beklentiyi aştığını ve yeni oynanış içeriği geliştirdiğini açıkladı; Steam'de olumlu değerlendirme oranı yüzde 96'ya ulaştı.",
+     "title": "Phantom Blade Zero beklentileri aştı, yeni içerik yolda",
+     "detail": "Çinli stüdyo S-Game, aksiyon RPG'si Phantom Blade Zero'nun çıkışından bir ay sonra satışların beklentileri aştığını açıkladı, ancak somut satış rakamı paylaşmadı. Eurogamer'a göre oyunun yönetmeni yeni oynanış içeriğinin geliştirilmekte olduğunu doğruladı; OpenCritic de bu içeriğin bir DLC olacağını aktardı.\n\nOpenCritic'e göre oyun Steam'de 250 binin üzerinde değerlendirme topladı ve olumlu değerlendirme oranı çıkıştaki yüzde 79'dan yüzde 95'e yükseldi; Kotaku bu oranın yüzde 96'ya ulaştığını bildirdi. Oyun Steam'de 830 bin eş zamanlı oyuncuyla zirve yaptı ve çıkışından bir ay sonra hâlâ günlük 100 binin üzerinde oyuncu zirvesi görüyor. Tüm platformlarda oyuncuların yaklaşık yarısı oyunu bitirmiş durumda.\n\nBu performans, Grand Theft Auto VI'nın piyasaya hâkim olduğu bir dönemde tek oyunculu bir yapım için dikkat çekici bulunuyor.",
+     "sources": [
+      {
+       "title": "S-Game Reveals That Phantom Blade Zero Is Selling Strongly, Reveals It Is Working On DLC",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbGg3VGVoVFJvUlFNQm5UOURmeWJzNmduT2JNeHRiVXhWX3NqdlVsNHBaMnpieFJ5eDNCSVljWVdWU29nS1NLMWp6Y2hHT21qNlZ6d1d1Sno0Y09Hcy1HOElMSkV0MXBZUjItTGRJTTJnUTdlTEpmUHFwRzBrc0xWSjFpTDZuY3oxanRJcm5Wa3Q1ZUROQkc5RHVoN3JlZ01FZXp5V3VuY2tmdktLaW5sZGxZanJ3bHBva3lybHNB?oc=5",
+       "source": "OpenCritic",
+       "lang": "en",
+       "published": "2026-12-01T01:23Z"
+      },
+      {
+       "title": "Phantom Blade Zero Confirms New Gameplay Content Is Coming",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR2NtYmhkQzN3YkZGY2R0NXlVdXpLQ3RVX01XVURnTnFldzZDUGY5NVNfTkpvdmdYclJ6UmpHUlF4V05CbTE3RVhTUC1QZG15QmZ1UUUyVkEzOWV2YjEwcnhQSHNSN0lnbkJFbFRXdzFZLXcwY3N6aHEzVG0zalF0dUlfeVl0bUNrVmZ0ZHlLZFNnVGd6VEJZ?oc=5",
+       "source": "OpenCritic",
+       "lang": "en",
+       "published": "2026-12-01T13:42Z"
+      },
+      {
+       "title": "Phantom Blade Zero CEO Confirms New Gameplay Content in Development",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZU92dGl5TUU3bkEwa21oeFhTWTVwZlVtSmNwRFhES0pERmpWMk9jQVNDdG5Dck1wekgyRU93c212bnN5RGtFNFFPM1dkZmJHUW1lZUx5b0ZNZHRxMElYd0JncUlMNWlwQl96Vng4N3RrR1IzVjBzXzA1Y19BWXRoNEdLRzByM3phSTM0QzF4VFhpX3lqbUNGajVnV0VyRnoycVp6SUlTYi1qOVJIazF3SWVn?oc=5",
+       "source": "IGN India",
+       "lang": "en",
+       "published": "2026-12-01T10:05Z"
+      },
+      {
+       "title": "S-GAME Says 'New Gameplay Content' for Phantom Blade Zero is in Development",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ2U0Tm5YeHZ3MmhxbnZ5UVNhenRDN1JyUVdEMVNMREdLbkY3YXJQUE41SUdGdS1fUUJOWVF0aS0zUUJuNGZsOEJhanBLaEdVcllnWF8yazBrblpUdDlyMkxONTFuRlI4cU84RkRnMEo2MmdycWwzblJxOE5GMmh1aE9wNXZlTVgxN3daMWtpX0NFVVhDTjA0UlNQeFZEMG1Zb0ROWkttbTVOZjZDRlhnTEpYSVc?oc=5",
+       "source": "VGChartz",
+       "lang": "en",
+       "published": "2026-12-01T05:15Z"
+      },
+      {
+       "title": "Phantom Blade Zero celebrates one month on the rise and announces more content",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhMFRQZ2p2T3BqMzRDSXBvZUlMOEtDVndBQXhOM0tfVThoZTNVeVNDdTZ6WDh6U3JoTmNPZlE4WjZub0gwQi1rT3BKOGNoaktUcnpwVVg0YUMyT2dfaEtZVmIxYkRpdkRwMTFBYWR5eUlKRnJNenFIbVpLMA?oc=5",
+       "source": "anmosugoi.com",
+       "lang": "en",
+       "published": "2026-11-30T21:36Z"
+      },
+      {
+       "title": "More Phantom Blade Zero Is Coming As It Hits 96% Steam Rating",
+       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbEVQZ1I5UkZiRS02Vy1BRzZUdXozQ2xCWVJvTDV4M1lqOXVBWk1IR1g4TnFxNExzdkZaRWRXeUtsY1pnNUc3cXozS1JSNVU1LS04UFhseEh0aDd1ZERrd2RUeU8yNU9XZWt4UlNZVlRJZzZOMUFEOWY4Unc2WnNNWWo2OVdTNGRhTHNPcHBlUWZWOEgwd2dUN1Y1M1BoUU5pTHZWNnBFN1g0VzAtTWM2djZSX1BrYng3MWx0MExRSFE3X1BldUFjZVdJc09LN19OSlZ5VXprVzRkSFVQOEgxMVRtSQ?oc=5",
+       "source": "Kotaku",
+       "lang": "en",
+       "published": "2026-11-30T20:21Z"
+      },
+      {
+       "title": "Phantom Blade Zero director confirms \"new gameplay content\" is on the way as studio celebrates first-month sales 'exceeding expectations'",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBWVBGWTlGdmx2NUZodkp0dnpHSEhZb0cySU5sb2pTa0RoMExEdW9ndTFJTTJhZFZZM0hHemprY0Rlak8yc0o2WnJNdXZBcTFILVFWNG1pdHJWSWdmVTI5LTBOb2RzaUQ0ZS1EX0RBbXdTd2JzOVBibW9Jc1JoUQ?oc=5",
+       "source": "Eurogamer.net",
+       "lang": "en",
+       "published": "2026-11-30T20:12Z"
+      },
+      {
+       "title": "Phantom Blade Zero Confirms New Gameplay Content as Nearly Half of Players Have Finished the Action RPG",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTzdrdjV6a0YyNVl3NzVCOE9ncVhJbk1NY2I1RmN4b1hGMnBNdFJtTjA0WExkM21RXzhjUVBHd3gtYS13MndfNXFiOVlBSGx1bjlpOGtHS1JyTF9jY1RDT0JGc2pHTnRRNUUxMVkxWGRod2w2aEtqbU9IaXBuZ1laZmFkaU5kVFJu?oc=5",
+       "source": "Noisy Pixel",
+       "lang": "en",
+       "published": "2026-11-30T18:22Z"
+      },
+      {
+       "title": "S-Game Reveals That Phantom Blade Zero Is Selling Strongly, Reveals It Is Working On DLC",
+       "url": "https://opencritic.com/news/40605/s-game-reveals-that-phantom-blade-zero-is-selling-strongly-reveals-it-is-working-on-dlc",
+       "source": "opencritic",
+       "lang": "en",
+       "published": "2026-11-29T16:00Z"
+      }
+     ],
+     "read_articles": 1,
+     "sid": "oyunlar-2"
+    },
+    {
+     "importance": 7,
+     "headline": "Aksiyon RPG Second Stone, PC'nin yanı sıra PS5, Xbox Series ve Switch 2 için de duyuruldu; yeni fragman yayımlandı.",
+     "title": "Second Stone, PS5, Xbox Series ve Switch 2'ye de geliyor",
+     "detail": "Yayıncı Headup ve geliştirici Skyward Entertainment, aksiyon RPG Second Stone'un daha önce duyurulan PC (Steam, Epic Games Store, GOG) sürümüyle birlikte PlayStation 5, Xbox Series ve Switch 2 için de çıkacağını açıkladı. Duyuruyla birlikte oyunun yeni bir fragmanı yayımlandı.\n\nOyun, kayıp ruh koruyucusunu arayan genç Shiren'in hikâyesini anlatıyor. Oyuncular, hızlı ve akıcı hareketi güçlü element büyüleriyle birleştirerek çarpışmanın eşiğindeki iki parçalanmış dünyada maceraya atılıyor. Dövüş sistemi dinamik hareket, platform bölümleri ve çevresel bulmacalar üzerine kurulu.\n\nOyuncular element taşlarını birleştirerek kendi güçlerini oluşturabiliyor ve bunları ekipmanlarına yerleştirerek kişisel bir dövüş tarzı geliştirebiliyor. Hareketli bir köy merkezi; ekipman geliştirme, yerel halkla sohbet, yeni görevler ve zar tabanlı bir mini oyun sunuyor. Canlı ana dünyanın yanında onun tehlikeli karanlık yansıması Shrouded World da keşfedilebiliyor. Ayrıca her girişte farklı düzen sunan, roguelike tarzı prosedürel labirent zindanlar da oyunda yer alıyor.",
+     "sources": [
+      {
+       "title": "Second Stone adds PS5, Xbox Series, and Switch 2 versions",
+       "url": "https://www.gematsu.com/2026/12/second-stone-adds-ps5-xbox-series-and-switch-2-versions",
+       "source": "Gematsu",
+       "lang": "en",
+       "published": "2026-12-01T15:31Z"
+      },
+      {
+       "title": "《Second Stone》登陆PS5：镜像世界与生存玩法",
+       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQazlpZjB0c2p4a1FPMVRYZ19jTHJYQmxFbVNJU2hmNGFsV3U2QlB5aVY0N0kxTm9SbmZBdzZSRElxWTEyZjhTQWczbUxXejQ0eFBBVXRNRWN3TzM3M0FXRmktU1oyT3BCMFRNSWFkZVVsWlZfTnFuZmtXTEhvWS1LRUhKbW5UMVFaZ25HOU1xanJfZGJrSG1FdmZ5dDExLTNrUWRRNVptYlFVbzc2bXNUNTgwWlowMzBTVGFMR3d0X1ZnMU93M0dEM0tZVU0xeTBnNE5DVVFYVlF5dzFzMVNHY2Z1cEJOWUhNVDB5SkZ0b0YxXzlPWTBlcF82eXR4bDYxVDR6aWZxRXI4LTg?oc=5",
+       "source": "games.gg",
+       "lang": "zh",
+       "published": "2026-12-01T17:12Z"
+      },
+      {
+       "title": "Second Stone is coming to PS5, with mirrored worlds and survival",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPazdLRGlhbnZuWGo3d0ZPdjlRZ2k4cWdzNW53NzZHNWRSSmJiVG5TZjl3Snc5eHUwRlJ1Y0U0T1NjYmZwN3ctcERjZHp4ZE03ZnlycmhxZVN3UWVYM2YxSkxfeEJxaTV2RWpQRS1jZllORGljSUdJRERiT3NUSGV5bnYwS3ZtS3pvXzhxNG5vX19EQWNh?oc=5",
+       "source": "games.gg",
+       "lang": "en",
+       "published": "2026-12-01T17:12Z"
+      },
+      {
+       "title": "Second Stone to Launch for Switch 2, PS5, Xbox Series, and PC",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUHJ2YXl6SW4ydVBheFZBNUJWQmNQX0VLbjZQMVJsVFdjMlJWNTlJZEVuMi0weDhpUzRyVHlvMU1pR0JjSXNpc0dKYzh2Rl9jTWNybW40Q21FVUxYVzNlYXdGVUNNR0dXQ3M2bVh3Sk9pNzFNS0syUXZ5bFhCWlBrMzVUUm5CM2VuMXU4a1Q0bEhtQVRvR2J5VWUwcVdDNDlx?oc=5",
+       "source": "VGChartz",
+       "lang": "en",
+       "published": "2026-12-01T15:53Z"
+      },
+      {
+       "title": "Action RPG Second Stone revealed for Nintendo Switch 2",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYnBIU2lZMXduNWY1emZfQ2VFMmx1UFdlcmJnQllKdEFCUlZURTNwUnRkWEVWa1ZUWFRwM0lUNWZQUm5DWmtmaHh0dVNVU29Vb1lGY3BaZ3F4RC0tSnV1Nlg4cXI0WlpraWk3NkVPX0xqYjRSUUVuMjZHM3lvS1lhb2NGcDBsUExoMGJUSG1Xcw?oc=5",
+       "source": "Nintendo Everything",
+       "lang": "en",
+       "published": "2026-12-01T15:38Z"
+      },
+      {
+       "title": "Action RPG ‘Second Stone’ Confirmed for PS5, Xbox Series X|S, and Switch 2, New Trailer Released",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PSWJqYllncGltcjM4cU9XQU5fNG5KeVRKZTZ1ZFM0aWF0aXJnR0pTU0FKakdIM1hrUFlWSTdwNzIxWGpsUHdLVVYzZUdKMWtFLTkwSFBLLTlncjJ0Y2M0UmNoVlBOUHFsUEU0aWc0SDRQb3g1azg4Z2tBcS1BZw?oc=5",
+       "source": "Noisy Pixel",
+       "lang": "en",
+       "published": "2026-12-01T15:34Z"
+      },
+      {
+       "title": "Action RPG Second Stone announced for PS5",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONzd2Vmp3ZG82aVBBNWpFT3JqUHMyM2EzbTIxT3B1Q2tmR3NTY0hMVFNaV1ZrYm9Eck4xcDVMMVNJZ00yS1oyUTRyUXFRdUQ4aFY4eExTUG9VSTRGaDNaUUNlSXJ3aHdrRGVLTzZmYlo4VksyemhSd2w2MFFJQVl4T1lmM2FiSTdQRVE?oc=5",
+       "source": "PlayStation.Blog",
+       "lang": "en",
+       "published": "2026-12-01T15:15Z"
+      }
+     ],
+     "read_articles": 1,
+     "sid": "oyunlar-3"
+    }
+   ],
+   "note": "",
+   "candidates": 105,
+   "dropped": [
+    {
+     "headline": "İzometrik soulslike Memoria Wake, 20'den fazla boss ile Şubat 2027'de PS5, Xbox Series ve PC'ye çıkacak.",
+     "importance": 6,
+     "why": "esik"
+    },
+    {
+     "headline": "ScreenRant'a göre Elden Ring: Path of Shadows resmi olarak erişime açıldı.",
+     "importance": 6,
+     "why": "esik"
+    },
+    {
+     "headline": "Arisen Force: Vonimir 18 Ocak 2027'de PS5, Switch ve PC'ye çıkacak; Xbox sürümü ertelendi.",
+     "importance": 5,
+     "why": "esik"
+    }
+   ]
+  },
+  {
+   "id": "oyun_genel",
+   "title": "Oyun Dünyası",
+   "stories": [
+    {
+     "importance": 8,
+     "headline": "Valve, oyun başvurularındaki büyük artış nedeniyle Şubat 2027 Steam Next Fest'i iptal etti; artışın arkasında yapay zekâyla üretilmiş oyun akını olduğu belirtiliyor.",
+     "title": "Valve, Şubat 2027 Steam Next Fest etkinliğini iptal etti",
+     "detail": "Valve, Şubat 2027'de düzenlenmesi planlanan Steam Next Fest etkinliğini iptal etti. Şirket, \"oyunlar ve ilgili içeriklerdeki son dönemdeki önemli artışa\" uyum sağlamak için sistemlerinde iyileştirmeler yapması gerektiğini açıkladı. Valve'a göre artan oyun başvuruları, Next Fest'e katılan oyun sayısı ve Steam Direct üzerinden gelen yeni iş ortağı kayıtlarındaki yoğunluk süreçleri tıkıyor. Yerine başka bir etkinlik planlanmıyor; iyileştirmelerin Haziran 2027'deki Next Fest'e yetiştirilmesi hedefleniyor.\n\nPlanlanan değişiklikler arasında reddedilen başvuruları azaltmak için gönderim sürecinin yenilenmesi, ek personel alımı ve inceleme ekibine yönelik yeni araçlar yer alıyor. Şubat etkinliğine kayıtlı olup bir sonraki etkinlikten önce çıkan oyunlar, yalnızca yayımlanmamış oyunlar katılabildiği için Haziran'daki Next Fest'e dahil olamayacak. İptal kararı, bazı bağımsız geliştiricilerin oyunlarının Steam inceleme sürecinde takılıp çıkış tarihlerini kaçırdığından yakınmasından birkaç hafta sonra geldi.\n\nSteamDB verilerine göre 2026'da şu ana kadar Steam'de 29 binden fazla oyun yayımlandı. Önceki Next Fest'te 8 binden fazla demo yer almıştı; bu sayı bir önceki etkinliğin yaklaşık iki katıydı. PC Gamer, bu artışın büyük ölçüde üretken yapay zekâyla hazırlanan düşük kaliteli oyunlar ve kopyalardan kaynaklandığını, ancak Valve'ın açıklamasında bundan hiç söz edilmediğini vurguladı. Valve, durumla ilgili güncellemeyi 2027 başında paylaşacak.",
+     "sources": [
+      {
+       "title": "Valve cancels February Steam Next Fest amid tidal wave of AI-generated games",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdzJsNXZ4WV9ZMWtSeGpKZk9XOUVRXzFha01VNFdpZGxBTmtXVVpRR21WeXl2VzVwM0NQUDVYTGVKZTVFdDVVVzlrenFOWEk0VW9UYUh0QjIwN2JscVFxNF9tWXlrUzk2UllpZUpOMEpQTWpuWW0xTm1qamxjS1BjcTI5NGV1R1dpTXQwQ0VTYzQ2YjV0czJjcnkwT0FfN0lqal9FWld3bGdkUkhVQmVkU0xR?oc=5",
+       "source": "Mashable SEA",
+       "lang": "en",
+       "published": "2026-12-01T16:38Z"
+      },
+      {
+       "title": "Valve cancels Steam's February 2027 Next Fest as it faces deluge of AI-generated games — platform promises to ‘make improvements’ to event format",
+       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNSFFGMlVHLUJnWUNSRjJ1WUlMVTdXQzVYa3VJbUFha2VYSGxocWZ0Q1N1eFJuekZwYWRjeGdqMThQT09XSlpFd2dmcnhGVkw2SFFLRTN6dzlYbU5oQmNEd25qVldLXzNmZ05XV2xyaTJjVS1lN1pfS0hZb0w4UThuMFRxNGF1VHVTbUU3Y1JXZWRwM1VkX2xtMTFwWDZDYlFpQ1Y2a2x2a2lRSG1TNFJxYWhrWHZJYkZFSjAtaWFOelR6bDRGTjZqMFhUTE90ZFZ2cWQ2cE9nUDF5Vm5Semk4UTUxMGhVRnI4V3dHTW9qcnFFRjd1ZHFhZXNZY09kSWxKQ0c3Zkl3MzlnM1dWMEE?oc=5",
+       "source": "Tom's Hardware",
+       "lang": "en",
+       "published": "2026-12-01T12:59Z"
+      },
+      {
+       "title": "Valve cancels Steam Next Fest planned for February because of 'substantial increase in games' on the platform, makes no mention of where they're all coming from",
+       "url": "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/",
+       "source": "PC Gamer",
+       "lang": "en",
+       "published": "2026-11-30T23:20Z"
+      },
+      {
+       "title": "Valve Cancels Steam Next Fest, Leaving Game Developers Scrambling",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ERHkzZzJ6dkJpWWNkTnp5TGJUOEZCdWpIcGhrRWVQenhPaUYxS1BnT0xBVDZEZ2U5bmZodEpCLUFuM0g4SklEYXJxYXVpSkdZeTdwRC12bWJHLUlDWHo2MC1ob24?oc=5",
+       "source": "Polygon.com",
+       "lang": "en",
+       "published": "2026-12-01T11:00Z"
+      },
+      {
+       "title": "Valve has cancelled its February 2027 Steam Next Fest so it can take time to improve how it works",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRGpoUkRCZ0EwOTNlbVp6Mi1HRmR1Z2RzdEVPSE5vYy1JbWJ1RDc5ZGhhZGVYMHl4ODFOeWRwYnV0YnNjcWZrRGloRjEtUVF3OXZxYmtLazlDZVg0RllWUHJWZ0paV3ZwY2hLM2prR1NJbFpIQXJkOVpOdVhQQkluTHY1dkluOXJuMTR1SEZoOUhRMWhyaGFzQ0ZvYUdwY0VXb3liSWZWS2xXM2RQaUY4Q3dXM0hCMTVtUWFWUFNQZE5hSWRoYTR1Y2dCMnVrdWp6am9ncHd3?oc=5",
+       "source": "Video Games Chronicle",
+       "lang": "en",
+       "published": "2026-12-01T09:58Z"
+      }
+     ],
+     "read_articles": 1,
+     "sid": "oyun_genel-1"
+    },
+    {
+     "importance": 7,
+     "headline": "GTA 6 film müziği albümü, Billboard 200 listesinde bir numaraya çıkan ilk video oyunu albümü oldu.",
+     "title": "GTA 6 müzik albümü Billboard 200'de zirveye yerleşti",
+     "detail": "Grand Theft Auto 6'nın müzik albümü, Billboard 200 albüm listesinde bir numaraya yükselen ilk video oyunu albümü oldu. Billboard'a göre daha önce hiçbir oyun müziği albümü listenin ilk 20'sine bile girememişti.\n\nAlbüm, farklı türlerden 34 parçadan oluşuyor. Albümde Playboi Carti, Dua Lipa, Cardi B, Lana Del Rey, Gunna, Don Toliver, Yung Lean, Future, Metro Boomin, Travis Scott, Fred again.., PinkPantheress, Morgan Wallen, Tame Impala ve Fuerza Regida gibi isimlerin yanı sıra Keith Richards da yer alıyor. Parçalardan on ikisi oyunun çıkışından önce single olarak yayımlanmıştı.\n\nGrand Theft Auto serisi, yıllar içinde oyunlarda yer alan çok sayıda radyo istasyonu aracılığıyla sunduğu geniş müzik seçkileriyle tanınıyor. Oyun henüz PC'de yayımlanmadı; Rockstar, albümün tamamına çeşitli yayın platformlarından erişim sağlayan bir müzik sayfası açtı.",
+     "sources": [
+      {
+       "title": "GTA 6 soundtrack becomes the first video game album to hit number one on the Billboard 200",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRVNhTkRlTW1SNTZZRTE5T29Td1NyNzMzMXZJMWpmNlNNbzN1ZXBfa1BoNE1sWDRKcVlQYmVlblY5Z2F6U3RGN1BENVVwOTYxZGZab0hxeVN3bGlUUlFLQ0ozVzNJc3FzbnRpYWJRdE5fdlBNT2Y2aDVlWGdpV1NqYy1Kb1FHbmNjTWNQcllibjF1N2lmM3d1eUJtNllBQnhQbU52OWFjMWtHSGI4ajlF?oc=5",
+       "source": "eGamers.io",
+       "lang": "en",
+       "published": "2026-12-01T12:15Z"
+      },
+      {
+       "title": "Grand Theft Auto 6 becomes the first game soundtrack to hit number 1 on Billboard's Top 200 chart",
+       "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-becomes-the-first-game-soundtrack-to-hit-number-1-on-billboards-top-200-chart/",
+       "source": "PC Gamer",
+       "lang": "en",
+       "published": "2026-11-30T23:10Z"
+      }
+     ],
+     "read_articles": 1,
+     "sid": "oyun_genel-2"
+    }
+   ],
+   "note": "",
+   "candidates": 104,
+   "dropped": [
+    {
+     "headline": "GTA 6, çıkış haftasında ABD'de PS5 ve dünya genelinde Xbox Series oyun süresinin yüzde 40'ından fazlasını oluşturdu.",
+     "importance": 6,
+     "why": "esik"
+    },
+    {
+     "headline": "Nintendo, Kirby and the World Beyond'un 4 Mart 2027'de Switch 2'ye çıkacağını açıkladı ve özel Joy-Con kontrolcülerini duyurdu.",
+     "importance": 6,
+     "why": "esik"
+    }
+   ]
+  },
+  {
+   "id": "cs2",
+   "title": "CS2",
+   "stories": [],
+   "note": "Kayda değer bir gelişme yok.",
+   "candidates": 58,
+   "dropped": [
+    {
+     "headline": "PGL Major Singapur Stage 2 tamamlandı: NAVI, The MongolZ'u 2-1 yenerek son Stage 3 biletini aldı; Nemiga ve 100 Thieves da yükseldi.",
+     "importance": 7,
+     "why": "esik"
+    },
+    {
+     "headline": "Singapur Major'daki 13 takım Valve'a ortak mektup yazarak Major gelir modelinin sürdürülebilir olmadığını bildirdi.",
+     "importance": 7,
+     "why": "esik"
+    },
+    {
+     "headline": "PGL Major Singapur Stage 3 ilk tur eşleşmeleri belli oldu: FURIA-NiP ve Vitality-G2 öne çıkan Bo3 maçlar arasında.",
+     "importance": 6,
+     "why": "esik"
+    },
+    {
+     "headline": "OG, CS2 kadrosunun sözleşmelerini feshederek bölümünü askıya aldı.",
+     "importance": 6,
+     "why": "esik"
+    },
+    {
+     "headline": "Avrupa, Buenos Aires Major için 20 davet hakkını garantiledi.",
+     "importance": 6,
+     "why": "esik"
+    },
+    {
+     "headline": "FalleN, 2027'de de FURIA forması altında CS2 oynamaya devam edeceğini doğruladı.",
+     "importance": 5,
+     "why": "esik"
+    }
+   ]
+  },
+  {
+   "id": "ekonomi_tr",
+   "title": "Türkiye Ekonomisi",
+   "stories": [],
+   "note": "Kayda değer bir gelişme yok.",
+   "candidates": 78,
+   "dropped": [
+    {
+     "headline": "Merkez Bankası kredi kartı ve nakit avans faiz oranlarını 37 ay sonra ilk kez düşürdü; yeni oranlar 1 Aralık'ta yürürlüğe girdi.",
+     "importance": 7,
+     "why": "esik"
+    },
+    {
+     "headline": "Borsa İstanbul altın ve gümüş işlemlerinde kuralları değiştirdi; fiyat limitleri sabit limit olarak yeniden düzenlendi.",
+     "importance": 5,
+     "why": "esik"
+    }
+   ]
+  },
+  {
+   "id": "ekonomi_dunya",
+   "title": "Dünya Ekonomisi",
+   "stories": [],
+   "note": "Kayda değer bir gelişme yok.",
+   "candidates": 123,
+   "dropped": [
+    {
+     "headline": "Çin, ABD'nin gümrük vergilerine karşılık misilleme yaptı; ABD, Çin'deki Amerikan şirketleri için risklerin arttığı uyarısında bulundu.",
+     "importance": 7,
+     "why": "esik"
+    },
+    {
+     "headline": "Brent petrol bir günde yüzde 4,1 düşüşle varil başına 91,78 dolara geriledi; 30 günlük kayıp yüzde 22'ye ulaştı.",
+     "importance": 7,
+     "why": "esik"
+    },
+    {
+     "headline": "Kanada Başbakanı Carney, ABD ile ticaret anlaşmasından önce yüzde 50'lik gümrük vergilerinin tamamen kaldırılmasını beklediklerini söyledi.",
+     "importance": 6,
+     "why": "esik"
+    },
+    {
+     "headline": "ABD iki yıllık tahvil faizi yüzde 4,76'ya yaklaştı; piyasalar Fed'den üç faiz artışı daha fiyatlıyor.",
+     "importance": 5,
+     "why": "esik"
+    }
+   ]
+  },
+  {
+   "id": "turkiye_siyaseti_ve_gundem",
+   "title": "Türkiye Siyaseti",
+   "stories": [
+    {
+     "importance": 8,
+     "headline": "Brüksel Özgür Üniversitesi cezaevindeki Ekrem İmamoğlu'na diploma verdiğini doğruladı; Ankara Cumhuriyet Başsavcılığı resmi belgede sahtecilik soruşturması başlattı.",
+     "title": "Brüksel Özgür Üniversitesi'nden tutuklu İmamoğlu'na diploma",
+     "detail": "Brüksel Özgür Üniversitesi (VUB), tutuklu İstanbul Büyükşehir Belediye Başkanı Ekrem İmamoğlu'na lisans diploması verdiğini açıkladı. Üniversiteye göre İmamoğlu 2025'te işletme ekonomisi lisans programına başvurdu, kabul şartlarını karşıladı ve Flaman mevzuatı ile üniversite kurallarına uygun şekilde kaydoldu; bu yıl temmuzda resmen mezun oldu. Açıklamada, daha önce alınan kredilere dayalı muafiyetler dahil ders programının ve değerlendirmelerin olağan prosedürlerle yürütüldüğü, tutukluluk koşullarının ise bazı düzenlemeler gerektirdiği belirtildi. Karar gazetesine göre üniversite, İmamoğlu'nun cezaevindeki ilk öğrencileri olmadığını da vurguladı.\n\nAnkara Cumhuriyet Başsavcılığı, İmamoğlu'nun Belçika'dan sahte veya sahtecilikle elde edilmiş bir lisans diplomasına sahip olduğu iddiaları üzerine resmi belgede sahtecilik suçlamasıyla soruşturma başlattı. Diplomanın Türkiye'de geçerli sayılması için Yükseköğretim Kurulu'nun denklik kararı gerekiyor.\n\nCumhurbaşkanı Recep Tayyip Erdoğan'ın en güçlü siyasi rakibi olarak görülen İmamoğlu, toplamda yüzlerce yıl hapis cezası öngörülen yolsuzluk suçlamalarıyla Mart 2025'ten bu yana tutuklu. Gözaltına alınmasından bir gün önce İstanbul Üniversitesi, cumhurbaşkanı adaylığı için şart olan diplomasını iptal etmişti. İmamoğlu, gözaltından günler sonra ana muhalefet partisinin iç seçiminde cumhurbaşkanı adayı seçildi. Danıştay geçen hafta İmamoğlu'nun diploma iptaline karşı açtığı davayı reddetti.",
+     "sources": [
+      {
+       "title": "Erdogan's jailed rival, Istanbul mayor Ekrem Imamoglu, gets degree from Belgium to run for president",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUmFoU3hoa0FkbVdqcEpOYTRvR05sTkNvc0pIYmw3MnBmS1FxZnhaMURQaDBBa3JvWlVHQkt0ZENBcUVLaGtWSTVWOEpqMWI0c0hMdE9iQURpOE9WaFhPTlJBTE51WHMzWlVxNlZjaklCelROSVpPeGFfZExfTjZxNmp5eUlRb0QzeEI0aUhVYXZIV3lVZHlMWXFtQmttUkJ2RHfSAaIBQVVfeXFMTWo4MVEzZ2l6Y3kzUVFmN2E4VEpZSkxpeDZmcGoxcWMydnBYZTV5M1ZiNWJLdUl5ajZfdVRMZWtvME1IMnRzclhDc2NnRm1OdmVsZlNkMDVuc3NnMkwzYU5SdF9rV0ViV001MHBqXzRiLWEybVBZbWhmb2RFdHF5M040WGJNNnlWemVXZGlfQVo4THo0ekVaQnVTUS1GOTJQNG13?oc=5",
+       "source": "DW.com",
+       "lang": "en",
+       "published": "2026-12-01T05:43Z"
+      },
+      {
+       "title": "Belgian University Awards Degree to Jailed Ekrem İmamoğlu as Turkey Forgery Probe Opens: 8 outlets compared",
+       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaDFMX0xYeTRBWlc1clhZNE9VeFFGaENkS1UyU0VLRjFOOVg4Q0I1bmJLMVpvUmVXUHJhRVNvaEVSU1B2RTZCc1YwN1ZCckdIS3ozZElQU2laclo3LU0tZ0xrWUE4cENMbFo3ekxwcjRaazRwY1FRWnJTQVQtdnNrYWExZXZSekw4SHdaMzBWWHM5aXZmdW9fZW04c3J1bFMzNUljY0VTX20wY2hZOFpETDdWU2Foay1GSFVLMTg3dDR1ZG9sbXlDN0ZMZlhrRDg4cFV3YmpyaG9mQlBSN191NTNfakpHN3REU3c?oc=5",
+       "source": "NewsCord",
+       "lang": "en",
+       "published": "2026-11-30T23:20Z"
+      },
+      {
+       "title": "Brüksel Özgür Üniversitesi'nden İmamoğlu açıklaması: Cezaevindeki ilk öğrencimiz değil",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONFl4QXRGS3JJNTJWTDdSUGsyY1lBVmxZTDRtVjRyX1FabkJTZ3JsM1Q3d0MyRDl5amlFTDFEUTlZc05Qd1V0QmROQkJwZUozTTRvSUt2TXRTWkFqNVVydEZCUzVNWklaUGVCbUl5ekU3TVk4QlVSdWhtX2VzZmFtNjhJOW1JQjl1UmtmOGxqNlRMT3R4Zk0walpHMXhLX1BKNl9GdWxGNl9ielhJWlgzRzBYUQ?oc=5",
+       "source": "KARAR",
+       "lang": "tr",
+       "published": "2026-12-01T07:48Z"
+      },
+      {
+       "title": "Belgian university defends degree Erdoğan rival earned in prison",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQWZwM2tnLWItZEJJX1VnbU15VkVjcmFqalV6VDVfam5odncycVpjMjBSU0FCdUhYUEtqZkZfckdkZHZ4aWtYeHFHM3VmMDZxREx4UUFTOXZmaUdvRzlfVzZQZVd6Rlh2Wmk1S0V5bDgzbHFQUVNRODBoOGNQaGcweE5xLVlmWTRJMHRwMndDdHpGSjFHVGFJX1h1OXI5c0owOEZjV0hDTUk1d9IBrwFBVV95cUxPOXhjcUtCVW50NUZKM1RWeE80cHNKZl9VWjh6VUNRcDNxQlhHbWxNVmItam9CRzBNZkdxVTAtMHh0U2tWalBjYl9oTGx1UWdENGk0SU1tZGlzTkJtX3BTNVhlNm04MjNVM3ZCY1FiS1lFV2ZZTVBjc2JaMnpaWENKS0N1NE1Fdm5xSGNkWkx4T0p4dnRuUm1vTTQwRllHRGV4NEZJQWsxbm84WmpoTlZj?oc=5",
+       "source": "Turkish Minute",
+       "lang": "en",
+       "published": "2026-12-01T14:05Z"
+      },
+      {
+       "title": "Ceza ve Tevkifevleri'nden 'İmamoğlu'nun diploması' açıklaması",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWnI3ZFZSZXZkTnVSRllNalhJMHBQTDgzODFtVHNhUVU3QV9OMkUyMDhXTHBxaXdvbHVHUlpWVVNQNm5lTTd4VG5sbTRNZlR4NnRZVnlKYnE5MDBiNG5VOTNxLUF6MjJDc1JIeHMwc1Jsb2d0TTR4UnZmWlZiTWVfM25kWG1QMEd6YVBnZmNPNDBic20zV19ObmI4Vnl0U211WDhMdUtJSEs?oc=5",
+       "source": "Cumhuriyet",
+       "lang": "tr",
+       "published": "2026-11-30T19:26Z"
+      },
+      {
+       "title": "Erkan Tan’ın diploma yorumu: Film, fırıldak, antin kuntin! Rektör değil de sanki İmamoğlu’nun militanı gibi!",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNN2F5aWFCdlZHeTRGcjZ6NHVmSDJzVW1mSFRJa25VZWMzXzlTcG85R3NQMFVDZmFMSERCMFZuV1NpUkFWS3ZWY1g5N0hZQnFZVjBJSEZWRzJaT29wN2ZSYkprcldmcm94YzdyaEVyd2lhOWZ4Q0JKc1h4TW5MYW1CRnMxTmlQczh2cGtfakFkNUs0T0x2NWJ6UVFpU0pWNm43MkQybFV5TWRHeFdMY1dYMm9fdE9GQ2RSYk84SEJQTVUzZGh1VnA4Q3g5bkU3dWNWQkZyRllXRTBaVEI1dTM4eGdR?oc=5",
+       "source": "Yeni Akit Gazetesi",
+       "lang": "tr",
+       "published": "2026-12-01T08:59Z"
+      },
+      {
+       "title": "Brüksel’in derdi İmamoğlu değil! Hedef Türkiye’ye bir Zelenski monte etmek!",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTHFOT0ZVV3lUeU03MVY4U05VSV83dkZwdFpDY0xxbkE4RVhnNnRJTGpNem9tZzFuUGhNMzQzQ0J2VlRoYm52YmRaVy1pY3MtUnJxZi1qS0tIODNHLWRkeXhLZlY2aG5fOHpnSnBKTFZKX0tJckxfZDBKN1h0bVpyc0hPQ3JtMFd1WkZqS3B4al96S0toMTlEUFFabnZzcUxSVUxyWi1LSFY3T1R6NkJpeE4tTXZsY21Ma0HSAbYBQVVfeXFMTXBMTk53TWZaM2V5NlVrUEdjN1RzT0pXVkprWXViTU10Sm0yaUlkbXdIaVlYNlk5NFBCbUR4Y3Jsejk1bDVZUzFveWpHaGx2SEl2MkhZOVJHc1JGWi16alkxUFY4Q1J0emhsaUNWeUJoUlQzNUpENzJmdHVSNW5vbFBaUmRacHI1aVJyRTR5RFBJQTBIWS1zR25zYWJQaTBEdXlvanEyZ3ZSYXNQdmU5bHZ3dU16Mmc?oc=5",
+       "source": "Yeni Akit Gazetesi",
+       "lang": "tr",
+       "published": "2026-12-01T08:23Z"
+      },
+      {
+       "title": "Türkiye'de Diploma Tartışmaları Devam Ediyor",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWjd6WEdwZWcwRklJdHJuWHR2WXBzcmNRZ3BadXRxMVZXTDJiV0NnS1oyYnRjbjRvM2lXTVpDcUZtaUlDU2V6MTdfckRpb2MtVHcwbkhZdEpnMTlaMkZwSjZhbnhCSVBfLW9sRFdwY2tFaEtmQjVBbjdDNXRTU28wVkkxMkhveTEzTnc?oc=5",
+       "source": "https://beyazbelgehaber.com/",
+       "lang": "tr",
+       "published": "2026-12-01T08:40Z"
+      },
+      {
+       "title": "İmamoğlu cumhurbaşkanı adayı olarak yine siyaset sahnesinde",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMF92WER1RVEzSnNQbUJwNGRKSjk2Q1k4c09BTFBuSUI2MTFXaWRjWFNsWkk1WTdjb1RKR1YtUXZfcDVsN3BFUG9GdzVxMG5iWVQ3dDEycm83NlZpRlVZUkZRYk51UmZJSW9pWFpmcmtCeU5kUTJYdWFzcjRyMndfN3l5NEhGM2ZLV01PM1ZxRmw1MEtreXJEMEM3cWFvcTVENzdqejlDMGZTVDA3R1hR?oc=5",
+       "source": "Gazete Oku",
+       "lang": "tr",
+       "published": "2026-11-30T21:01Z"
+      },
+      {
+       "title": "Erdogan's jailed rival gets degree from Belgium to run for president",
+       "url": "https://www.msn.com/en-us/news/other/erdogans-jailed-rival-gets-degree-from-belgium-to-run-for-president/ar-AA2iyaBr",
+       "source": "DW on MSN",
+       "lang": "en",
+       "published": "2026-11-30T06:00Z"
+      }
+     ],
+     "read_articles": 1,
+     "sid": "turkiye_siyaseti_ve_gundem-1"
+    },
+    {
+     "importance": 8,
+     "headline": "Trump, Türkiye'ye F-35'leri vereceklerini açıkladı; Ankara S-400 anlaşmazlığını yakında kapatmayı beklediğini ve S-400'lerden ayrılmaya hazır olduğunu işaret etti.",
+     "title": "Trump: Türkiye'ye F-35'leri vereceğiz",
+     "detail": "ABD Başkanı Donald Trump, Türkiye'ye F-35 savaş uçaklarını vereceklerini açıkladı. Expansion'ın haberine göre Türkiye, ABD ile anlaşmazlığı yakında kapatmayı beklerken Trump da S-400'lerin sona ereceğini öngörüyor. Wisevoter ise Ankara'nın S-400 sistemlerinden ayrılmaya hazır olduğunun sinyalini verdiğini yazdı.\n\nPolitics Today'in aktardığına göre Milli Savunma Bakanı Güler, F-35 programına geri dönüşün Türkiye'nin savunmadaki en önemli önceliği olduğunu söyledi. Haber 7'ye konuşan bir uzman, CAATSA yaptırımları meselesinin bir ay içinde çözülebileceğini değerlendirdi.\n\nYankı Bağcıoğlu ise S-400 alım kararının siyasi, ekonomik ve stratejik maliyetinin ağır olduğunu söyledi.",
+     "sources": [
+      {
+       "title": "ABD Başkanı Trump: Türkiye'ye F-35'leri vereceğiz",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbjVJalFmQmpUTkp3REVfNGNKZm9ja2lVVVBsNmtTVWdLYTl3eTUxcWpOMzdod2pXQlVaYi10dk1fVXl4WnhlLTBaYUk3VU1zQlQtbzhTeG9ZaXRaRTdZUnM3MjNRbktwVHNzVjk5Y1NCUjBrclJESV9HS3AxNmw5OE1zZFViQThPbnAzbnVsbWxxUmJ3M2c?oc=5",
+       "source": "Gazete Pencere",
+       "lang": "tr",
+       "published": "2026-12-01T16:31Z"
+      },
+      {
+       "title": "Expansion | Turkey expects to close the dispute with the US soon while Trump anticipates the end of the S-400s",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVlBmSTJXRDhtaUZUNTJLbC1mdFRuaEl6OEdHSXpYRUtGRG5sRGdFbGVBN0lBV3lDeF9ucDNMMUlTVmxOOXhZSldVTF82NGpkU285YWNzRzZKazBmX3k5MmFMQ0pSTjRzWWpReHpSQV83cjdxWXl1UnVpTDZrWmRFdnVBS3BTWXEya0ZpR0JsbXYxSjA0d3hpa0xsM3JjUlJLSkJ0ZnRaaFlyX1ZKRmtZYldpWm9IOXZfaEYzeURzWFZMR2xqNTVMcmNXWVlPcXdtMXhpcmNFZU5FSGg1SzUzUmtzR3g3UdIB6wFBVV95cUxOQktBejhsUmhScHFSVDR1UDNSZHNpWHNDTUc4ZGxlalA1TElHZUhyRnFUci1FSzJCV0p6ZHJkVzZNc1ZqNGdBS2FSR1pYNFI3ZEhhNkpEelZ0ZXRvaTBnQ2JSZEtjTFJYcXhmOEc3YkRkNl8xMS1EZF93OTU4SnJDWEg4cHZQbGplZGVLckFEckpWQjZMUEd1b2pFV1FiYzBqeVNNb2NfV1ZubGFPRWxsMkdKUjlrWlhSVDFKX0NuaXhvVU0zODBBZnNXbzJfVmZERTgtcWFUc3p1WEM3enlMRkJSMDlDRUpSSGlz?oc=5",
+       "source": "Demócrata",
+       "lang": "en",
+       "published": "2026-12-01T16:44Z"
+      },
+      {
+       "title": "Turkey Signals Readiness to Part With S-400s",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTUdvNmZ5d1ZJMVRxUDBuUE1kWHhFdS1STGwwYVM3R2dldi02bGU3NmIwYWxZOTNwWi1FUTAzdUs1UTk5N1g1MDBOWU1SUnhGOVZULUJJUGJESjRralkwUzRQUW1Qc214Q0l2NXNqbnlndUlZeFRDQ3FBLWNGR0tJRTd1c28?oc=5",
+       "source": "Wisevoter",
+       "lang": "en",
+       "published": "2026-12-01T12:39Z"
+      },
+      {
+       "title": "Uzman isimden CAATSA yorumu: Bir ay içinde halledilebilir",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOThIa1dHNElyS1lvMjVrZXNIYVM2YjFWdjUwZlVYbk9qU0NWeUt6MWk2d1dCcjJlSVR6NnQ2YkwycnlFbkd3Z2N3RUhqXzV0U1RyZlFUZlh6SGgwVmJ2bjJlb0pWMlhOYm05ZVlQSkNMU21hZ1hSbkFXekgycVV4QnBlbzU2QmVxQlMzaEdQREhBMjRSUEJCTlcxdWVabUk1UUs00gGrAUFVX3lxTE8tLXNoaDRYT3NPcUN4dm95dnVNRTBJdUVkemZ5cENLajhHeUxnNkg5amxjZUxUZ0NOelYyWXRBaWtaQ2lCQ3hodG9faGd2YTlFODRtbFRsZms5TXhka05qQkhqTXpZZlNack1lcTFWUUtqd05BdUV4TUxUYkFBWFlYWDBDX3V3aWNyZ1c5Q2RaeExTeWdJRTRfcjBfby1PeGJia3BIY3U5TEF3bw?oc=5",
+       "source": "Haber 7",
+       "lang": "tr",
+       "published": "2026-12-01T17:54Z"
+      },
+      {
+       "title": "Yankı Bağcıoğlu'ndan 'S-400' tepkisi: 'Siyasi, ekonomik ve stratejik maliyeti ağır oldu'",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQei1kVGdtUXlUQXVITlB6S05PVmJrN21saC1SQU1LYi1QWXhHWWMzLXNTQWI5MHpPTkdsTkVRV00xazI4b2VnSnl5RXBfTUlUb0J3VUN1MDM4TVJnTTRXMC1TM1R1WURjbkNpeUlwS3E1R25iMi1nS3lUX21qakNuUnFLa0owZGR0ZWstc0Z1ZGlMNVZWRmI2OTgzVlAwLUx4aEpEa3dvMnd4Ym03WHdtTnpHckZPcnBkTGVYd09OVFRiSF9lbVlR?oc=5",
+       "source": "Cumhuriyet",
+       "lang": "tr",
+       "published": "2026-12-01T12:45Z"
+      },
+      {
+       "title": "Yankı Bağcıoğlu: S-400 kararının siyasi, ekonomik ve stratejik maliyeti ağır oldu!",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTEVjaW85eFpfYWk2VGJ3UGg5Wk5WWGtROGs2dEdQX3pqLV95TWNHMkN3YUlfMFRfeF9vaXlSM012Q2JrRFJCNzV5Q3B3V3dIU1lyQXlLeFJFZGlMMFRGNm1uSXRnTkFLMk1tclRRTDlVdnJKZDRKaUczdmltNFFwYS1tVWxBdFRNWFVCS2prd0E0SGJZUjhjcUZtTk8zVnpRNGYweGFnN0UzaFJ1?oc=5",
+       "source": "www.babaocagi.com.tr",
+       "lang": "tr",
+       "published": "2026-12-01T12:42Z"
+      },
+      {
+       "title": "Türkiye Seeks Return to F-35 Program as Top Defense Priority, Guler Says",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX0VLTHUzcGpUanduc3NrMVhPZ3EwQ3hxZWlCVnY0MlI5TlJvSTJUVGVpVDFZOUI1RnFBRVNNRXhTeWF0YW4zdzN2RHZ5T3VUTXJsOENjbG93OGJVNFluakhXZDVWREhsUjNkY1hGcHd4YnlKSFNDS2N3LUt3dktfa29kLU1DWlU5R2g0M2NUam43eXFXWVRQanVVUDFZMndodkVN?oc=5",
+       "source": "Politics Today",
+       "lang": "en",
+       "published": "2026-12-01T01:38Z"
+      }
+     ],
+     "read_articles": 0,
+     "sid": "turkiye_siyaseti_ve_gundem-2"
+    }
+   ],
+   "note": "",
+   "candidates": 198,
+   "dropped": [
+    {
+     "headline": "Terörsüz Türkiye sürecini izleyecek TBMM İzleme Komisyonu beş partiden 15 milletvekiliyle kuruldu; iki muhalefet partisi boykot etti, ilk toplantı tarihi belirlendi.",
+     "importance": 7,
+     "why": "esik"
+    },
+    {
+     "headline": "CHP kurultay davasında gerekçeli karar açıklandı; Ekrem İmamoğlu'na verilen hapis cezasının gerekçesi belli oldu.",
+     "importance": 7,
+     "why": "esik"
+    },
+    {
+     "headline": "Halk TV ile bağlantılı dokuz kişi tutuklandı; Cafer Mahiroğlu soruşturmasında gözaltındaki Ece Üner ve Deniz Bayramoğlu hakkında karar verildi.",
+     "importance": 7,
+     "why": "esik"
+    },
+    {
+     "headline": "Türkiye bazı İran havayollarının uçuşlarını askıya aldı; Tahran kararın 'siyasi baskı' sonucu alındığını öne sürdü.",
+     "importance": 6,
+     "why": "esik"
+    },
+    {
+     "headline": "SPK, hisse manipülasyonu şüphesiyle 101 kişiye 2 yıl işlem yasağı getirdi ve kovuşturma talep etti.",
+     "importance": 6,
+     "why": "esik"
+    },
+    {
+     "headline": "Türkiye ekonomisi üçüncü çeyrekte beklentilerin üzerinde yüzde 3 büyüdü.",
+     "importance": 6,
+     "why": "esik"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "items": 2281,
+  "model": "opus",
+  "seconds": 305,
+  "tasks": 41,
+  "task_chars": 716581
+ }
+}
