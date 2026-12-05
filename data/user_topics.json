@@ -56,12 +56,12 @@
  "titles": {},
  "groups": [
   {
-   "id": "oyun",
-   "name": "Oyun",
+   "id": "teknoloji",
+   "name": "Teknoloji",
    "topics": [
-    "oyunlar",
-    "oyun_genel",
-    "cs2"
+    "pc_donanim",
+    "teknoloji",
+    "akilli_telefon"
    ]
   },
   {
@@ -75,21 +75,21 @@
    ]
   },
   {
-   "id": "teknoloji",
-   "name": "Teknoloji",
-   "topics": [
-    "pc_donanim",
-    "teknoloji",
-    "akilli_telefon"
-   ]
-  },
-  {
    "id": "ai",
    "name": "Yapay Zeka",
    "topics": [
     "yapay_zeka",
     "yerel_llm",
     "ai_kodlama"
+   ]
+  },
+  {
+   "id": "oyun",
+   "name": "Oyun",
+   "topics": [
+    "oyunlar",
+    "oyun_genel",
+    "cs2"
    ]
   },
   {
